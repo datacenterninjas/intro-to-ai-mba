@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Introduction to AI — Emerging Technologies (MBA)</title>
-<meta name="description" content="Interactive lecture deck: Introduction to AI — Modules 1–3 (foundations, AI in the real world, generative AI and LLMs).">
+<meta name="description" content="Interactive lecture deck: Introduction to AI — Modules 1–3 (foundations, AI in the real world, generative AI and LLMs), with exam diagrams and quizzes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Inter:wght@400;600;700&display=swap">
 <style>
@@ -473,6 +473,63 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 <div class="foot"><p class="ft">Introduction to AI · Topic 2</p><div class="pg"></div></div>
 <aside>Much like a maths function, we feed input data into a model, which processes it and produces an output. Netflix analyses your watching history to predict what you’ll enjoy next. A customer’s financial transactions generate a credit score that forecasts loan repayment. Ask: “What is x and what is y for Swiggy’s delivery-time estimate?” (x: distance, traffic, restaurant prep time; y: minutes.)</aside>
 </section>
+<section id="t2-tradvsml" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Topic 2</p>
+<h2 class="t">Traditional programming vs machine learning</h2>
+</div>
+<!-- A: Rules 0,40,280,110  Data 0,170,280,110  Program 460,80,380,150  Answers 1040,100,320,110
+     B: Data 0,350,280,110  Answers 0,480,280,110  ML 460,395,380,150  Model 1040,415,320,110 -->
+<div class="fade" style="position:relative; width:1664px; height:600px;">
+<p class="lbl-b" style="left:0px; top:0px; width:700px; text-align:left;">A · Traditional programming</p>
+<div class="node" style="left:0px; top:40px; width:280px; height:110px;"><p class="node-t">Rules</p><p class="node-x">written by people</p></div>
+<div class="node" style="left:0px; top:170px; width:280px; height:110px;"><p class="node-t">Data</p><p class="node-x">the input</p></div>
+<div class="node" style="left:460px; top:80px; width:380px; height:150px;"><p class="node-t">Program</p><p class="node-x">follows the rules exactly</p></div>
+<div class="node" style="left:1040px; top:100px; width:320px; height:110px;"><p class="node-t">Answers</p><p class="node-x">the output</p></div>
+<p class="lbl-b" style="left:0px; top:310px; width:700px; text-align:left; color:#8A5D00;">B · Machine learning</p>
+<div class="node" style="left:0px; top:350px; width:280px; height:110px;"><p class="node-t">Data</p><p class="node-x">e.g. house features</p></div>
+<div class="node" style="left:0px; top:480px; width:280px; height:110px;"><p class="node-t">Answers</p><p class="node-x">past prices (labels)</p></div>
+<div class="node node-hot" style="left:460px; top:395px; width:380px; height:150px;"><p class="node-t">ML training</p><p class="node-x">finds the pattern itself</p></div>
+<div class="node node-hot" style="left:1040px; top:415px; width:320px; height:110px;"><p class="node-t">Rules = model</p><p class="node-x">predicts new answers</p></div>
+<x-connector x1="280" y1="95" x2="460" y2="125" route="elbow" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="280" y1="225" x2="460" y2="185" route="elbow" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="840" y1="155" x2="1040" y2="155" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="280" y1="405" x2="460" y2="440" route="elbow" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="280" y1="535" x2="460" y2="500" route="elbow" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="840" y1="470" x2="1040" y2="470" style="color:#8A5D00; border-width:4px;"></x-connector>
+<p class="lbl" style="left:1392px; top:120px; width:272px; font-weight:700; color:#14213D;">People write the rules.</p>
+<p class="lbl" style="left:1392px; top:435px; width:272px; font-weight:700; color:#14213D;">The machine learns the rules.</p>
+</div>
+<div class="foot"><p class="ft">Introduction to AI · Topic 2 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>The single most useful diagram for explaining ML. In traditional programming, people give the computer rules plus data and it produces answers (an EMI calculator). In machine learning, we give it data plus the answers from the past, and training produces the rules — the model — which then predicts answers for new data (a house-price predictor). Exam question: “With a neat diagram, differentiate traditional programming from machine learning.”</aside>
+</section>
+<section id="t2-mlflow" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Topic 2</p>
+<h2 class="t">The machine-learning lifecycle</h2>
+</div>
+<!-- 1 0,30,384,150  2 640,30,384,150  3 1280,30,384,150  4 1280,360,384,150  5 640,360,384,150  6 0,360,384,150 -->
+<div class="fade" style="position:relative; width:1664px; height:540px;">
+<div class="node" style="left:0px; top:30px; width:384px; height:150px;"><p class="node-t">1 · Collect data</p><p class="node-x">sales, clicks, transactions</p></div>
+<div class="node" style="left:640px; top:30px; width:384px; height:150px;"><p class="node-t">2 · Prepare</p><p class="node-x">clean, label, split into train / test</p></div>
+<div class="node" style="left:1280px; top:30px; width:384px; height:150px;"><p class="node-t">3 · Train</p><p class="node-x">the model learns f(x) = y</p></div>
+<div class="node" style="left:1280px; top:360px; width:384px; height:150px;"><p class="node-t">4 · Evaluate</p><p class="node-x">test on data it has never seen</p></div>
+<div class="node node-hot" style="left:640px; top:360px; width:384px; height:150px;"><p class="node-t">5 · Deploy</p><p class="node-x">put it to work in the app</p></div>
+<div class="node node-hot" style="left:0px; top:360px; width:384px; height:150px;"><p class="node-t">6 · Monitor</p><p class="node-x">watch for falling accuracy</p></div>
+<x-connector x1="384" y1="105" x2="640" y2="105" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1024" y1="105" x2="1280" y2="105" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1520" y1="180" x2="1520" y2="360" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1380" y1="360" x2="1380" y2="180" style="color:#8A5D00; border-width:4px; border-style:dashed;"></x-connector>
+<x-connector x1="1280" y1="435" x2="1024" y2="435" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="640" y1="435" x2="384" y2="435" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="192" y1="360" x2="192" y2="180" style="color:#8A5D00; border-width:4px; border-style:dashed;"></x-connector>
+<p class="lbl" style="left:1050px; top:250px; width:316px; text-align:right; font-weight:700; color:#8A5D00;">Not good enough? Retrain</p>
+<p class="lbl" style="left:212px; top:250px; width:400px; font-weight:700; color:#8A5D00;">New data → retrain</p>
+</div>
+<p class="lead">Steps 1–4 = <b style="color:#14213D;">training phase</b> · steps 5–6 = <b style="color:#14213D;">prediction phase</b>. It’s a loop, not a line.</p>
+<div class="foot"><p class="ft">Introduction to AI · Topic 2 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Walk the loop with the Netflix example: collect viewing history; clean it; train a recommender; test it on viewers it hasn’t seen; deploy to the app; monitor — tastes change, so accuracy drifts and the model is retrained on new data. Two feedback arrows matter for marks: “not good enough → retrain” after evaluation, and “new data → retrain” after monitoring. Exam question: “Explain the machine-learning lifecycle with a neat diagram.”</aside>
+</section>
 <section id="t2-ds" class="light">
 <div class="head">
 <p class="eyebrow">Where data science fits</p>
@@ -533,6 +590,34 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 <p class="lead rise" style="--i:3;">The manager’s job moves from doing the task to <b style="color:#14213D;">specifying, checking and approving</b> it.</p>
 <div class="foot"><p class="ft">Introduction to AI · Topic 2</p><div class="pg"></div></div>
 <aside>Early ChatGPT and most LLMs of that time mainly generated text and code. Today models take action and complete tasks on our behalf. A few years ago, ChatGPT would explain how to build a financial model; you still did the work. Now you describe the model, provide the data, and the AI analyses, calculates, charts and produces the output. Ask: “Which task in your internship could an agent do today? Which part still needs you?”</aside>
+</section>
+<section id="t2-agentloop" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Topic 2</p>
+<h2 class="t">How an AI agent works: the agent loop</h2>
+</div>
+<!-- Goal 0,220,280,140  Plan 400,220,300,140  Act 820,220,320,140  D 1260,190,260,200  Deliver 1240,470,300,120  Tools 820,450,320,140 -->
+<div class="fade" style="position:relative; width:1664px; height:600px;">
+<div class="node" style="left:0px; top:220px; width:280px; height:140px;"><p class="node-t">1 · Goal</p><p class="node-x">“Build our sales model”</p></div>
+<div class="node" style="left:400px; top:220px; width:300px; height:140px;"><p class="node-t">2 · Plan</p><p class="node-x">break it into steps</p></div>
+<div class="node" style="left:820px; top:220px; width:320px; height:140px;"><p class="node-t">3 · Act</p><p class="node-x">use a tool for the next step</p></div>
+<div class="node" style="left:820px; top:450px; width:320px; height:140px; border-style:dashed;"><p class="node-t">Tools</p><p class="node-x">web search, code, files, APIs (MCP)</p></div>
+<x-shape kind="diamond" style="position:absolute; left:1260px; top:190px; width:260px; height:200px; background:#FFF6DE; border:3px solid #8A5D00;"></x-shape>
+<p class="lbl" style="left:1310px; top:258px; width:160px; text-align:center; font-size:28px; font-weight:700; color:#14213D; line-height:1.15;">4 · Goal met?</p>
+<div class="node node-hot" style="left:1240px; top:470px; width:300px; height:120px;"><p class="node-t">5 · Deliver</p><p class="node-x">the finished result</p></div>
+<x-connector x1="280" y1="290" x2="400" y2="290" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="700" y1="290" x2="820" y2="290" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1140" y1="290" x2="1260" y2="290" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="980" y1="360" x2="980" y2="450" head="both" style="color:#5B6477; border-width:3px; border-style:dashed;"></x-connector>
+<x-connector x1="1390" y1="390" x2="1390" y2="470" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1390" y1="190" x2="1390" y2="80" head="none" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="1390" y1="80" x2="550" y2="80" head="none" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="550" y1="80" x2="550" y2="220" style="color:#8A5D00; border-width:4px;"></x-connector>
+<p class="lbl" style="left:600px; top:30px; width:720px; text-align:center; font-weight:700; color:#8A5D00;">No → check the result, re-plan and try again</p>
+<p class="lbl" style="left:1406px; top:410px; width:80px; font-weight:700; color:#1B6B70;">Yes</p>
+</div>
+<div class="foot"><p class="ft">Introduction to AI · Topic 2 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>A chatbot answers once; an agent loops. It takes a goal, plans steps, acts with tools (search, code, spreadsheets, company systems via APIs or MCP), observes the result, and checks: goal met? If not, it re-plans and tries again; if yes, it delivers. Example: “Research three competitors and prepare a summary” — search, visit sites, extract, compare, write. Exam question: “Draw and explain the working of an AI agent.”</aside>
 </section>
 <section id="t2-mcq" class="dark">
 <div class="head">
@@ -643,6 +728,34 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 </div>
 <div class="foot"><p class="ft">Introduction to AI · Topic 3</p><div class="pg"></div></div>
 <aside>Supervised learning excels with labelled data: the training set tells the algorithm whether each picture contains a dog, so it learns to classify new pictures. The catch is cost — if labelling one customer review costs $0.30, labelling 100,000 costs $30,000, and complex documents like medical records can cost $30 each. Unsupervised learning has no labels and looks for structure on its own. Reinforcement learning learns from feedback: rewards for good moves, penalties for bad ones. Deep learning (next topic) can be used with any of the three.</aside>
+</section>
+<section id="t3-decide" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Topic 3</p>
+<h2 class="t">Which type of learning? A decision flowchart</h2>
+</div>
+<!-- Start 0,240,280,120  D1 380,200,300,200 (530,300)  Sup 800,20,440,150  D2 800,200,300,200 (950,300)  RL 1240,240,424,120  Uns 800,480,300,110 -->
+<div class="fade" style="position:relative; width:1664px; height:600px;">
+<div class="node" style="left:0px; top:240px; width:280px; height:120px;"><p class="node-t">Start</p><p class="node-x">a business problem + data</p></div>
+<x-shape kind="diamond" style="position:absolute; left:380px; top:200px; width:300px; height:200px; background:#FFF6DE; border:3px solid #8A5D00;"></x-shape>
+<p class="lbl" style="left:440px; top:265px; width:180px; text-align:center; font-size:28px; font-weight:700; color:#14213D; line-height:1.15;">Labelled answers?</p>
+<x-shape kind="diamond" style="position:absolute; left:800px; top:200px; width:300px; height:200px; background:#FFF6DE; border:3px solid #8A5D00;"></x-shape>
+<p class="lbl" style="left:860px; top:265px; width:180px; text-align:center; font-size:28px; font-weight:700; color:#14213D; line-height:1.15;">Gets rewards?</p>
+<div class="node node-hot" style="left:800px; top:20px; width:440px; height:150px;"><p class="node-t">Supervised</p><p class="node-x">number → regression · category → classification</p></div>
+<div class="node node-hot" style="left:1240px; top:240px; width:424px; height:120px;"><p class="node-t">Reinforcement</p><p class="node-x">robots, games, dynamic pricing</p></div>
+<div class="node node-hot" style="left:800px; top:480px; width:300px; height:110px;"><p class="node-t">Unsupervised</p><p class="node-x">segments, clusters</p></div>
+<x-connector x1="280" y1="300" x2="380" y2="300" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="530" y1="200" x2="800" y2="95" route="vh" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="680" y1="300" x2="800" y2="300" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1100" y1="300" x2="1240" y2="300" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="950" y1="400" x2="950" y2="480" style="color:#1B6B70; border-width:4px;"></x-connector>
+<p class="lbl" style="left:546px; top:130px; width:80px; font-weight:700; color:#1B6B70;">Yes</p>
+<p class="lbl" style="left:704px; top:252px; width:80px; font-weight:700; color:#8A5D00;">No</p>
+<p class="lbl" style="left:1124px; top:252px; width:80px; font-weight:700; color:#1B6B70;">Yes</p>
+<p class="lbl" style="left:966px; top:420px; width:80px; font-weight:700; color:#8A5D00;">No</p>
+</div>
+<div class="foot"><p class="ft">Introduction to AI · Topic 3 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Two questions decide it. Do we have labelled past answers? Yes → supervised (predicting a number is regression, a category is classification). No → do actions earn rewards or penalties? Yes → reinforcement learning; no → unsupervised learning, which finds groups on its own. Exam question: “Draw a flowchart to choose a machine-learning approach for a given business problem.” Test it on the game slide that follows.</aside>
 </section>
 <section id="t3-game" class="dark">
 <div class="head">
@@ -899,6 +1012,17 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 </div>
 <div class="foot"><p class="ft">Introduction to AI · Topic 4</p><div class="pg"></div></div>
 </section>
+<section id="m1-diagrams" class="dark">
+<div class="head">
+<p class="eyebrow">Exam practice · Module 1 · diagrams</p>
+<h2 class="t">Diagrams you should be able to draw</h2>
+</div>
+<div class="" style="display:grid; grid-template-columns:repeat(4, 1fr); gap:24px;">
+<div class="card rise" style="--i:0; gap:8px;"><p class="pill">Slide 6</p><h3 class="ct">Turing test</h3><p class="cx">Judge, hidden human, hidden machine</p></div><div class="card rise" style="--i:1; gap:8px;"><p class="pill">Slide 16</p><h3 class="ct">AI ⊃ ML ⊃ DL</h3><p class="cx">Nested map with subfields</p></div><div class="card rise" style="--i:2; gap:8px;"><p class="pill">Slide 18</p><h3 class="ct">Traditional vs ML</h3><p class="cx">Rules + data vs data + answers</p></div><div class="card rise" style="--i:3; gap:8px;"><p class="pill">Slide 19</p><h3 class="ct">ML lifecycle</h3><p class="cx">Six steps and two feedback loops</p></div><div class="card rise" style="--i:4; gap:8px;"><p class="pill">Slide 23</p><h3 class="ct">AI agent loop</h3><p class="cx">Goal → plan → act → check</p></div><div class="card rise" style="--i:5; gap:8px;"><p class="pill">Slide 30</p><h3 class="ct">Which ML type?</h3><p class="cx">Decision flowchart, two questions</p></div><div class="card rise" style="--i:6; gap:8px;"><p class="pill">Slide 38</p><h3 class="ct">Neural network</h3><p class="cx">Input, hidden and output layers</p></div><div class="card rise" style="--i:7; gap:8px;"><p class="pill">Slide 41</p><h3 class="ct">Training loop</h3><p class="cx">Guess → compare → adjust</p></div>
+</div>
+<div class="foot"><p class="ft">5 marks each: a neat labelled diagram + 3–4 lines of explanation · answers on the slide numbers shown</p><div class="pg"></div></div>
+<aside>Use as revision or a pop quiz: name a slide number, students draw it from memory in 3 minutes, then flip to that slide to self-mark. Each of these can appear in Part B as “Explain with a neat diagram”.</aside>
+</section>
 <section data-section="Module case study and wrap-up" id="case" class="dark">
 <div class="head">
 <p class="eyebrow">Module 1 case study · 25 marks</p>
@@ -1025,6 +1149,29 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 <div class="foot"><p class="ft">Introduction to AI · Module 2</p><div class="pg"></div></div>
 <aside>Like other AI, robotics is inspired by human capabilities. Typically we should think of a system of multiple models rather than one model that does it all. An autonomous robot might use computer vision for object detection, SLAM for navigation and mapping, reinforcement learning for decision-making, and an NLP model for understanding and generating language. Connect to Module 1: RL is the “reward” type of learning; computer vision uses deep learning like our MNIST example.</aside>
 </section>
+<section id="m2-sta" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Robotics</p>
+<h2 class="t">Every robot runs a sense–think–act loop</h2>
+</div>
+<!-- Sense 0,200,380,160  Think 642,20,380,160  Act 1284,200,380,160  Env 642,420,380,160 -->
+<div class="fade" style="position:relative; width:1664px; height:600px;">
+<div class="node" style="left:0px; top:200px; width:380px; height:160px;"><p class="node-t">1 · Sense</p><p class="node-x">cameras, lidar, microphones, touch sensors</p></div>
+<div class="node node-hot" style="left:642px; top:20px; width:380px; height:160px;"><p class="node-t">2 · Think</p><p class="node-x">vision, mapping (SLAM), decide (RL), language (NLP)</p></div>
+<div class="node" style="left:1284px; top:200px; width:380px; height:160px;"><p class="node-t">3 · Act</p><p class="node-x">motors, wheels, grippers, speech</p></div>
+<div class="node" style="left:642px; top:420px; width:380px; height:160px; background:#DCEDEB;"><p class="node-t">The environment</p><p class="node-x">warehouse, road, hospital, home</p></div>
+<x-connector x1="190" y1="200" x2="642" y2="100" route="vh" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1022" y1="100" x2="1474" y2="200" route="hv" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1474" y1="360" x2="1022" y2="500" route="vh" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="642" y1="500" x2="190" y2="360" route="hv" style="color:#1B6B70; border-width:4px;"></x-connector>
+<p class="lbl" style="left:230px; top:50px; width:380px; font-weight:700; color:#1B6B70;">sensor data</p>
+<p class="lbl" style="left:1050px; top:50px; width:400px; text-align:right; font-weight:700; color:#1B6B70;">commands</p>
+<p class="lbl" style="left:1050px; top:512px; width:400px; text-align:right; font-weight:700; color:#1B6B70;">changes the world</p>
+<p class="lbl" style="left:214px; top:512px; width:400px; font-weight:700; color:#1B6B70;">a new situation to sense</p>
+</div>
+<div class="foot"><p class="ft">Introduction to AI · Module 2 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>The classic robotics paradigm. Sense: sensors and cameras collect data. Think: AI models interpret it and decide — computer vision, SLAM, reinforcement learning, NLP. Act: motors and grippers change the environment, which creates a new situation to sense — so the loop repeats many times a second. Map it to a robot vacuum: sense dirt and walls → plan a path → move and suck → new position. Exam question: “Explain the sense–think–act cycle of a robot with a diagram and an example.”</aside>
+</section>
 <section id="m2-cases" class="light">
 <div class="head">
 <p class="eyebrow">Robots at work · 2026</p>
@@ -1108,6 +1255,36 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 <div class="foot"><p class="ft">Introduction to AI · Module 2</p><div class="pg"></div></div>
 <aside>Financial institutions use ML to detect fraud or predict a customer’s likelihood of repaying a mortgage. Insurers use ML for more precise pricing of life and non-life packages. Retailers predict demand and optimise orders. E-commerce giants like Amazon optimise pricing and conversions and predict what you’d like next from your shopping history. Indian examples to prompt: HDFC/ICICI fraud alerts, Flipkart recommendations, BigBasket demand planning. Exam tip: always name the business decision the model improves.</aside>
 </section>
+<section id="m2-fraud" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · AI in business</p>
+<h2 class="t">Flowchart: catching a fraudulent UPI payment</h2>
+</div>
+<!-- T 0,60,280,140  F 370,60,300,140  M 760,60,300,140  D 1150,30,300,200 (1300,130)  A 1490,55,174,150  H 1150,340,300,130  R 760,340,300,130 -->
+<div class="fade" style="position:relative; width:1664px; height:520px;">
+<div class="node" style="left:0px; top:60px; width:280px; height:140px;"><p class="node-t">1 · Payment</p><p class="node-x">₹48,000 at 2 a.m.</p></div>
+<div class="node" style="left:370px; top:60px; width:300px; height:140px;"><p class="node-t">2 · Features</p><p class="node-x">amount, place, device, time</p></div>
+<div class="node node-hot" style="left:760px; top:60px; width:300px; height:140px;"><p class="node-t">3 · ML model</p><p class="node-x">risk score 0 → 1</p></div>
+<x-shape kind="diamond" style="position:absolute; left:1150px; top:30px; width:300px; height:200px; background:#FFF6DE; border:3px solid #8A5D00;"></x-shape>
+<p class="lbl" style="left:1210px; top:96px; width:180px; text-align:center; font-size:28px; font-weight:700; color:#14213D; line-height:1.15;">4 · Score too high?</p>
+<div class="node" style="left:1490px; top:55px; width:174px; height:150px; padding:16px;"><p class="node-t">Approve</p><p class="node-x">instantly</p></div>
+<div class="node" style="left:1150px; top:340px; width:300px; height:130px;"><p class="node-t">5 · Hold &amp; alert</p><p class="node-x">SMS to customer</p></div>
+<div class="node" style="left:760px; top:340px; width:300px; height:130px;"><p class="node-t">6 · Analyst</p><p class="node-x">confirms fraud or not</p></div>
+<x-connector x1="280" y1="130" x2="370" y2="130" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="670" y1="130" x2="760" y2="130" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1060" y1="130" x2="1150" y2="130" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1450" y1="130" x2="1490" y2="130" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1300" y1="230" x2="1300" y2="340" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1150" y1="405" x2="1060" y2="405" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="910" y1="340" x2="910" y2="200" style="color:#8A5D00; border-width:4px; border-style:dashed;"></x-connector>
+<p class="lbl" style="left:1452px; top:84px; width:40px; font-weight:700; color:#1B6B70;">No</p>
+<p class="lbl" style="left:1316px; top:268px; width:80px; font-weight:700; color:#1B6B70;">Yes</p>
+<p class="lbl" style="left:930px; top:226px; width:210px; font-weight:700; color:#8A5D00;">7 · New labels retrain the model</p>
+<p class="lbl" style="left:0px; top:330px; width:700px; font-size:28px; color:#44506A;"><b style="color:#14213D;">Supervised learning</b> on millions of past payments labelled “fraud” or “genuine”. Most payments pass straight through; only risky ones stop.</p>
+</div>
+<div class="foot"><p class="ft">Introduction to AI · Module 2 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Walk through one payment: ₹48,000 at 2 a.m. from a new device in another city. Features are extracted, the model gives a risk score, and a threshold decides: low risk is approved instantly; high risk is held, the customer is alerted, and an analyst reviews. The analyst’s verdict becomes a new label that retrains the model — the feedback loop that keeps it current as fraudsters change tactics. Exam question: “Draw a flowchart showing how a bank uses ML to detect fraud.”</aside>
+</section>
 <section id="m2-t2-mcq" class="dark">
 <div class="head">
 <p class="eyebrow">Quick quiz · Module 2 · AI in business</p>
@@ -1170,6 +1347,17 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 </ul></div>
 </div>
 <div class="foot"><p class="ft">Introduction to AI · Module 2</p><div class="pg"></div></div>
+</section>
+<section id="m2-diagrams" class="dark">
+<div class="head">
+<p class="eyebrow">Exam practice · Module 2 · diagrams</p>
+<h2 class="t">Diagrams you should be able to draw</h2>
+</div>
+<div class="grid3" style="">
+<div class="card rise" style="--i:0; gap:8px;"><p class="pill">Slide 52</p><h3 class="ct">Robotics disciplines</h3><p class="cx">Four experts around the robot</p></div><div class="card rise" style="--i:1; gap:8px;"><p class="pill">Slide 53</p><h3 class="ct">A team of models</h3><p class="cx">See → map → decide → talk → act</p></div><div class="card rise" style="--i:2; gap:8px;"><p class="pill">Slide 54</p><h3 class="ct">Sense–think–act</h3><p class="cx">The robot’s loop with its environment</p></div><div class="card rise" style="--i:3; gap:8px;"><p class="pill">Slide 58</p><h3 class="ct">AI value iceberg</h3><p class="cx">Headline AI vs business AI</p></div><div class="card rise" style="--i:4; gap:8px;"><p class="pill">Slide 60</p><h3 class="ct">Fraud flowchart</h3><p class="cx">Score, threshold, review, retrain</p></div><div class="card rise" style="--i:5; gap:8px; background:#F2C14E; border:2px solid #F2C14E;"><p class="tag" style="color:#14213D;">Exam tip</p><p class="cx" style="color:#14213D;">Number every box and label every arrow — examiners award marks for the flow, not the art.</p></div>
+</div>
+<div class="foot"><p class="ft">5 marks each: a neat labelled diagram + 3–4 lines of explanation · answers on the slide numbers shown</p><div class="pg"></div></div>
+<aside>Ask students to pick any two and draw them in the notebook; collect for participation marks.</aside>
 </section>
 <section id="m2-case" class="dark">
 <div class="head">
@@ -1465,6 +1653,39 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 <div class="foot"><p class="ft">Introduction to AI · Module 3</p><div class="pg"></div></div>
 <aside>Language models are probabilistic: they predict a missing word from context. Masked models can guess a missing word regardless of its position, using information on both sides. Autoregressive models predict the next word from the preceding words; GPT models condition each prediction on everything generated so far. How? Statistical learning from vast amounts of text builds a probabilistic map of word associations and dependencies. Early models handled one language; modern ones handle many — including Hindi and Kannada.</aside>
 </section>
+<section id="m3-llmloop" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Topic B</p>
+<h2 class="t">How an LLM writes its answer, token by token</h2>
+</div>
+<!-- 1 0,30,300,150  2 420,30,300,150  3 840,30,340,150  4 1300,30,364,150  5 1300,330,364,150  6 840,330,340,150  D 420,300,300,210 (570,405)  Done 0,330,300,150 -->
+<div class="fade" style="position:relative; width:1664px; height:520px;">
+<div class="node" style="left:0px; top:30px; width:300px; height:150px;"><p class="node-t">1 · Prompt</p><p class="node-x">“The capital of Karnataka is”</p></div>
+<div class="node" style="left:420px; top:30px; width:300px; height:150px;"><p class="node-t">2 · Tokenize</p><p class="node-x">text → tokens → numbers</p></div>
+<div class="node node-hot" style="left:840px; top:30px; width:340px; height:150px;"><p class="node-t">3 · Transformer</p><p class="node-x">attention over every token so far</p></div>
+<div class="node" style="left:1300px; top:30px; width:364px; height:150px;"><p class="node-t">4 · Odds</p><p class="node-x">Bengaluru 92%, Mysuru 4%</p></div>
+<div class="node" style="left:1300px; top:330px; width:364px; height:150px;"><p class="node-t">5 · Pick a token</p><p class="node-x">usually a likely one</p></div>
+<div class="node" style="left:840px; top:330px; width:340px; height:150px;"><p class="node-t">6 · Append it</p><p class="node-x">“…Karnataka is Bengaluru”</p></div>
+<x-shape kind="diamond" style="position:absolute; left:420px; top:300px; width:300px; height:210px; background:#FFF6DE; border:3px solid #8A5D00;"></x-shape>
+<p class="lbl" style="left:480px; top:373px; width:180px; text-align:center; font-size:28px; font-weight:700; color:#14213D; line-height:1.15;">7 · Answer finished?</p>
+<div class="node node-hot" style="left:0px; top:330px; width:300px; height:150px;"><p class="node-t">8 · Show it</p><p class="node-x">the reply you read</p></div>
+<x-connector x1="300" y1="105" x2="420" y2="105" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="720" y1="105" x2="840" y2="105" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1180" y1="105" x2="1300" y2="105" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1482" y1="180" x2="1482" y2="330" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1300" y1="405" x2="1180" y2="405" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="840" y1="405" x2="720" y2="405" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="420" y1="405" x2="300" y2="405" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="570" y1="300" x2="570" y2="240" head="none" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="570" y1="240" x2="1010" y2="240" head="none" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="1010" y1="240" x2="1010" y2="180" style="color:#8A5D00; border-width:4px;"></x-connector>
+<p class="lbl" style="left:600px; top:196px; width:390px; font-weight:700; color:#8A5D00;">No → predict the next token</p>
+<p class="lbl" style="left:318px; top:360px; width:90px; font-weight:700; color:#1B6B70;">Yes</p>
+</div>
+<p class="lead">The loop runs once per token — that’s why answers appear word by word.</p>
+<div class="foot"><p class="ft">Introduction to AI · Module 3 · Probabilities are illustrative · Draw this in the exam</p><div class="pg"></div></div>
+<aside>This puts the autoregressive idea into a flowchart. The prompt is split into tokens (pieces of words) and turned into numbers. The transformer reads all tokens so far using attention, outputs a probability for every possible next token, one is picked, appended, and the loop repeats until the model produces an end-of-answer token. It also explains latency (one loop per token) and hallucination (the model picks likely tokens, not verified facts). Exam question: “With a flowchart, explain how a large language model generates a response.”</aside>
+</section>
 <section id="m3-large" class="dark">
 <div class="head">
 <p class="eyebrow">What makes a language model “large”?</p>
@@ -1584,6 +1805,29 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 <div class="foot"><p class="ft">Introduction to AI · Module 3 · Line thickness is illustrative</p><div class="pg"></div></div>
 <aside>The 2017 paper “Attention Is All You Need” introduced transformers and the attention mechanism: the model assesses how significant each word (or token) in the input is for producing the output, by assigning attention scores. Words with higher scores count more, which lets transformers handle long-range dependencies. Ask the class: “Change ‘tired’ to ‘wide’ — what should ‘it’ point to now?” (The street.) That one-word change is exactly what attention captures. This is the technology that made LLMs like ChatGPT possible.</aside>
 </section>
+<section id="m3-transformer" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Topic C</p>
+<h2 class="t">Inside a transformer (simplified)</h2>
+</div>
+<!-- Text 0,170,240,140  Tok 330,170,280,140  Block 700,30,480,410  Att 740,110,400,130  FF 740,290,400,120  Out 1270,170,394,140 -->
+<div class="fade" style="position:relative; width:1664px; height:460px;">
+<div style="position:absolute; left:700px; top:30px; width:480px; height:410px; box-sizing:border-box; border:3px dashed #1B6B70; border-radius:24px; background:#EAF3F1;"></div>
+<p class="lbl-b" style="left:720px; top:50px; width:440px;">3 · Transformer block × N</p>
+<div class="node" style="left:0px; top:170px; width:240px; height:140px;"><p class="node-t">1 · Text</p><p class="node-x">“Water freezes at”</p></div>
+<div class="node" style="left:330px; top:160px; width:280px; height:160px;"><p class="node-t">2 · Vectors</p><p class="node-x">tokens → embeddings + position</p></div>
+<div class="node node-hot" style="left:740px; top:110px; width:400px; height:130px;"><p class="node-t">Self-attention</p><p class="node-x">each word looks at every other word</p></div>
+<div class="node" style="left:740px; top:290px; width:400px; height:120px;"><p class="node-t">Feed-forward</p><p class="node-x">refines each word’s meaning</p></div>
+<div class="node node-hot" style="left:1270px; top:170px; width:394px; height:140px;"><p class="node-t">4 · Output</p><p class="node-x">probabilities → next word “zero”</p></div>
+<x-connector x1="240" y1="240" x2="330" y2="240" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="610" y1="240" x2="740" y2="175" route="elbow" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="940" y1="240" x2="940" y2="290" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1140" y1="350" x2="1270" y2="240" route="elbow" style="color:#1B6B70; border-width:4px;"></x-connector>
+</div>
+<p class="lead">Stack the block dozens of times: early blocks catch grammar, deeper blocks catch meaning — like the layers in Module 1.</p>
+<div class="foot"><p class="ft">Introduction to AI · Module 3 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>A deliberately simplified view for MBA students. Text becomes tokens, then embeddings (vectors) plus information about each word’s position. Each transformer block has two parts: self-attention, where every word weighs every other word (the “it → animal” slide), and a feed-forward network that refines each word’s representation. Real LLMs stack dozens of these blocks. The final layer turns the result into probabilities for the next token. Link back to deep learning: more layers, more abstract features. Exam question: “Draw a labelled block diagram of a transformer and explain self-attention.”</aside>
+</section>
 <section id="m3-c-mcq" class="dark">
 <div class="head">
 <p class="eyebrow">Quick quiz · Module 3 · Topic C</p>
@@ -1684,6 +1928,17 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 </div>
 <div class="foot"><p class="ft">Introduction to AI · Module 3</p><div class="pg"></div></div>
 </section>
+<section id="m3-diagrams" class="dark">
+<div class="head">
+<p class="eyebrow">Exam practice · Module 3 · diagrams</p>
+<h2 class="t">Diagrams you should be able to draw</h2>
+</div>
+<div class="" style="display:grid; grid-template-columns:repeat(4, 1fr); gap:24px;">
+<div class="card rise" style="--i:0; gap:8px;"><p class="pill">Slide 72</p><h3 class="ct">Diffusion</h3><p class="cx">Noise → picture, step by step</p></div><div class="card rise" style="--i:1; gap:8px;"><p class="pill">Slide 73</p><h3 class="ct">GAN</h3><p class="cx">Generator vs discriminator + feedback</p></div><div class="card rise" style="--i:2; gap:8px;"><p class="pill">Slide 79</p><h3 class="ct">Embedding space</h3><p class="cx">Similar words sit close together</p></div><div class="card rise" style="--i:3; gap:8px;"><p class="pill">Slide 81</p><h3 class="ct">Masked vs autoregressive</h3><p class="cx">Fill the gap vs predict next</p></div><div class="card rise" style="--i:4; gap:8px;"><p class="pill">Slide 82</p><h3 class="ct">LLM generation loop</h3><p class="cx">Prompt → tokens → odds → append</p></div><div class="card rise" style="--i:5; gap:8px;"><p class="pill">Slide 88</p><h3 class="ct">N-grams to transformers</h3><p class="cx">Four steps and their weaknesses</p></div><div class="card rise" style="--i:6; gap:8px;"><p class="pill">Slide 89</p><h3 class="ct">Attention</h3><p class="cx">“it” links to “animal”</p></div><div class="card rise" style="--i:7; gap:8px;"><p class="pill">Slide 90</p><h3 class="ct">Transformer block</h3><p class="cx">Vectors → attention → feed-forward</p></div>
+</div>
+<div class="foot"><p class="ft">5 marks each: a neat labelled diagram + 3–4 lines of explanation · answers on the slide numbers shown</p><div class="pg"></div></div>
+<aside>The LLM generation loop and the GAN are the two most likely long-answer diagrams. Pair the transformer block with the attention slide for a 10-mark question.</aside>
+</section>
 <section id="m3-case" class="dark">
 <div class="head">
 <p class="eyebrow">Module 3 case study · 25 marks</p>
@@ -1772,8 +2027,11 @@ S.forEach((s,i)=>s.querySelectorAll('.pg').forEach(p=>p.dataset.n=i+1));
 // icons
 document.querySelectorAll('x-icon').forEach(el=>{const p=ICONS[el.getAttribute('name')]||ICONS.Check;
  el.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>';});
-document.querySelectorAll('x-shape').forEach(el=>{const k=el.getAttribute('kind');const c=el.style.background||'#8A5D00';el.style.background='none';
- if(k==='arrow-right') el.innerHTML='<svg viewBox="0 0 100 50" preserveAspectRatio="none"><path d="M0 15H60V0L100 25 60 50V35H0z" fill="'+c+'"/></svg>';});
+document.querySelectorAll('x-shape').forEach(el=>{const k=el.getAttribute('kind');const c=el.style.backgroundColor||el.style.background||'#8A5D00';
+ const bw=parseFloat(el.style.borderWidth)||0; const bc=el.style.borderColor||'none'; el.style.background='none'; el.style.border='none';
+ if(k==='arrow-right') el.innerHTML='<svg viewBox="0 0 100 50" preserveAspectRatio="none"><path d="M0 15H60V0L100 25 60 50V35H0z" fill="'+c+'"/></svg>';
+ else if(k==='diamond'){const w=parseFloat(el.style.width),h=parseFloat(el.style.height),i=bw;
+  el.innerHTML=`<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><polygon points="${w/2},${i} ${w-i},${h/2} ${w/2},${h-i} ${i},${h/2}" fill="${c}" stroke="${bc}" stroke-width="${bw}" stroke-linejoin="round"/></svg>`;}});
 // connectors
 const NS='http://www.w3.org/2000/svg';
 function arrowSvg(w,h,pts,color,sw,dash,headS,headE){
