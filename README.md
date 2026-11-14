@@ -1,0 +1,24 @@
+# Introduction to AI — Interactive Lecture Deck
+
+Emerging Technologies (MBA · PGDM 2025–27) — Vipin Kamalasanan
+
+An interactive, browser-based slide deck covering:
+
+- **Module 1 — Foundations:** what AI is, history from Turing to Gemini 4, AI vs ML vs data science, types of machine learning, deep learning
+- **Module 2 — AI in the real world:** robotics and the business AI that creates most of the value
+- **Module 3 — Generative AI & LLMs:** diffusion, GANs, NLP, embeddings, language models, transformers and attention
+
+Every topic ends with clickable MCQs (instant feedback + score), five-mark exam questions with model answers, and each module closes with a 25-mark case study.
+
+## Controls
+
+| Key | Action |
+|---|---|
+| → / Space / click | Next (also reveals step-by-step items) |
+| ← / Backspace | Previous |
+| M | Slide menu |
+| N | Speaker notes |
+| F | Full screen |
+| Home / End | First / last slide |
+
+Swipe works on phones and tablets. Link to a slide with `#slide-N`.
