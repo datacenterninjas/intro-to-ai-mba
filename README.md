@@ -1,4 +1,4 @@
-# Introduction to AI — Interactive Lecture Deck
+# Introduction to AI & IoT — Interactive Lecture Deck
 
 Emerging Technologies (MBA · PGDM 2025–27) — Vipin Kamalasanan
 
@@ -7,6 +7,7 @@ An interactive, browser-based slide deck covering:
 - **Module 1 — Foundations:** what AI is, history from Turing to Gemini 4, AI vs ML vs data science, types of machine learning, deep learning
 - **Module 2 — AI in the real world:** robotics and the business AI that creates most of the value
 - **Module 3 — Generative AI & LLMs:** diffusion, GANs, NLP, embeddings, language models, transformers and attention
+- **Module 4 — Internet of Things:** IoT architecture (4 layers), edge vs cloud, sensors and actuators, data pipeline, connectivity, MQTT, business applications in India, predictive maintenance, AIoT and risks
 
 Includes a 13-slide neural-network deep dive (neurons, weights, bias, sigmoid vs ReLU, parameters) and 11 exam-ready flowcharts and diagrams (with a "draw these" practice slide per module). Every topic ends with clickable MCQs (instant feedback + score), five-mark exam questions with model answers, and each module closes with a 25-mark case study.
 

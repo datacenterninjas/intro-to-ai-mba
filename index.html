@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Introduction to AI — Emerging Technologies (MBA)</title>
-<meta name="description" content="Interactive lecture deck: Introduction to AI — Modules 1–3 (foundations, AI in the real world, generative AI and LLMs), with exam diagrams, a neural-network deep dive and quizzes.">
+<meta name="description" content="Interactive lecture deck: Introduction to AI — Modules 1–4 (foundations, AI in the real world, generative AI and LLMs, Internet of Things), with exam diagrams, a neural-network deep dive and quizzes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Inter:wght@400;600;700&display=swap">
 <style>
@@ -219,8 +219,8 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 <div class="card rise" style="--i:0; background:#0E1A33; border:2px solid #0E1A33;"><p class="tag" style="color:#F2C14E;">Module 1 · Today</p><h3 class="ct" style="color:#F4F1EA;">Foundations</h3><p class="cx" style="color:#BFD0E0;">What AI is, its history, AI vs ML vs data science, types of ML, deep learning</p></div>
 <div class="card rise" style="--i:1;"><p class="tag">Module 2</p><h3 class="ct">AI in the real world</h3><p class="cx">Robotics, self-driving, and the “boring” AI that makes most of the money</p></div>
 <div class="card rise" style="--i:2;"><p class="tag">Module 3</p><h3 class="ct">Generative AI &amp; LLMs</h3><p class="cx">NLP, embeddings, language models, transformers, the ChatGPT story</p></div>
-<div class="card rise" style="--i:3;"><p class="tag">Module 4</p><h3 class="ct">Building with LLMs</h3><p class="cx">How LLMs are built; prompting vs RAG vs fine-tuning; buy vs make</p></div>
-<div class="card rise" style="--i:4;"><p class="tag">Module 5</p><h3 class="ct">Limits &amp; the AI toolkit</h3><p class="cx">Hallucinations, cost, latency, APIs, MCP, vector DBs, open vs closed, agents</p></div>
+<div class="card rise" style="--i:3;"><p class="tag">Module 4</p><h3 class="ct">Internet of Things</h3><p class="cx">IoT architecture, data collection and business applications</p></div>
+<div class="card rise" style="--i:4;"><p class="tag">Module 5</p><h3 class="ct">Building with AI</h3><p class="cx">Prompting vs RAG vs fine-tuning, APIs, MCP, agents, open vs closed</p></div>
 <div class="card rise" style="--i:5;"><p class="tag">Module 6</p><h3 class="ct">People, ethics, future</h3><p class="cx">AI careers, ethics and regulation, where the industry is heading</p></div>
 </div>
 <div class="foot"><p class="ft">Introduction to AI · Course map</p><div class="pg"></div></div>
@@ -2047,10 +2047,529 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 </div>
 <div class="card rise" style="--i:5; flex-direction:row; align-items:center; gap:24px;">
 <x-icon name="PaperPlane" style="color:#F2C14E; width:56px; height:56px;"></x-icon>
-<p class="cx" style="color:#F4F1EA;"><b>Next · Module 4:</b> how an LLM is built, and when to use prompt engineering, RAG or fine-tuning.</p>
+<p class="cx" style="color:#F4F1EA;"><b>Next · Module 4:</b> the Internet of Things — how billions of sensors collect the data that AI learns from.</p>
 </div>
 <div class="foot"><p class="ft">Introduction to AI · Module 3</p><div class="pg"></div></div>
 <aside>Exit ticket: “Explain to your parents, in one sentence, how ChatGPT writes an answer.” Good answers mention predicting the next word from context.</aside>
+</section>
+<section data-section="Module 4 · Topic A — What IoT is: definition, history, four-layer architecture, edge vs cloud" id="m4-cover" class="dark" style="justify-content:center;" data-transition="fade">
+<div class="head rise" style="gap:28px; width:1500px;">
+<p class="eyebrow">Module 4</p>
+<h2 class="mega">The Internet of Things</h2>
+<p class="lead">Topic A · What IoT is and how it is built (architecture)<br>Topic B · How IoT collects and moves data<br>Topic C · Business applications, value and risks</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · IoT</p><div class="pg"></div></div>
+<aside>Hook: “How many internet-connected things did you use before reaching class today?” Phone, smartwatch, FASTag on the cab, the smart meter at home, the Metro card gate, the delivery app tracking a rider. IoT is the bridge between the physical world and the AI we studied in Modules 1–3: IoT collects the data, AI makes sense of it.</aside>
+</section>
+<section id="m4-what" class="light">
+<div class="head">
+<p class="eyebrow">Module 4 · Topic A · What is IoT?</p>
+<h2 class="t">Everyday things that sense, connect and act</h2>
+</div>
+<div class="row rise" style="--i:0; gap:16px; align-items:center;">
+<div class="card grow" style="align-items:center;"><x-icon name="Home" style="color:#1B6B70; width:56px; height:56px;"></x-icon><p class="ct">Thing</p><p class="cx" style="text-align:center;">a meter, car, machine, cow</p></div>
+<p class="mega" style="color:#8A5D00; width:60px; text-align:center;">+</p>
+<div class="card grow" style="align-items:center;"><x-icon name="Activity" style="color:#1B6B70; width:56px; height:56px;"></x-icon><p class="ct">Sensors</p><p class="cx" style="text-align:center;">measure the world</p></div>
+<p class="mega" style="color:#8A5D00; width:60px; text-align:center;">+</p>
+<div class="card grow" style="align-items:center;"><x-icon name="Cloud" style="color:#1B6B70; width:56px; height:56px;"></x-icon><p class="ct">Internet</p><p class="cx" style="text-align:center;">sends data anywhere</p></div>
+<p class="mega" style="color:#8A5D00; width:60px; text-align:center;">=</p>
+<div class="card grow" style="align-items:center; background:#0E1A33; border:2px solid #0E1A33;"><x-icon name="Lightbulb" style="color:#F2C14E; width:56px; height:56px;"></x-icon><p class="ct" style="color:#F4F1EA;">Smart thing</p><p class="cx" style="text-align:center; color:#BFD0E0;">can be monitored and controlled</p></div>
+</div>
+<div class="grid3">
+<div class="card rise" style="--i:1;"><p class="year">21.1 bn</p><p class="cx">connected IoT devices worldwide in 2025</p></div>
+<div class="card rise" style="--i:2;"><p class="year">~39 bn</p><p class="cx">expected by 2030 (about 13% growth a year)</p></div>
+<div class="card rise" style="--i:3;"><p class="year">6.23 cr</p><p class="cx">active FASTag users in India (June 2026)</p></div>
+</div>
+<div class="foot"><p class="ft">Sources: IoT Analytics, State of IoT 2025 · Lok Sabha reply via Business Today (31 Jul 2026)</p><div class="pg"></div></div>
+<aside>IoT is a network of physical objects fitted with sensors, software and connectivity so they can collect and exchange data over the internet — and often be controlled remotely. The “thing” can be anything: an electricity meter, a truck, a factory motor, even a dairy cow with a health collar. IoT Analytics estimated 21.1 billion connected IoT devices in 2025 (up 14%), heading to about 39 billion by 2030. Indian example everyone knows: FASTag — an RFID sticker read by toll-plaza readers, with 6.23 crore active users by June 2026. Ask: “Is your smartphone an IoT device?” (It is a connected device; IoT usually means things other than phones and PCs.)</aside>
+</section>
+<section id="m4-evolution" class="dark">
+<div class="head">
+<p class="eyebrow">A short history of IoT</p>
+<h2 class="t">From a vending machine to 21 billion things</h2>
+</div>
+<div class="row" style="gap:28px;">
+<div class="tl rise" style="--i:0;"><p class="year">1982</p><h3 class="ct">Coke machine</h3><p class="cx">Carnegie Mellon students connect a vending machine to check if drinks are cold.</p></div>
+<div class="tl rise" style="--i:1;"><p class="year">1999</p><h3 class="ct">Name coined</h3><p class="cx">Kevin Ashton calls RFID-tracked supply chains the “Internet of Things”.</p></div>
+<div class="tl rise" style="--i:2;"><p class="year">2008</p><h3 class="ct">Tipping point</h3><p class="cx">Around 2008–09, connected things outnumber people (Cisco).</p></div>
+<div class="tl rise" style="--i:3;"><p class="year">2010s</p><h3 class="ct">Smart everything</h3><p class="cx">Cheap sensors, smartphones and cloud: smart homes, wearables, factories.</p></div>
+<div class="tl rise" style="--i:4;"><p class="year">2026</p><h3 class="ct">AIoT</h3><p class="cx">5G, edge AI and smart meters at national scale.</p></div>
+</div>
+<div class="card rise" style="--i:5; flex-direction:row; align-items:center; gap:28px;">
+<x-icon name="Lightbulb" style="color:#F2C14E; width:56px; height:56px;"></x-icon>
+<p class="cx" style="color:#F4F1EA;"><b>Why now?</b> Sensors became cheap, chips small and power-efficient, connectivity everywhere, and cloud storage nearly free — the same “ingredients” story as AI.</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · IoT</p><div class="pg"></div></div>
+<aside>In 1982 students at Carnegie Mellon connected a Coke vending machine to the network so they could check whether it was stocked and the drinks were cold — often called the first IoT device. In 1999 Kevin Ashton, working on RFID for Procter &amp; Gamble’s supply chain, coined the phrase “Internet of Things”. Cisco’s IBSG estimated that IoT was “born” between 2008 and 2009, when connected things first outnumbered people. Then smartphones, cheap sensors and cloud platforms made it mainstream. Link to Module 1: the same three ingredients — data, compute, connectivity — drive both AI and IoT.</aside>
+</section>
+<section id="m4-arch" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · IoT architecture</p>
+<h2 class="t">The four-layer IoT architecture</h2>
+</div>
+<!-- L4 0,40,1000,105  L3 0,185,1000,105  L2 0,330,1000,105  L1 0,475,1000,105 ; examples 1120 -->
+<div class="fade" style="position:relative; width:1664px; height:580px;">
+<p class="lbl-b" style="left:1120px; top:0px; width:544px; text-align:left; color:#8A5D00;">Example: vaccine cold chain</p>
+<div class="node node-hot" style="left:0px; top:40px; width:1000px; height:105px; padding:14px 24px;"><p class="node-t">4 · Application layer</p><p class="node-x">dashboards, mobile apps, alerts, business decisions</p></div>
+<div class="node" style="left:0px; top:185px; width:1000px; height:105px; padding:14px 24px;"><p class="node-t">3 · Processing layer (edge + cloud)</p><p class="node-x">store, analyse, apply rules and AI/ML models</p></div>
+<div class="node" style="left:0px; top:330px; width:1000px; height:105px; padding:14px 24px;"><p class="node-t">2 · Network layer</p><p class="node-x">gateways + Wi-Fi, Bluetooth, 4G/5G, LoRaWAN, NB-IoT</p></div>
+<div class="node" style="left:0px; top:475px; width:1000px; height:105px; padding:14px 24px; background:#DCEDEB;"><p class="node-t">1 · Perception (sensing) layer</p><p class="node-x">sensors and actuators: temperature, GPS, RFID, cameras, motors</p></div>
+<div class="node" style="left:1120px; top:40px; width:544px; height:105px; padding:14px 24px;"><p class="node-x">Manager gets an SMS; dashboard shows the truck in red</p></div>
+<div class="node" style="left:1120px; top:185px; width:544px; height:105px; padding:14px 24px;"><p class="node-x">Cloud rule: temperature above 8 °C for 10 minutes → alert</p></div>
+<div class="node" style="left:1120px; top:330px; width:544px; height:105px; padding:14px 24px;"><p class="node-x">Gateway in the truck sends readings over 4G every minute</p></div>
+<div class="node" style="left:1120px; top:475px; width:544px; height:105px; padding:14px 24px;"><p class="node-x">Temperature sensor inside each vaccine box</p></div>
+<x-connector x1="300" y1="475" x2="300" y2="435" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="300" y1="330" x2="300" y2="290" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="300" y1="185" x2="300" y2="145" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="700" y1="145" x2="700" y2="185" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="700" y1="290" x2="700" y2="330" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="700" y1="435" x2="700" y2="475" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="1000" y1="92" x2="1120" y2="92" head="none" style="color:#B9B2A3; border-width:2px; border-style:dashed;"></x-connector>
+<x-connector x1="1000" y1="237" x2="1120" y2="237" head="none" style="color:#B9B2A3; border-width:2px; border-style:dashed;"></x-connector>
+<x-connector x1="1000" y1="382" x2="1120" y2="382" head="none" style="color:#B9B2A3; border-width:2px; border-style:dashed;"></x-connector>
+<x-connector x1="1000" y1="527" x2="1120" y2="527" head="none" style="color:#B9B2A3; border-width:2px; border-style:dashed;"></x-connector>
+<p class="lbl" style="left:320px; top:0px; width:300px; font-weight:700; color:#1B6B70;">data flows up ↑</p>
+<p class="lbl" style="left:720px; top:0px; width:360px; font-weight:700; color:#8A5D00;">commands flow down ↓</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · Some books use 3 layers (perception, network, application) · Draw this in the exam</p><div class="pg"></div></div>
+<aside>The most-asked IoT exam diagram. Draw it bottom-up. 1 Perception: sensors measure (temperature, location, motion) and actuators act (open a valve, stop a motor). 2 Network: gateways and connectivity carry the data. 3 Processing (middleware): edge devices and the cloud store and analyse data, applying rules and AI. 4 Application: what people see and use — dashboards, alerts, apps — where business decisions happen. Data flows up; commands flow back down to the actuators. Some textbooks show a 3-layer version (perception, network, application) or a 5-layer version that adds a business layer on top; all are acceptable if labelled. Walk through the vaccine cold-chain example on the right.</aside>
+</section>
+<section id="m4-edgecloud" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · where is data processed?</p>
+<h2 class="t">Device, edge and cloud: three places to think</h2>
+</div>
+<!-- D 0,40,420,180  E 622,40,420,180  C 1244,40,420,180 -->
+<div class="fade" style="position:relative; width:1664px; height:240px;">
+<div class="node" style="left:0px; top:40px; width:420px; height:180px; background:#DCEDEB;"><p class="node-t">1 · Devices</p><p class="node-x">sensors and actuators on the machine, meter or vehicle</p></div>
+<div class="node node-hot" style="left:622px; top:40px; width:420px; height:180px;"><p class="node-t">2 · Edge gateway</p><p class="node-x">nearby “fog” box: filters, decides in milliseconds</p></div>
+<div class="node" style="left:1244px; top:40px; width:420px; height:180px;"><p class="node-t">3 · Cloud</p><p class="node-x">huge storage, dashboards, AI model training</p></div>
+<x-connector x1="420" y1="130" x2="622" y2="130" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1042" y1="130" x2="1244" y2="130" style="color:#1B6B70; border-width:4px;"></x-connector>
+<p class="lbl" style="left:436px; top:84px; width:170px; text-align:center; font-weight:700; color:#1B6B70;">raw readings</p>
+<p class="lbl" style="left:1056px; top:60px; width:176px; text-align:center; font-weight:700; color:#1B6B70;">summaries &amp; alerts</p>
+</div>
+<table style="font-size:28px; color:#14213D;">
+<tr><th style="width:22%;"></th><th style="width:39%;">Edge (near the device)</th><th style="width:39%;">Cloud (remote data centre)</th></tr>
+<tr><td><b>Speed</b></td><td>Milliseconds</td><td>Seconds, depends on network</td></tr>
+<tr><td><b>Works offline?</b></td><td>Yes</td><td>No</td></tr>
+<tr><td><b>Best for</b></td><td>Instant safety decisions</td><td>Big analytics, AI training, reports</td></tr>
+<tr><td><b>Example</b></td><td>Factory arm stops when a hand enters</td><td>Monthly energy-use report for 1 lakh homes</td></tr>
+</table>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Not all data should travel to the cloud. Edge computing processes data close to where it is generated — on the device or a nearby gateway — so decisions happen in milliseconds and keep working if the internet drops. Fog computing is the layer of local gateways and servers between devices and cloud (the terms are often used together). The cloud offers almost unlimited storage and compute for dashboards, long-term trends and training AI models. Most real systems are hybrid: decide fast at the edge, learn slowly in the cloud. It also cuts cost — a CCTV camera that sends only “person detected” events instead of 24-hour video saves bandwidth. Exam question: “Differentiate edge and cloud computing in IoT with a diagram.”</aside>
+</section>
+<section id="m4-a-mcq" class="dark">
+<div class="head">
+<p class="eyebrow">Quick quiz · Module 4 · Topic A</p>
+<h2 class="t">Check your understanding</h2>
+</div>
+<div class="grid2">
+<div class="qcard rise" style="--i:0;"><p class="qt"><span class="qn">Q1.</span> Who coined the term “Internet of Things” in 1999?</p><p class="op">(a) Tim Berners-Lee</p><p class="op">(b) Kevin Ashton</p><p class="op">(c) Alan Turing</p><p class="op">(d) Elon Musk</p></div><div class="qcard rise" style="--i:1;"><p class="qt"><span class="qn">Q2.</span> In the four-layer IoT architecture, sensors and actuators belong to the:</p><p class="op">(a) Application layer</p><p class="op">(b) Network layer</p><p class="op">(c) Perception layer</p><p class="op">(d) Processing layer</p></div><div class="qcard rise" style="--i:2;"><p class="qt"><span class="qn">Q3.</span> A factory robot arm must stop within milliseconds. Where should that decision run?</p><p class="op">(a) In the cloud</p><p class="op">(b) At the edge</p><p class="op">(c) In an email</p><p class="op">(d) In a monthly report</p></div><div class="qcard rise" style="--i:3;"><p class="qt"><span class="qn">Q4.</span> Which layer shows dashboards and alerts to managers?</p><p class="op">(a) Perception layer</p><p class="op">(b) Network layer</p><p class="op">(c) Processing layer</p><p class="op">(d) Application layer</p></div>
+</div>
+<div class="foot"><p class="ft">Answers on the next slide</p><div class="pg"></div></div>
+<aside>Two minutes, notebook answers, then a show of hands per option.</aside>
+</section>
+<section id="m4-a-ans" class="light">
+<div class="head">
+<p class="eyebrow">Answers · Topic A quiz</p>
+<h2 class="t">How did you do?</h2>
+</div>
+<div class="col" style="gap:0px;">
+<div class="arow"><p class="abadge">Q1 · b</p><p class="atext"><span class="atext-b">Kevin Ashton,</span> while working on RFID for Procter &amp; Gamble’s supply chain.</p></div><div class="arow"><p class="abadge">Q2 · c</p><p class="atext"><span class="atext-b">Perception (sensing) layer:</span> it measures the physical world and acts on it.</p></div><div class="arow"><p class="abadge">Q3 · b</p><p class="atext"><span class="atext-b">At the edge.</span> Close to the device, it is fast and works even if the internet drops.</p></div><div class="arow"><p class="abadge">Q4 · d</p><p class="atext"><span class="atext-b">Application layer,</span> where people see the data and make business decisions.</p></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · IoT</p><div class="pg"></div></div>
+</section>
+<section data-section="Module 4 · Topic B — IoT data collection: sensors and actuators, data pipeline, connectivity, MQTT" id="m4-sensors" class="light">
+<div class="head">
+<p class="eyebrow">Module 4 · Topic B · Data collection</p>
+<h2 class="t">Sensors sense; actuators act</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0; gap:14px;">
+<p class="tag">Sensors · physical world → data</p>
+<table style="font-size:28px; color:#14213D;">
+<tr><th style="width:45%;">Sensor</th><th style="width:55%;">Business use</th></tr>
+<tr><td>Temperature</td><td>Cold-chain trucks</td></tr>
+<tr><td>GPS</td><td>Rider tracking</td></tr>
+<tr><td>RFID / NFC</td><td>FASTag, Metro cards</td></tr>
+<tr><td>Vibration</td><td>Machine health</td></tr>
+<tr><td>Camera</td><td>Number plates</td></tr>
+<tr><td>Soil moisture</td><td>Smart irrigation</td></tr>
+</table>
+</div>
+<div class="card rise" style="--i:1; gap:14px; border:3px solid #8A5D00; background:#FFF6DE;">
+<p class="tag" style="color:#8A5D00;">Actuators · data → physical action</p>
+<table style="font-size:28px; color:#14213D;">
+<tr><th style="width:45%;">Actuator</th><th style="width:55%;">What it does</th></tr>
+<tr><td>Motor</td><td>Moves a conveyor</td></tr>
+<tr><td>Valve</td><td>Opens drip lines</td></tr>
+<tr><td>Relay / switch</td><td>Cuts power remotely</td></tr>
+<tr><td>Smart lock</td><td>Opens a door by app</td></tr>
+<tr><td>Buzzer / light</td><td>Warns a worker</td></tr>
+<tr><td>Boom barrier</td><td>Lifts at tolls</td></tr>
+</table>
+</div>
+</div>
+<p class="lead rise" style="--i:2;">A FASTag lane uses both: the RFID reader <b style="color:#14213D;">senses</b> the tag, the barrier <b style="color:#14213D;">acts</b>.</p>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · IoT</p><div class="pg"></div></div>
+<aside>Data collection starts at the edge of the physical world. A sensor converts a physical quantity — temperature, location, motion, light — into an electrical signal and then into numbers (analog-to-digital conversion). An actuator does the reverse: it takes a digital command and produces physical action — turning a motor, opening a valve, switching a relay. Smart meters are interesting: they sense consumption and can also act, by remotely disconnecting or reconnecting supply for prepaid customers. Ask: “Name one sensor and one actuator in your phone.” (Accelerometer, camera, GPS; vibration motor, speaker.)</aside>
+</section>
+<section id="m4-pipeline" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · IoT data pipeline</p>
+<h2 class="t">From a reading to a decision: the IoT data flow</h2>
+</div>
+<!-- 1 0,30,368,150  2 432,30,368,150  3 864,30,368,150  4 1296,30,368,150  5 1296,330,368,150  6 864,330,368,150  7 432,330,368,150 -->
+<div class="fade" style="position:relative; width:1664px; height:520px;">
+<div class="node" style="left:0px; top:30px; width:368px; height:150px; background:#DCEDEB;"><p class="node-t">1 · Sense</p><p class="node-x">sensor takes a reading</p></div>
+<div class="node" style="left:432px; top:30px; width:368px; height:150px;"><p class="node-t">2 · Convert</p><p class="node-x">analog signal → digital number</p></div>
+<div class="node" style="left:864px; top:30px; width:368px; height:150px;"><p class="node-t">3 · Filter at edge</p><p class="node-x">drop noise, average, compress</p></div>
+<div class="node" style="left:1296px; top:30px; width:368px; height:150px;"><p class="node-t">4 · Transmit</p><p class="node-x">gateway sends via MQTT or HTTP</p></div>
+<div class="node" style="left:1296px; top:330px; width:368px; height:150px;"><p class="node-t">5 · Store</p><p class="node-x">cloud time-series database</p></div>
+<div class="node node-hot" style="left:864px; top:330px; width:368px; height:150px;"><p class="node-t">6 · Analyse</p><p class="node-x">dashboards, rules, AI models</p></div>
+<div class="node node-hot" style="left:432px; top:330px; width:368px; height:150px;"><p class="node-t">7 · Act</p><p class="node-x">alert a person or command an actuator</p></div>
+<x-connector x1="368" y1="105" x2="432" y2="105" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="800" y1="105" x2="864" y2="105" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1232" y1="105" x2="1296" y2="105" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1480" y1="180" x2="1480" y2="330" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1296" y1="405" x2="1232" y2="405" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="864" y1="405" x2="800" y2="405" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="432" y1="405" x2="184" y2="180" route="hv" style="color:#8A5D00; border-width:4px; border-style:dashed;"></x-connector>
+<p class="lbl" style="left:24px; top:420px; width:380px; font-weight:700; color:#8A5D00;">8 · Feedback: the device changes what it does</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Walk one reading through a smart farm. 1 A soil-moisture sensor measures. 2 The analog voltage becomes a digital number. 3 The edge gateway drops noisy spikes and averages readings every 10 minutes, which saves battery and data. 4 It transmits over LoRaWAN or 4G using a lightweight protocol such as MQTT. 5 The cloud stores the stream in a time-series database. 6 Dashboards, rules and AI models analyse it (“soil below 30% and no rain forecast”). 7 The system acts — an SMS to the farmer or a command to open the drip valve. 8 That action changes the field, so the loop continues. Exam question: “With a neat diagram, explain how data flows in an IoT system.”</aside>
+</section>
+<section id="m4-connect" class="light">
+<div class="head">
+<p class="eyebrow">Connectivity · how data travels</p>
+<h2 class="t">Choosing a network: range vs power vs speed</h2>
+</div>
+<table style="font-size:28px; color:#14213D;">
+<tr><th style="width:22%;">Technology</th><th style="width:17%;">Typical range</th><th style="width:14%;">Power use</th><th style="width:15%;">Data rate</th><th style="width:32%;">Typical use</th></tr>
+<tr><td><b>Bluetooth LE</b></td><td>10–50 m</td><td>Very low</td><td>Medium</td><td>Wearables, beacons</td></tr>
+<tr><td><b>Wi-Fi</b></td><td>~50 m indoors</td><td>High</td><td>High</td><td>Smart homes, CCTV</td></tr>
+<tr><td><b>Zigbee / Thread</b></td><td>10–100 m mesh</td><td>Low</td><td>Low</td><td>Smart bulbs, home sensors</td></tr>
+<tr><td><b>LoRaWAN</b></td><td>2–15 km</td><td>Very low</td><td>Very low</td><td>Farms, meters, smart cities</td></tr>
+<tr><td><b>NB-IoT / LTE-M</b></td><td>Cellular (km)</td><td>Low</td><td>Low</td><td>Smart meters, asset trackers</td></tr>
+<tr><td><b>4G / 5G</b></td><td>Cellular (km)</td><td>High</td><td>Very high</td><td>Vehicles, live video</td></tr>
+</table>
+<div class="grid2 rise" style="--i:1;">
+<div class="card" style="flex-direction:row; align-items:center; gap:20px;"><x-icon name="Chart" style="color:#1B6B70; width:48px; height:48px;"></x-icon><p class="cx"><b style="color:#14213D;">2025 mix:</b> Wi-Fi 32%, Bluetooth 24%, cellular 22% of IoT connections.</p></div>
+<div class="card" style="flex-direction:row; align-items:center; gap:20px;"><x-icon name="Lightbulb" style="color:#8A5D00; width:48px; height:48px;"></x-icon><p class="cx"><b style="color:#14213D;">Rule of thumb:</b> long range + long battery life = low data rate.</p></div>
+</div>
+<div class="foot"><p class="ft">Ranges are typical, not limits · Source for mix: IoT Analytics, State of IoT 2025</p><div class="pg"></div></div>
+<aside>There is no single best network — it is a trade-off between range, power consumption and data rate. A battery-powered soil sensor in a village needs years of battery life and sends a few bytes an hour, so LoRaWAN or NB-IoT fits. A CCTV camera needs high bandwidth and mains power, so Wi-Fi or 4G/5G fits. Smart electricity meters in India commonly use cellular (NB-IoT/4G) or RF mesh. Matter is the newer smart-home standard that runs over Wi-Fi and Thread so devices from different brands work together. IoT Analytics’ 2025 report: Wi-Fi 32%, Bluetooth 24% and cellular IoT 22% of connections — nearly 80% together. Likely exam question: “Compare any three IoT communication technologies.”</aside>
+</section>
+<section id="m4-mqtt" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · the language of IoT</p>
+<h2 class="t">MQTT: publish, broker, subscribe</h2>
+</div>
+<!-- P 0,(40|205|370),360,115  B 652,172,360,180  S 1304,(40|205|370),360,115 -->
+<div class="fade" style="position:relative; width:1664px; height:500px;">
+<p class="lbl-b" style="left:0px; top:0px; width:360px; text-align:left;">Publishers (devices)</p>
+<p class="lbl-b" style="left:1304px; top:0px; width:360px; text-align:right;">Subscribers (apps)</p>
+<p class="lbl-b" style="left:652px; top:132px; width:360px; color:#8A5D00;">The broker</p>
+<div class="node" style="left:0px; top:40px; width:360px; height:115px; padding:14px 22px;"><p class="node-t">Temp sensor</p><p class="node-x">topic: truck7/temp</p></div>
+<div class="node" style="left:0px; top:205px; width:360px; height:115px; padding:14px 22px;"><p class="node-t">Door sensor</p><p class="node-x">topic: truck7/door</p></div>
+<div class="node" style="left:0px; top:370px; width:360px; height:115px; padding:14px 22px;"><p class="node-t">GPS tracker</p><p class="node-x">topic: truck7/gps</p></div>
+<div class="node node-hot" style="left:652px; top:172px; width:360px; height:180px; align-items:center;"><p class="node-t" style="text-align:center;">MQTT broker</p><p class="node-x" style="text-align:center;">receives every message and routes it by topic</p></div>
+<div class="node" style="left:1304px; top:40px; width:360px; height:115px; padding:14px 22px;"><p class="node-t">Live dashboard</p><p class="node-x">listens to truck7/#</p></div>
+<div class="node" style="left:1304px; top:205px; width:360px; height:115px; padding:14px 22px;"><p class="node-t">Alert service</p><p class="node-x">listens to truck7/temp</p></div>
+<div class="node" style="left:1304px; top:370px; width:360px; height:115px; padding:14px 22px;"><p class="node-t">Database</p><p class="node-x">listens to all topics</p></div>
+<x-connector x1="360" y1="97" x2="652" y2="212" route="elbow" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="360" y1="262" x2="652" y2="262" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="360" y1="427" x2="652" y2="312" route="elbow" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1012" y1="212" x2="1304" y2="97" route="elbow" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="1012" y1="262" x2="1304" y2="262" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="1012" y1="312" x2="1304" y2="427" route="elbow" style="color:#8A5D00; border-width:4px;"></x-connector>
+</div>
+<p class="lead">Devices and apps never talk directly: the broker routes messages by topic. Light, fast and fine on weak networks.</p>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>MQTT (Message Queuing Telemetry Transport) is the most popular IoT messaging protocol. Devices publish small messages to named topics (truck7/temp). A central broker receives them and forwards each message to every app that subscribed to that topic. Benefits: devices don’t need to know who is listening, messages are tiny, and it copes with patchy mobile networks — ideal for battery-powered sensors. Analogy: a WhatsApp group admin — you post once to the group (topic), everyone subscribed receives it. HTTP, by contrast, is request–response: each device must call each server, which is heavier. Exam question: “Explain the publish–subscribe model of MQTT with a diagram.”</aside>
+</section>
+<section id="m4-data" class="dark">
+<div class="head">
+<p class="eyebrow">What IoT data looks like</p>
+<h2 class="t">IoT data is fast, endless and messy</h2>
+</div>
+<div class="grid3">
+<div class="card rise" style="--i:0;"><p class="tag">Volume</p><h3 class="ct">Never stops</h3><p class="cx">One meter reading every 15 min = 35,000 readings a year, per home.</p></div>
+<div class="card rise" style="--i:1;"><p class="tag">Velocity</p><h3 class="ct">Real time</h3><p class="cx">Decisions in seconds: a leak, a theft, a breakdown.</p></div>
+<div class="card rise" style="--i:2;"><p class="tag">Variety</p><h3 class="ct">Many formats</h3><p class="cx">Numbers, locations, images, video, sound.</p></div>
+<div class="card rise" style="--i:3;"><p class="tag">Veracity</p><h3 class="ct">Noisy sensors</h3><p class="cx">Gaps, drift and faulty readings must be cleaned.</p></div>
+<div class="card rise" style="--i:4;"><p class="tag">Time-series</p><h3 class="ct">Time matters</h3><p class="cx">Every value has a timestamp; trends beat single points.</p></div>
+<div class="card rise" style="--i:5; background:#F2C14E; border:2px solid #F2C14E;"><p class="tag" style="color:#14213D;">Collection challenges</p><h3 class="ct" style="color:#14213D;">Battery, network, privacy</h3><p class="cx" style="color:#14213D;">Sensors run on batteries, villages lose signal, and personal data needs consent.</p></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · IoT</p><div class="pg"></div></div>
+<aside>IoT is a big-data problem. The four Vs apply: volume (a smart meter reading every 15 minutes gives 96 readings a day, about 35,000 a year per home — multiply by crores of homes), velocity (real-time streams), variety (numbers, GPS, images, audio) and veracity (sensors fail, drift out of calibration, or lose connection, so data needs cleaning). It is also time-series data, so databases built for timestamps are used. Collection challenges: battery life, patchy connectivity in rural areas, data costs, and privacy — India’s Digital Personal Data Protection Act, 2023 requires consent and purpose limits for personal data, such as the electricity-use patterns of a household. Link to Module 1: this is the “data” ingredient that feeds AI.</aside>
+</section>
+<section id="m4-b-mcq" class="dark">
+<div class="head">
+<p class="eyebrow">Quick quiz · Module 4 · Topic B</p>
+<h2 class="t">Check your understanding</h2>
+</div>
+<div class="grid2">
+<div class="qcard rise" style="--i:0;"><p class="qt"><span class="qn">Q1.</span> Which device turns a digital command into physical action?</p><p class="op">(a) Sensor</p><p class="op">(b) Actuator</p><p class="op">(c) Router</p><p class="op">(d) Database</p></div><div class="qcard rise" style="--i:1;"><p class="qt"><span class="qn">Q2.</span> A soil sensor in a village must run 5 years on battery and send tiny data. Best fit:</p><p class="op">(a) Wi-Fi</p><p class="op">(b) 4G video link</p><p class="op">(c) LoRaWAN</p><p class="op">(d) HDMI</p></div><div class="qcard rise" style="--i:2;"><p class="qt"><span class="qn">Q3.</span> In MQTT, the component that routes messages by topic is the:</p><p class="op">(a) Publisher</p><p class="op">(b) Subscriber</p><p class="op">(c) Broker</p><p class="op">(d) Actuator</p></div><div class="qcard rise" style="--i:3;"><p class="qt"><span class="qn">Q4.</span> Why do IoT gateways filter data at the edge before sending it?</p><p class="op">(a) To make data messier</p><p class="op">(b) To save bandwidth and battery</p><p class="op">(c) To delete all data</p><p class="op">(d) To slow the network</p></div>
+</div>
+<div class="foot"><p class="ft">Answers on the next slide</p><div class="pg"></div></div>
+<aside>Two minutes, notebook answers, then a show of hands per option.</aside>
+</section>
+<section id="m4-b-ans" class="light">
+<div class="head">
+<p class="eyebrow">Answers · Topic B quiz</p>
+<h2 class="t">How did you do?</h2>
+</div>
+<div class="col" style="gap:0px;">
+<div class="arow"><p class="abadge">Q1 · b</p><p class="atext"><span class="atext-b">Actuator</span> — a motor, valve, relay or lock. A sensor does the reverse.</p></div><div class="arow"><p class="abadge">Q2 · c</p><p class="atext"><span class="atext-b">LoRaWAN:</span> kilometres of range on very low power, at a low data rate.</p></div><div class="arow"><p class="abadge">Q3 · c</p><p class="atext"><span class="atext-b">The broker.</span> Publishers send to topics; subscribers receive what they signed up for.</p></div><div class="arow"><p class="abadge">Q4 · b</p><p class="atext"><span class="atext-b">To save bandwidth and battery:</span> send averages and alerts, not every raw reading.</p></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · IoT</p><div class="pg"></div></div>
+</section>
+<section data-section="Module 4 · Topic C — IoT business applications, value levels, predictive maintenance, AIoT, risks, case study" id="m4-apps" class="light">
+<div class="head">
+<p class="eyebrow">Module 4 · Topic C · Business applications</p>
+<h2 class="t">IoT at work across Indian industries</h2>
+</div>
+<div class="grid3">
+<div class="card rise" style="--i:0; border:3px solid #8A5D00; background:#FFF6DE;"><p class="tag" style="color:#8A5D00;">Energy</p><h3 class="ct">Smart meters</h3><p class="cx">~7 crore installed by May 2026 (target 25 crore): prepaid billing, less theft.</p></div>
+<div class="card rise" style="--i:1;"><p class="tag">Transport</p><h3 class="ct">FASTag &amp; free-flow tolls</h3><p class="cx">RFID tags plus number-plate cameras let cars pay tolls without stopping.</p></div>
+<div class="card rise" style="--i:2;"><p class="tag">Manufacturing</p><h3 class="ct">Predictive maintenance</h3><p class="cx">Vibration and heat sensors warn before a machine breaks down.</p></div>
+<div class="card rise" style="--i:3;"><p class="tag">Agriculture</p><h3 class="ct">Smart irrigation</h3><p class="cx">Soil-moisture sensors open drip valves only when crops need water.</p></div>
+<div class="card rise" style="--i:4;"><p class="tag">Healthcare</p><h3 class="ct">Remote monitoring</h3><p class="cx">Wearables track heart rate and oxygen; doctors get alerts at home.</p></div>
+<div class="card rise" style="--i:5;"><p class="tag">Retail &amp; logistics</p><h3 class="ct">Track everything</h3><p class="cx">GPS on delivery riders, cold-chain sensors, shelf-stock cameras.</p></div>
+</div>
+<div class="foot"><p class="ft">Sources: Power Line (10 Jul 2026) · Business Today (31 Jul 2026)</p><div class="pg"></div></div>
+<aside>Energy: under the Revamped Distribution Sector Scheme, about 23 crore consumer smart meters have been sanctioned against an original target of 25 crore; roughly 7 crore were installed by May 2026, at around 1.5 lakh a day. Benefits: accurate billing, prepaid options, lower losses and theft, demand forecasting. Transport: FASTag (6.23 crore active users) uses RFID; Multi-Lane Free Flow tolling adds number-plate (ANPR) cameras and AI so vehicles don’t stop — 5 plazas live and 17 approved as of July 2026. Manufacturing: vibration and temperature sensors on motors enable predictive maintenance (next slides). Agriculture, healthcare, retail and logistics follow the same sense → analyse → act pattern. Ask: “Which of these would you pitch to a Karnataka sugar factory?”</aside>
+</section>
+<section id="m4-value" class="dark">
+<div class="head">
+<p class="eyebrow">Exam diagram · how IoT creates value</p>
+<h2 class="t">Four levels of a smart, connected product</h2>
+</div>
+<div class="row" style="gap:24px; align-items:flex-start;">
+<div class="card grow rise" style="--i:0; margin-top:180px;"><p class="tag">1 · Monitor</p><p class="cx" style="color:#F4F1EA;">See the product’s condition and use.</p><p class="cx">e.g. smart meter shows hourly use</p></div>
+<div class="card grow rise" style="--i:1; margin-top:120px;"><p class="tag">2 · Control</p><p class="cx" style="color:#F4F1EA;">Change it remotely through software.</p><p class="cx">e.g. switch off a pump from an app</p></div>
+<div class="card grow rise" style="--i:2; margin-top:60px;"><p class="tag">3 · Optimise</p><p class="cx" style="color:#F4F1EA;">Use data and analytics to improve performance.</p><p class="cx">e.g. predictive maintenance</p></div>
+<div class="card grow rise" style="--i:3; border:3px solid #F2C14E;"><p class="tag">4 · Autonomy</p><p class="cx" style="color:#F4F1EA;">The product runs and coordinates itself.</p><p class="cx">e.g. a robot vacuum, self-adjusting irrigation</p></div>
+</div>
+<p class="lead rise" style="--i:4;">Each level builds on the one before. New business models follow: pay-per-use and “product as a service”.</p>
+<div class="foot"><p class="ft">Framework: Porter &amp; Heppelmann, Harvard Business Review (2014) · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Michael Porter and James Heppelmann’s 2014 HBR article “How Smart, Connected Products Are Transforming Competition” describes four capabilities, each building on the last: monitoring, control, optimisation and autonomy. Business-model impact: when you can monitor usage, you can charge for usage — Rolls-Royce’s famous “power by the hour” engine contracts, pay-per-use tractors for small farmers, or subscription-based connected equipment. For managers the key question is not “can we connect it?” but “which level creates value our customers will pay for?” Exam question: “Explain the four capabilities of smart connected products with examples.”</aside>
+</section>
+<section id="m4-predmaint" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · a business flowchart</p>
+<h2 class="t">Predictive maintenance: fix it before it fails</h2>
+</div>
+<!-- 1 0,60,300,140  2 390,60,300,140  3 780,60,300,140  D 1170,30,300,200 (1320,130)  4 1150,340,340,140  5 760,340,340,140  NO 1500? -->
+<div class="fade" style="position:relative; width:1664px; height:540px;">
+<div class="node" style="left:0px; top:60px; width:300px; height:140px; background:#DCEDEB;"><p class="node-t">1 · Sensors</p><p class="node-x">vibration + heat on a motor</p></div>
+<div class="node" style="left:390px; top:60px; width:300px; height:140px;"><p class="node-t">2 · Gateway</p><p class="node-x">edge box summarises data</p></div>
+<div class="node node-hot" style="left:780px; top:60px; width:300px; height:140px;"><p class="node-t">3 · ML model</p><p class="node-x">predicts failure risk</p></div>
+<x-shape kind="diamond" style="position:absolute; left:1170px; top:30px; width:300px; height:200px; background:#FFF6DE; border:3px solid #8A5D00;"></x-shape>
+<p class="lbl" style="left:1230px; top:96px; width:180px; text-align:center; font-size:28px; font-weight:700; color:#14213D; line-height:1.15;">4 · Risk high?</p>
+<div class="node" style="left:1150px; top:350px; width:340px; height:140px;"><p class="node-t">5 · Work order</p><p class="node-x">auto-created in the maintenance app</p></div>
+<div class="node node-hot" style="left:760px; top:350px; width:340px; height:140px;"><p class="node-t">6 · Planned repair</p><p class="node-x">part ordered, fixed in the next shift</p></div>
+<x-connector x1="300" y1="130" x2="390" y2="130" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="690" y1="130" x2="780" y2="130" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1080" y1="130" x2="1170" y2="130" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1320" y1="230" x2="1320" y2="350" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1150" y1="420" x2="1100" y2="420" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1470" y1="130" x2="1580" y2="130" head="none" style="color:#8A5D00; border-width:4px; border-style:dashed;"></x-connector>
+<x-connector x1="1580" y1="130" x2="1580" y2="520" head="none" style="color:#8A5D00; border-width:4px; border-style:dashed;"></x-connector>
+<x-connector x1="1580" y1="520" x2="150" y2="520" head="none" style="color:#8A5D00; border-width:4px; border-style:dashed;"></x-connector>
+<x-connector x1="150" y1="520" x2="150" y2="200" style="color:#8A5D00; border-width:4px; border-style:dashed;"></x-connector>
+<p class="lbl" style="left:1336px; top:270px; width:80px; font-weight:700; color:#1B6B70;">Yes</p>
+<p class="lbl" style="left:1480px; top:84px; width:90px; font-weight:700; color:#8A5D00;">No</p>
+<p class="lbl" style="left:172px; top:470px; width:540px; font-weight:700; color:#8A5D00;">No → keep monitoring</p>
+<p class="lbl" style="left:190px; top:250px; width:520px; font-size:28px; color:#44506A;"><b style="color:#14213D;">Business result:</b> less unplanned downtime, lower repair cost, longer machine life.</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Three maintenance strategies: reactive (fix after it breaks — costly downtime), preventive (service every 3 months whether needed or not — wasteful) and predictive (service when data says failure is coming). Walk through the flowchart: sensors on a motor send vibration and temperature; the edge gateway summarises; an ML model trained on past breakdowns scores failure risk; if risk is high, a work order is raised automatically and the repair is planned for the next shift; if not, monitoring continues. This is IoT (data) + AI (prediction) = AIoT. Exam question: “With a flowchart, explain how IoT enables predictive maintenance and its business benefits.”</aside>
+</section>
+<section id="m4-aiot" class="light">
+<div class="head">
+<p class="eyebrow">Connecting the modules</p>
+<h2 class="t">IoT + AI = AIoT</h2>
+</div>
+<div class="row" style="align-items:center; gap:16px;">
+<div class="card grow rise" style="--i:0;"><x-icon name="Activity" style="color:#1B6B70; width:56px; height:56px;"></x-icon><p class="tag">IoT · Module 4</p><h3 class="ct">Senses and collects</h3><p class="cx">Billions of devices stream data about the physical world.</p></div>
+<x-connector style="width:64px; color:#8A5D00; border-width:4px;"></x-connector>
+<div class="card grow rise" style="--i:1;"><x-icon name="Lightbulb" style="color:#1B6B70; width:56px; height:56px;"></x-icon><p class="tag">AI · Modules 1–3</p><h3 class="ct">Learns and predicts</h3><p class="cx">Models find patterns, forecast and spot anomalies.</p></div>
+<x-connector style="width:64px; color:#8A5D00; border-width:4px;"></x-connector>
+<div class="card grow rise" style="--i:2; background:#0E1A33; border:2px solid #0E1A33;"><x-icon name="Lightning" style="color:#F2C14E; width:56px; height:56px;"></x-icon><p class="tag" style="color:#F2C14E;">AIoT</p><h3 class="ct" style="color:#F4F1EA;">Acts intelligently</h3><p class="cx" style="color:#BFD0E0;">Machines adjust themselves in real time.</p></div>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:3;"><p class="tag">Digital twin</p><p class="cx">A live virtual copy of a machine, building or city, fed by IoT data — test changes on the twin before touching the real thing.</p></div>
+<div class="card rise" style="--i:4;"><p class="tag">AIoT in India, 2026</p><p class="cx">Free-flow tolls read number plates with AI cameras; smart-meter data forecasts power demand.</p></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · IoT</p><div class="pg"></div></div>
+<aside>IoT without AI produces mountains of unread data; AI without IoT has no fresh view of the physical world. Together — AIoT — devices sense, AI predicts, and the system acts. Examples: Multi-Lane Free Flow tolling combines FASTag RFID with ANPR cameras and AI; utilities use smart-meter data to forecast demand and spot theft; factories run predictive maintenance. A digital twin is a virtual model of a physical asset kept in sync by IoT data, used to simulate “what if” scenarios — common for jet engines, factories and smart-city planning. Link back: the beach and MNIST slides are exactly the kind of AI that reads camera data at the edge.</aside>
+</section>
+<section id="m4-risks" class="dark">
+<div class="head">
+<p class="eyebrow">What managers must watch</p>
+<h2 class="t">IoT challenges and risks</h2>
+</div>
+<div class="grid3">
+<div class="card rise" style="--i:0;"><x-icon name="Lock" style="color:#F2C14E; width:48px; height:48px;"></x-icon><h3 class="ct">Security</h3><p class="cx">Default passwords let hackers hijack devices (2016 Mirai botnet).</p></div>
+<div class="card rise" style="--i:1;"><x-icon name="Trust" style="color:#F2C14E; width:48px; height:48px;"></x-icon><h3 class="ct">Privacy</h3><p class="cx">Meters and wearables reveal how people live; DPDP Act 2023 needs consent.</p></div>
+<div class="card rise" style="--i:2;"><x-icon name="Link" style="color:#F2C14E; width:48px; height:48px;"></x-icon><h3 class="ct">Interoperability</h3><p class="cx">Brands don’t always talk to each other; standards like Matter help.</p></div>
+<div class="card rise" style="--i:3;"><x-icon name="Chart" style="color:#F2C14E; width:48px; height:48px;"></x-icon><h3 class="ct">Cost &amp; ROI</h3><p class="cx">Many pilots never scale; start from a clear business problem.</p></div>
+<div class="card rise" style="--i:4;"><x-icon name="Globe" style="color:#F2C14E; width:48px; height:48px;"></x-icon><h3 class="ct">Network &amp; power</h3><p class="cx">Rural coverage gaps and battery life limit where sensors can go.</p></div>
+<div class="card rise" style="--i:5;"><x-icon name="Database" style="color:#F2C14E; width:48px; height:48px;"></x-icon><h3 class="ct">Data overload</h3><p class="cx">Collect with a purpose; unused data is cost and risk.</p></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · IoT</p><div class="pg"></div></div>
+<aside>Security is the biggest IoT risk: cheap devices ship with default passwords and rarely get updates. In 2016 the Mirai botnet hijacked hundreds of thousands of IoT devices — mostly cameras and home routers — and used them to knock major websites offline. Privacy: smart-meter data can show when a family is home or asleep; under India’s Digital Personal Data Protection Act, 2023, personal data needs consent and purpose limitation. Interoperability: Matter, backed by Apple, Google, Amazon and Samsung, aims to make smart-home devices work across brands. Business reality: many IoT projects stall after the pilot because the ROI was never defined. Good 5-mark question: “Discuss any five challenges in implementing IoT in a business.”</aside>
+</section>
+<section id="m4-c-mcq" class="dark">
+<div class="head">
+<p class="eyebrow">Quick quiz · Module 4 · Topic C</p>
+<h2 class="t">Check your understanding</h2>
+</div>
+<div class="grid2">
+<div class="qcard rise" style="--i:0;"><p class="qt"><span class="qn">Q1.</span> Fixing a machine before it breaks, based on sensor data, is called:</p><p class="op">(a) Reactive maintenance</p><p class="op">(b) Predictive maintenance</p><p class="op">(c) Preventive painting</p><p class="op">(d) Digital marketing</p></div><div class="qcard rise" style="--i:1;"><p class="qt"><span class="qn">Q2.</span> In Porter &amp; Heppelmann’s model, the highest capability of a smart product is:</p><p class="op">(a) Monitoring</p><p class="op">(b) Control</p><p class="op">(c) Optimisation</p><p class="op">(d) Autonomy</p></div><div class="qcard rise" style="--i:2;"><p class="qt"><span class="qn">Q3.</span> FASTag identifies a vehicle at a toll plaza using:</p><p class="op">(a) RFID</p><p class="op">(b) Bluetooth audio</p><p class="op">(c) Fingerprints</p><p class="op">(d) QR posters</p></div><div class="qcard rise" style="--i:3;"><p class="qt"><span class="qn">Q4.</span> A live virtual copy of a machine, kept in sync by IoT data, is a:</p><p class="op">(a) Digital twin</p><p class="op">(b) Hologram</p><p class="op">(c) Backup tape</p><p class="op">(d) Chatbot</p></div>
+</div>
+<div class="foot"><p class="ft">Answers on the next slide</p><div class="pg"></div></div>
+<aside>Two minutes, notebook answers, then a show of hands per option.</aside>
+</section>
+<section id="m4-c-ans" class="light">
+<div class="head">
+<p class="eyebrow">Answers · Topic C quiz</p>
+<h2 class="t">How did you do?</h2>
+</div>
+<div class="col" style="gap:0px;">
+<div class="arow"><p class="abadge">Q1 · b</p><p class="atext"><span class="atext-b">Predictive maintenance:</span> sensors + ML predict failure, so repairs are planned, not emergencies.</p></div><div class="arow"><p class="abadge">Q2 · d</p><p class="atext"><span class="atext-b">Autonomy</span> — it builds on monitoring, control and optimisation.</p></div><div class="arow"><p class="abadge">Q3 · a</p><p class="atext"><span class="atext-b">RFID.</span> A reader at the plaza reads the tag; free-flow tolls add number-plate cameras.</p></div><div class="arow"><p class="abadge">Q4 · a</p><p class="atext"><span class="atext-b">Digital twin:</span> test changes virtually before touching the real asset.</p></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · IoT</p><div class="pg"></div></div>
+</section>
+<section id="m4-5m-a" class="dark">
+<div class="head">
+<p class="eyebrow">Exam practice · Module 4 · set 1</p>
+<h2 class="t">Five-mark questions</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0; gap:20px;"><p class="marks">Q1 · 5 marks</p><h3 class="ct" style="line-height:1.3;">Explain the four-layer architecture of IoT with a neat diagram and an example.</h3><p class="cx">Hint: perception · network · processing · application · data up, commands down</p></div><div class="card rise" style="--i:1; gap:20px;"><p class="marks">Q2 · 5 marks</p><h3 class="ct" style="line-height:1.3;">Describe how data is collected and transmitted in an IoT system. Compare any three connectivity options.</h3><p class="cx">Hint: sense → convert → edge → transmit → store · LoRaWAN, Wi-Fi, 4G</p></div>
+</div>
+<p class="lead rise" style="--i:2;">Write 5 clear points for each in your notebook — 4 minutes per question.</p>
+<div class="foot"><p class="ft">Model answers on the next slide</p><div class="pg"></div></div>
+</section>
+<section id="m4-5m-a-ans" class="light">
+<div class="head">
+<p class="eyebrow">Model answers · Module 4 · set 1</p>
+<h2 class="t">What a full-marks answer covers</h2>
+</div>
+<div class="grid2">
+<div class="card"><p class="tag">Q1 · Architecture</p>
+<ul class="blist">
+<li>Perception layer: sensors and actuators measure and act (e.g. temperature sensor).</li><li>Network layer: gateways plus Wi-Fi, 4G/5G, LoRaWAN carry data.</li><li>Processing layer: edge and cloud store, analyse and apply AI.</li><li>Application layer: dashboards, alerts and business decisions.</li><li>Example: vaccine cold chain; data flows up, commands flow down.</li>
+</ul></div><div class="card"><p class="tag">Q2 · Data collection</p>
+<ul class="blist">
+<li>Sensor reading → analog-to-digital conversion.</li><li>Edge gateway filters and summarises to save bandwidth and battery.</li><li>Transmitted with light protocols such as MQTT to the cloud.</li><li>Wi-Fi: high speed, short range; LoRaWAN: km range, very low power.</li><li>4G/5G or NB-IoT: cellular coverage for meters, vehicles, trackers.</li>
+</ul></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · IoT</p><div class="pg"></div></div>
+</section>
+<section id="m4-5m-b" class="dark">
+<div class="head">
+<p class="eyebrow">Exam practice · Module 4 · set 2</p>
+<h2 class="t">Five-mark questions</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0; gap:20px;"><p class="marks">Q3 · 5 marks</p><h3 class="ct" style="line-height:1.3;">Explain any four business applications of IoT in India, with the value each creates.</h3><p class="cx">Hint: energy · transport · manufacturing · agriculture · health</p></div><div class="card rise" style="--i:1; gap:20px;"><p class="marks">Q4 · 5 marks</p><h3 class="ct" style="line-height:1.3;">Differentiate edge and cloud computing in IoT. When would a business use each?</h3><p class="cx">Hint: speed · offline · storage · AI training · examples</p></div>
+</div>
+<p class="lead rise" style="--i:2;">Write 5 clear points for each in your notebook — 4 minutes per question.</p>
+<div class="foot"><p class="ft">Model answers on the next slide</p><div class="pg"></div></div>
+</section>
+<section id="m4-5m-b-ans" class="light">
+<div class="head">
+<p class="eyebrow">Model answers · Module 4 · set 2</p>
+<h2 class="t">What a full-marks answer covers</h2>
+</div>
+<div class="grid2">
+<div class="card"><p class="tag">Q3 · Applications</p>
+<ul class="blist">
+<li>Energy: smart meters — accurate billing, prepaid, less theft (~7 crore by May 2026).</li><li>Transport: FASTag and free-flow tolls — no queues, less fuel waste.</li><li>Manufacturing: predictive maintenance — less unplanned downtime.</li><li>Agriculture: soil sensors drive drip irrigation — save water and power.</li><li>Value levels: monitor → control → optimise → autonomy.</li>
+</ul></div><div class="card"><p class="tag">Q4 · Edge vs cloud</p>
+<ul class="blist">
+<li>Edge: processing on or near the device; milliseconds; works offline.</li><li>Cloud: remote data centre; huge storage and compute.</li><li>Edge for safety and instant decisions (stop a machine).</li><li>Cloud for long-term analytics, dashboards, training AI models.</li><li>Most systems are hybrid: decide at the edge, learn in the cloud.</li>
+</ul></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · IoT</p><div class="pg"></div></div>
+</section>
+<section id="m4-diagrams" class="dark">
+<div class="head">
+<p class="eyebrow">Exam practice · Module 4 · diagrams</p>
+<h2 class="t">Diagrams you should be able to draw</h2>
+</div>
+<div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:24px;">
+<div class="card rise" style="--i:0; gap:8px;"><p class="pill">Slide 117</p><h3 class="ct">IoT architecture</h3><p class="cx">Four layers, data up, commands down</p></div><div class="card rise" style="--i:1; gap:8px;"><p class="pill">Slide 118</p><h3 class="ct">Edge vs cloud</h3><p class="cx">Devices → edge gateway → cloud</p></div><div class="card rise" style="--i:2; gap:8px;"><p class="pill">Slide 121</p><h3 class="ct">Sensors vs actuators</h3><p class="cx">Six of each with uses</p></div><div class="card rise" style="--i:3; gap:8px;"><p class="pill">Slide 122</p><h3 class="ct">IoT data pipeline</h3><p class="cx">Sense → … → act, with feedback</p></div><div class="card rise" style="--i:4; gap:8px;"><p class="pill">Slide 124</p><h3 class="ct">MQTT</h3><p class="cx">Publishers → broker → subscribers</p></div><div class="card rise" style="--i:5; gap:8px;"><p class="pill">Slide 129</p><h3 class="ct">Smart-product levels</h3><p class="cx">Monitor → control → optimise → autonomy</p></div><div class="card rise" style="--i:6; gap:8px;"><p class="pill">Slide 130</p><h3 class="ct">Predictive maintenance</h3><p class="cx">Flowchart with a decision diamond</p></div><div class="card rise" style="--i:7; gap:8px;"><p class="pill">Slide 131</p><h3 class="ct">AIoT</h3><p class="cx">IoT senses → AI predicts → act</p></div>
+</div>
+<div class="foot"><p class="ft">5 marks each: a neat labelled diagram + 3–4 lines of explanation · answers on the slide numbers shown</p><div class="pg"></div></div>
+<aside>The IoT architecture and the data pipeline are the two most likely long-answer diagrams. Pair the architecture with a real example (cold chain, smart meter, FASTag) for full marks.</aside>
+</section>
+<section id="m4-case" class="dark">
+<div class="head">
+<p class="eyebrow">Module 4 case study · 25 marks</p>
+<h2 class="t">KaveriFresh Dairy: stop the milk spoiling</h2>
+</div>
+<div class="row" style="gap:32px; align-items:flex-start;">
+<div class="card rise" style="--i:0; width:760px; gap:14px;">
+<p class="tag">The situation</p>
+<p class="cx">KaveriFresh, a fictional Karnataka dairy cooperative, collects milk from 1,500 village centres and trucks it to a Bengaluru plant.</p>
+<ul class="blist" style="padding-left:32px;">
+<li>About 4% of milk spoils when chillers or trucks run warm</li>
+<li>Chiller breakdowns are found only after milk is lost</li>
+<li>Many villages have weak mobile signal</li>
+</ul>
+<p class="cx">The board asks: <i style="color:#F4F1EA;">“Can IoT pay for itself within two years?”</i></p>
+</div>
+<div class="col grow rise" style="--i:1; gap:14px;">
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">1.</span> Design a four-layer IoT architecture for KaveriFresh. (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">2.</span> Which sensors and network suit the villages, and why? (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">3.</span> What should be decided at the edge vs in the cloud? (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">4.</span> How will IoT create value? Use the four levels. (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">5.</span> Name two risks and how to manage them. (5)</p></div>
+</div>
+</div>
+<div class="foot"><p class="ft">Answers on the next slide · all figures in this case are fictional</p><div class="pg"></div></div>
+<aside>Give 10–12 minutes. Students should draw the architecture for Q1 — it doubles as diagram practice. Accept any sensible network choice as long as it is justified by range, power and data rate.</aside>
+</section>
+<section id="m4-case-ans" class="light">
+<div class="head">
+<p class="eyebrow">Case study · model answer</p>
+<h2 class="t">KaveriFresh: what a strong answer says</h2>
+</div>
+<div class="grid3">
+<div class="card"><p class="tag">1 · Architecture</p><p class="cx">Temperature sensors in chillers and trucks → gateway + network → cloud analytics → dashboard and SMS alerts.</p></div>
+<div class="card"><p class="tag">2 · Sensors &amp; network</p><p class="cx">Temperature, door, power and GPS sensors. LoRaWAN or NB-IoT for weak-signal villages; 4G in trucks.</p></div>
+<div class="card"><p class="tag">3 · Edge vs cloud</p><p class="cx">Edge: buzzer and local alert if a chiller warms, even offline. Cloud: trends, route planning, failure prediction.</p></div>
+<div class="card"><p class="tag">4 · Value levels</p><p class="cx">Monitor temperatures → control chillers remotely → optimise routes and repairs → autonomous cooling.</p></div>
+<div class="card"><p class="tag">5 · Risks</p><p class="cx">Device hacking (change default passwords, encrypt); farmer data privacy (consent under DPDP Act).</p></div>
+<div class="card" style="background:#0E1A33; border:2px solid #0E1A33;"><p class="tag" style="color:#F2C14E;">ROI logic</p><p class="cx" style="color:#F4F1EA;">Saving even part of the 4% spoilage can pay for cheap sensors — pilot 50 centres first.</p></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 case study</p><div class="pg"></div></div>
+<aside>Marking guide: 5 marks per question — 2 for the concept, 2 for applying it to KaveriFresh, 1 for a clear recommendation. Strong answers mention predictive maintenance for chillers (link to slide 130) and an edge alert that works without the network.</aside>
+</section>
+<section id="m4-wrap" class="dark">
+<div class="head">
+<p class="eyebrow">Wrap-up · Module 4</p>
+<h2 class="t">Five things to remember</h2>
+</div>
+<div class="col" style="gap:18px;">
+<div class="row rise" style="--i:0; gap:28px; align-items:center;"><p class="year" style="width:80px;">1</p><p class="lead">IoT = things + sensors + internet: 21 billion devices and growing.</p></div>
+<div class="row rise" style="--i:1; gap:28px; align-items:center;"><p class="year" style="width:80px;">2</p><p class="lead">Four layers: perception → network → processing → application.</p></div>
+<div class="row rise" style="--i:2; gap:28px; align-items:center;"><p class="year" style="width:80px;">3</p><p class="lead">Data flow: sense, convert, filter, transmit, store, analyse, act.</p></div>
+<div class="row rise" style="--i:3; gap:28px; align-items:center;"><p class="year" style="width:80px;">4</p><p class="lead">Value grows from monitoring to control, optimisation and autonomy.</p></div>
+<div class="row rise" style="--i:4; gap:28px; align-items:center;"><p class="year" style="width:80px;">5</p><p class="lead">IoT collects, AI decides — but security and privacy come first.</p></div>
+</div>
+<div class="card rise" style="--i:5; flex-direction:row; align-items:center; gap:24px;">
+<x-icon name="PaperPlane" style="color:#F2C14E; width:56px; height:56px;"></x-icon>
+<p class="cx" style="color:#F4F1EA;"><b>Exit ticket:</b> name one IoT system you used today, and its sensor, network and action.</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 4 · IoT</p><div class="pg"></div></div>
 </section>
 </div></div>
 <div id="progress"></div>
@@ -2070,7 +2589,7 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 </div>
 <script>
 (function(){
-const ICONS={"Chart": "<path d=\"M4 20V10M10 20V4M16 20v-7M2 20h20\"/>", "Chat": "<path d=\"M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z\"/>", "Code": "<path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6\"/>", "Database": "<ellipse cx=\"12\" cy=\"5\" rx=\"8\" ry=\"3\"/><path d=\"M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3\"/>", "Globe": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20\"/>", "Home": "<path d=\"M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z\"/>", "Key": "<circle cx=\"7.5\" cy=\"15.5\" r=\"4.5\"/><path d=\"M10.7 12.3L21 2M17 6l3 3M14 9l2 2\"/>", "Lightbulb": "<path d=\"M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z\"/>", "Lightning": "<path d=\"M13 2L4 14h7l-1 8 9-12h-7z\"/>", "Link": "<path d=\"M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7\"/>", "Lock": "<rect x=\"4\" y=\"11\" width=\"16\" height=\"11\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/>", "PaperPlane": "<path d=\"M22 2L11 13M22 2l-7 20-4-9-9-4z\"/>", "Play": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M10 8l6 4-6 4z\"/>", "Search": "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M21 21l-5-5\"/>", "Star": "<path d=\"M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z\"/>", "Trust": "<path d=\"M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>", "Users": "<circle cx=\"9\" cy=\"8\" r=\"4\"/><path d=\"M1 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1M16 4a4 4 0 0 1 0 8M23 21v-1a6 6 0 0 0-4-5.7\"/>", "Wrench": "<path d=\"M14.7 6.3a4 4 0 0 0 5.3 5.3l-9.4 9.4a2.1 2.1 0 0 1-3-3zM14.7 6.3L18 3l3 3-3.3 3.3\"/>", "Check": "<path d=\"M4 12l5 5L20 6\"/>"};
+const ICONS={"Chart": "<path d=\"M4 20V10M10 20V4M16 20v-7M2 20h20\"/>", "Chat": "<path d=\"M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z\"/>", "Code": "<path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6\"/>", "Database": "<ellipse cx=\"12\" cy=\"5\" rx=\"8\" ry=\"3\"/><path d=\"M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3\"/>", "Globe": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20\"/>", "Home": "<path d=\"M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z\"/>", "Key": "<circle cx=\"7.5\" cy=\"15.5\" r=\"4.5\"/><path d=\"M10.7 12.3L21 2M17 6l3 3M14 9l2 2\"/>", "Lightbulb": "<path d=\"M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z\"/>", "Lightning": "<path d=\"M13 2L4 14h7l-1 8 9-12h-7z\"/>", "Link": "<path d=\"M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7\"/>", "Lock": "<rect x=\"4\" y=\"11\" width=\"16\" height=\"11\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/>", "PaperPlane": "<path d=\"M22 2L11 13M22 2l-7 20-4-9-9-4z\"/>", "Play": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M10 8l6 4-6 4z\"/>", "Search": "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M21 21l-5-5\"/>", "Star": "<path d=\"M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z\"/>", "Trust": "<path d=\"M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>", "Users": "<circle cx=\"9\" cy=\"8\" r=\"4\"/><path d=\"M1 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1M16 4a4 4 0 0 1 0 8M23 21v-1a6 6 0 0 0-4-5.7\"/>", "Wrench": "<path d=\"M14.7 6.3a4 4 0 0 0 5.3 5.3l-9.4 9.4a2.1 2.1 0 0 1-3-3zM14.7 6.3L18 3l3 3-3.3 3.3\"/>", "Check": "<path d=\"M4 12l5 5L20 6\"/>", "Activity": "<path d=\"M22 12h-4l-3 9L9 3l-3 9H2\"/>", "Cloud": "<path d=\"M18 10h-1.3A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z\"/>"};
 const deck=document.getElementById('deck');
 const S=[...deck.children].filter(e=>e.tagName==='SECTION');
 const N=S.length; let cur=0;
