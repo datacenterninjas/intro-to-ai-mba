@@ -8,7 +8,7 @@ An interactive, browser-based slide deck covering:
 - **Module 2 — AI in the real world:** robotics and the business AI that creates most of the value
 - **Module 3 — Generative AI & LLMs:** diffusion, GANs, NLP, embeddings, language models, transformers and attention
 
-Includes 11 exam-ready flowcharts and diagrams (with a "draw these" practice slide per module). Every topic ends with clickable MCQs (instant feedback + score), five-mark exam questions with model answers, and each module closes with a 25-mark case study.
+Includes a 13-slide neural-network deep dive (neurons, weights, bias, sigmoid vs ReLU, parameters) and 11 exam-ready flowcharts and diagrams (with a "draw these" practice slide per module). Every topic ends with clickable MCQs (instant feedback + score), five-mark exam questions with model answers, and each module closes with a 25-mark case study.
 
 ## Controls
 
