@@ -1,10 +1,13 @@
-# Emerging Technologies · Interactive Lecture Deck
+# ISBR – Emerging Technologies · Interactive Lecture Deck
 
 ISBR · PGDM 2025–27 · Subject E55D — Vipin Kamalasanan
 
 An interactive, browser-based slide deck that follows the five ISBR syllabus modules:
 
-- **Module 1 — Introduction to Emerging Technologies** *(placeholder slides for now)*: digital transformation and business innovation; key emerging technologies (AI, ML, IoT, Blockchain, RPA, Cloud, AR/VR); business implications, trends and case studies
+- **Module 1 — Introduction to Emerging Technologies**
+  - Topic A: digitization vs digitalization vs transformation, four fronts of transformation, sustaining vs disruptive innovation, India Stack, a transformation roadmap, why 70% fall short
+  - Topic B: the seven key technologies (AI, ML, IoT, Blockchain, RPA, Cloud, AR/VR), how they work together, business value table, the Gartner Hype Cycle
+  - Topic C: business implications (incl. DPDP Rules), Gartner's top 10 trends for 2027, Indian cases (SBI YONO, Domino's India, Asian Paints), an adoption decision flowchart, and the Saffron Threads case study
 - **Module 2 — Artificial Intelligence and Machine Learning**
   - Part A: what AI is, history from Turing to Gemini 4, AI vs ML vs data science, types of machine learning, deep learning, and a 13-slide neural-network deep dive
   - Part B: generative AI — diffusion, GANs, NLP, embeddings, language models, transformers and attention
