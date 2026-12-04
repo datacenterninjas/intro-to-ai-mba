@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Introduction to AI — Emerging Technologies (MBA)</title>
-<meta name="description" content="Interactive lecture deck: Introduction to AI — Modules 1–4 (foundations, AI in the real world, generative AI and LLMs, Internet of Things), with exam diagrams, a neural-network deep dive and quizzes.">
+<title>Emerging Technologies — AI, IoT &amp; Blockchain (MBA)</title>
+<meta name="description" content="Interactive lecture deck: Emerging Technologies — AI foundations, AI in the real world, generative AI, Internet of Things and blockchain, with exam diagrams, a neural-network deep dive and quizzes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Inter:wght@400;600;700&display=swap">
 <style>
@@ -137,7 +137,7 @@ section {
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:#070d1c;overflow:hidden;font-family:'Inter',Arial,sans-serif}
 h1,h2,h3,p,ul,ol{margin:0}
-#viewport{position:fixed;inset:0 0 56px 0;display:flex;align-items:center;justify-content:center}
+#viewport{position:fixed;inset:92px 0 56px 0;display:flex;align-items:center;justify-content:center}
 #deck{position:relative;width:1920px;height:1080px;transform-origin:center center;flex-shrink:0;box-shadow:0 20px 80px rgba(0,0,0,.5)}
 #deck>section{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;display:none}
 #deck>section.active{display:flex}
@@ -172,7 +172,7 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 #progress{position:fixed;left:0;bottom:56px;height:4px;background:#F2C14E;z-index:11;transition:width .3s}
 #notes{position:fixed;right:0;bottom:60px;width:min(520px,92vw);max-height:45vh;overflow:auto;background:#FFFDF8;color:#14213D;border-radius:14px 0 0 0;padding:18px 22px;font:16px/1.5 Inter,Arial,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.4);display:none;z-index:12}
 #notes h4{margin:0 0 8px;font:700 13px 'Space Grotesk',Arial;letter-spacing:2px;text-transform:uppercase;color:#1B6B70}
-#menu{position:fixed;left:0;top:0;bottom:56px;width:min(440px,92vw);overflow:auto;background:#0b1428;color:#e6edf6;padding:16px 0;transform:translateX(-100%);transition:transform .25s;z-index:13;font:14px/1.4 Inter,Arial,sans-serif}
+#menu{position:fixed;left:0;top:92px;bottom:56px;width:min(440px,92vw);overflow:auto;background:#0b1428;color:#e6edf6;padding:16px 0;transform:translateX(-100%);transition:transform .25s;z-index:13;font:14px/1.4 Inter,Arial,sans-serif}
 #menu.open{transform:none}
 #menu .sec{padding:14px 20px 6px;font:700 12px 'Space Grotesk',Arial;letter-spacing:1.5px;text-transform:uppercase;color:#F2C14E}
 #menu a{display:flex;gap:10px;padding:6px 20px;color:#cfd8e6;text-decoration:none}
@@ -181,11 +181,26 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 #help{position:fixed;inset:0;background:rgba(7,13,28,.85);display:none;align-items:center;justify-content:center;z-index:20}
 #help div{background:#FFFDF8;color:#14213D;border-radius:16px;padding:28px 36px;font:16px/1.9 Inter,Arial,sans-serif;max-width:520px}
 #help b{display:inline-block;min-width:150px}
-@media print{#bar,#progress,#notes,#menu,#help{display:none!important}}
+#topnav{position:fixed;left:0;right:0;top:0;z-index:14;background:#0b1428;border-bottom:1px solid #1d2c4d;font-family:'Space Grotesk',Arial,sans-serif}
+#tabs,#chips{display:flex;gap:6px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding:0 12px;align-items:center}
+#tabs::-webkit-scrollbar,#chips::-webkit-scrollbar{display:none}
+#tabs{height:50px}
+#chips{height:42px;background:#0e1a33}
+#tabs a{color:#cfd8e6;text-decoration:none;font:600 15px 'Space Grotesk',Arial,sans-serif;padding:9px 16px;border-radius:10px 10px 0 0;border-bottom:3px solid transparent;flex-shrink:0;margin-top:6px}
+#tabs a:hover{color:#fff;background:#17284A}
+#tabs a.on{color:#14213D;background:#F2C14E;border-bottom-color:#F2C14E}
+#tabs .brand{color:#F2C14E;font:700 15px 'Space Grotesk',Arial,sans-serif;margin-right:10px;flex-shrink:0}
+#chips a{color:#BFD0E0;text-decoration:none;font:500 13.5px Inter,Arial,sans-serif;padding:5px 12px;border-radius:999px;border:1px solid #2C4170;flex-shrink:0}
+#chips a:hover{background:#17284A;color:#fff}
+#chips a.on{background:#6CC5C9;color:#0E1A33;border-color:#6CC5C9;font-weight:700}
+#chips a.exam{border-style:dashed;border-color:#F2C14E;color:#F2C14E}
+#chips a.exam.on{background:#F2C14E;color:#14213D}
+@media print{#bar,#progress,#notes,#menu,#help,#topnav{display:none!important}}
 
 </style>
 </head>
 <body>
+<header id="topnav"><nav id="tabs" aria-label="Modules"><span class="brand">Emerging Tech</span></nav><nav id="chips" aria-label="Topics in this module"></nav></header>
 <div id="viewport"><div id="deck">
 <section data-section="Welcome, course map and a warm-up vote" id="cover" class="dark" style="justify-content:center;" data-transition="fade">
 <svg aria-label="Decorative neural network pattern" style="position:absolute; left:1240px; top:150px;" width="620" height="780" viewBox="0 0 620 780">
@@ -203,7 +218,7 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 <circle cx="540" cy="260" r="34" fill="#F2C14E"/><circle cx="540" cy="520" r="34" fill="#17284A" stroke="#F2C14E" stroke-width="4"/>
 </svg>
 <div class="head rise" style="width:1080px; gap:28px;">
-<p class="eyebrow">Emerging Technologies · Modules 1–3</p>
+<p class="eyebrow">Emerging Technologies · Modules 1–5</p>
 <h1 class="mega">Introduction to Artificial Intelligence</h1>
 <p class="lead">From the printing press to Gemini 4 — what AI is, how it learns, and why every manager needs to understand it.</p>
 </div>
@@ -220,8 +235,8 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 <div class="card rise" style="--i:1;"><p class="tag">Module 2</p><h3 class="ct">AI in the real world</h3><p class="cx">Robotics, self-driving, and the “boring” AI that makes most of the money</p></div>
 <div class="card rise" style="--i:2;"><p class="tag">Module 3</p><h3 class="ct">Generative AI &amp; LLMs</h3><p class="cx">NLP, embeddings, language models, transformers, the ChatGPT story</p></div>
 <div class="card rise" style="--i:3;"><p class="tag">Module 4</p><h3 class="ct">Internet of Things</h3><p class="cx">IoT architecture, data collection and business applications</p></div>
-<div class="card rise" style="--i:4;"><p class="tag">Module 5</p><h3 class="ct">Building with AI</h3><p class="cx">Prompting vs RAG vs fine-tuning, APIs, MCP, agents, open vs closed</p></div>
-<div class="card rise" style="--i:5;"><p class="tag">Module 6</p><h3 class="ct">People, ethics, future</h3><p class="cx">AI careers, ethics and regulation, where the industry is heading</p></div>
+<div class="card rise" style="--i:4;"><p class="tag">Module 5</p><h3 class="ct">Blockchain</h3><p class="cx">Blocks, hashes, consensus, Bitcoin, smart contracts, banks</p></div>
+<div class="card rise" style="--i:5;"><p class="tag">Module 6</p><h3 class="ct">Building with AI &amp; ethics</h3><p class="cx">Prompting vs RAG, agents, AI careers, regulation, the future</p></div>
 </div>
 <div class="foot"><p class="ft">Introduction to AI · Course map</p><div class="pg"></div></div>
 <aside>Quick tour of the six modules. Point out the rhythm: concept → visual → quiz → answers. Students should keep their plain-paper notebook open for diagrams; the five-mark questions mirror the end-term Part B format and the case study mirrors Part C.</aside>
@@ -2571,6 +2586,598 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 </div>
 <div class="foot"><p class="ft">Emerging Technologies · Module 4 · IoT</p><div class="pg"></div></div>
 </section>
+<section data-section="Module 5 · Topic A — How a blockchain works: blocks, chains, hashes, consensus, keys, a transaction" id="m5-cover" class="dark" style="justify-content:center;" data-transition="fade">
+<div class="head rise" style="gap:28px; width:1500px;">
+<p class="eyebrow">Module 5</p>
+<h2 class="mega">Blockchain fundamentals</h2>
+<p class="lead">Topic A · How a blockchain works: blocks, hashes, consensus, keys<br>Topic B · Bitcoin, Ethereum and smart contracts<br>Topic C · Business value: banks, India and the limits</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+<aside>Goal: build blockchain intuition from first principles, then connect it to how real banks use it. Hook: “Who do you trust when you send money on UPI?” — the bank and NPCI. Blockchain replaces trust in one institution with trust in mathematics plus consensus.</aside>
+</section>
+<section id="m5-problem" class="light">
+<div class="head">
+<p class="eyebrow">Module 5 · Topic A · The problem</p>
+<h2 class="t">Nobody owns it; everybody can verify it</h2>
+</div>
+<table style="font-size:28px; color:#14213D;">
+<tr><th style="width:50%;">Traditional system</th><th style="width:50%;">Blockchain</th></tr>
+<tr><td>One central database</td><td>Many copies of the database</td></tr>
+<tr><td>The bank controls updates</td><td>The network agrees on updates</td></tr>
+<tr><td>Trust the bank</td><td>Trust mathematics and consensus</td></tr>
+<tr><td>Admins can modify records</td><td>Past records are very hard to alter</td></tr>
+</table>
+<div class="card rise" style="--i:1; flex-direction:row; align-items:center; gap:28px;">
+<x-icon name="Trust" style="color:#1B6B70; width:56px; height:56px;"></x-icon>
+<p class="cx" style="color:#14213D;"><b>Think UPI:</b> today you trust the bank and NPCI to keep the record honest. Blockchain lets strangers share one record without a middleman.</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+<aside>Ask the class: who do you trust when you send money via UPI? The bank and NPCI. Blockchain replaces trust in one institution with trust in maths plus consensus. Every participant holds a copy, and no single admin can quietly edit history. Definition for the exam: a blockchain is a shared, distributed, append-only ledger, secured by cryptographic hashing and kept consistent by a consensus mechanism.</aside>
+</section>
+<section id="m5-flow" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · who validates the payment?</p>
+<h2 class="t">Bank vs blockchain: how a transaction flows</h2>
+</div>
+<!-- A: CA 0,40,300,120  DB 682,40,300,120  CB 1364,40,300,120 | B: CA 0,300,300,120  NET 520,250,624,220  CB 1364,300,300,120 -->
+<div class="fade" style="position:relative; width:1664px; height:560px;">
+<svg aria-label="A mesh of eight computers (nodes) all connected to each other" style="position:absolute; left:520px; top:250px;" width="624" height="220" viewBox="0 0 624 220"><rect x="0" y="0" width="624" height="220" rx="24" fill="#EAF3F1" stroke="#1B6B70" stroke-width="3" stroke-dasharray="10 8"/><path d="M80 60L220 40M80 60L140 165M220 40L380 70M220 40L140 165M220 40L310 175M380 70L540 50M380 70L310 175M380 70L470 160M380 70L580 150M540 50L470 160M540 50L580 150M140 165L310 175M310 175L470 160M470 160L580 150" stroke="#1B6B70" stroke-width="2.5" stroke-opacity="0.6" fill="none"/><rect x="54" y="42" width="52" height="36" rx="6" fill="#FFFDF8" stroke="#14213D" stroke-width="3"/><rect x="66" y="52" width="28" height="14" rx="2" fill="#6CC5C9"/><rect x="194" y="22" width="52" height="36" rx="6" fill="#FFFDF8" stroke="#14213D" stroke-width="3"/><rect x="206" y="32" width="28" height="14" rx="2" fill="#6CC5C9"/><rect x="354" y="52" width="52" height="36" rx="6" fill="#FFFDF8" stroke="#14213D" stroke-width="3"/><rect x="366" y="62" width="28" height="14" rx="2" fill="#6CC5C9"/><rect x="514" y="32" width="52" height="36" rx="6" fill="#FFFDF8" stroke="#14213D" stroke-width="3"/><rect x="526" y="42" width="28" height="14" rx="2" fill="#6CC5C9"/><rect x="114" y="147" width="52" height="36" rx="6" fill="#FFFDF8" stroke="#14213D" stroke-width="3"/><rect x="126" y="157" width="28" height="14" rx="2" fill="#6CC5C9"/><rect x="284" y="157" width="52" height="36" rx="6" fill="#FFFDF8" stroke="#14213D" stroke-width="3"/><rect x="296" y="167" width="28" height="14" rx="2" fill="#6CC5C9"/><rect x="444" y="142" width="52" height="36" rx="6" fill="#FFFDF8" stroke="#14213D" stroke-width="3"/><rect x="456" y="152" width="28" height="14" rx="2" fill="#6CC5C9"/><rect x="554" y="132" width="52" height="36" rx="6" fill="#FFFDF8" stroke="#14213D" stroke-width="3"/><rect x="566" y="142" width="28" height="14" rx="2" fill="#6CC5C9"/></svg>
+<p class="lbl-b" style="left:0px; top:0px; width:600px; text-align:left;">A · Traditional bank</p>
+<div class="node" style="left:0px; top:40px; width:300px; height:120px;"><p class="node-t">Customer A</p><p class="node-x">sends ₹5,000</p></div>
+<div class="node node-hot" style="left:682px; top:40px; width:300px; height:120px;"><p class="node-t">Bank database</p><p class="node-x">one record, one owner</p></div>
+<div class="node" style="left:1364px; top:40px; width:300px; height:120px;"><p class="node-t">Customer B</p><p class="node-x">receives ₹5,000</p></div>
+<p class="lbl-b" style="left:0px; top:210px; width:600px; text-align:left; color:#8A5D00;">B · Blockchain</p>
+<div class="node" style="left:0px; top:300px; width:300px; height:120px;"><p class="node-t">Customer A</p><p class="node-x">sends 0.01 BTC</p></div>
+<div class="node" style="left:1364px; top:300px; width:300px; height:120px;"><p class="node-t">Customer B</p><p class="node-x">receives 0.01 BTC</p></div>
+<x-connector x1="300" y1="100" x2="682" y2="100" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="982" y1="100" x2="1364" y2="100" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="300" y1="360" x2="520" y2="360" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="1144" y1="360" x2="1364" y2="360" style="color:#8A5D00; border-width:4px;"></x-connector>
+<p class="lbl" style="left:520px; top:486px; width:624px; text-align:center; font-weight:700; color:#14213D;">Thousands of independent computers (nodes) each validate the payment and keep a copy</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Contrast the middle box. In a bank, one database is the single source of truth and the bank validates and records each transaction. In a blockchain, the middle is a network: thousands of independent nodes each validate the transaction against the same rules and keep an identical copy of the ledger. No single party can change the record on its own. Exam question: “With a diagram, contrast how a payment is validated in a traditional bank and on a blockchain.”</aside>
+</section>
+<section id="m5-block" class="light">
+<div class="head">
+<p class="eyebrow">Building block 1</p>
+<h2 class="t">What is a block? A sealed page of a ledger</h2>
+</div>
+<div class="row" style="gap:48px; align-items:flex-start;">
+<div class="col grow" style="gap:20px;">
+<p class="lead">A block is a <b style="color:#14213D;">collection of transactions</b>. Once full, it is sealed and attached to the previous block.</p>
+<div class="card rise" style="--i:0;"><p class="tag">Every block contains</p>
+<ul class="blist">
+<li>Transaction data</li>
+<li>A timestamp</li>
+<li>The hash of the previous block</li>
+<li>Its own cryptographic hash</li>
+</ul></div>
+</div>
+<div class="rise" style="--i:1; width:760px; border:4px solid #14213D; border-radius:20px; background:#FFFDF8; display:flex; flex-direction:column;">
+<div style="background:#0E1A33; border-radius:14px 14px 0px 0px; padding:20px 28px;"><p class="ct" style="color:#F2C14E;">Block #100</p></div>
+<div style="padding:20px 28px; display:flex; flex-direction:column; gap:10px; border-bottom:2px solid #E2DACB;">
+<p class="cx" style="color:#14213D;"><b>Timestamp:</b> 4 Dec 2026, 10:42</p>
+<p class="cx" style="color:#14213D;"><b>Previous hash:</b> <span style="color:#1B6B70;">00000a3f…9c</span></p>
+</div>
+<div style="padding:20px 28px; display:flex; flex-direction:column; gap:10px; border-bottom:2px solid #E2DACB;">
+<p class="cx">Tx 1: Alice → Bob · $50</p>
+<p class="cx">Tx 2: Bob → Charlie · $20</p>
+<p class="cx">Tx 3: David → Emma · $10</p>
+</div>
+<div style="padding:20px 28px;"><p class="cx" style="color:#14213D;"><b>This block’s hash:</b> <span style="color:#8A5D00;">00000b71…e2</span></p></div>
+</div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Hash values are illustrative</p><div class="pg"></div></div>
+<aside>A block is like a page in a ledger book. Once the page is full, it is sealed and the next page references it. Point out the four contents, especially the previous block’s hash — that single field is what turns separate blocks into a chain (next slide).</aside>
+</section>
+<section id="m5-chain" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · why it’s called a blockchain</p>
+<h2 class="t">Change one block and every later link breaks</h2>
+</div>
+<!-- row1 tops 40 h170: 0,441,882,1323 w341 ; row2 tops 330 -->
+<div class="fade" style="position:relative; width:1664px; height:520px;">
+<p class="lbl-b" style="left:0px; top:0px; width:700px; text-align:left;">A · Untouched chain: every link matches</p>
+<div class="node" style="left:0px; top:40px; width:341px; height:170px;"><p class="node-t">Genesis block</p><p class="node-x">prev: none<br>hash: 1a9…</p></div>
+<div class="node" style="left:441px; top:40px; width:341px; height:170px;"><p class="node-t">Block 1</p><p class="node-x">prev: 1a9…<br>hash: 7c2…</p></div>
+<div class="node" style="left:882px; top:40px; width:341px; height:170px;"><p class="node-t">Block 2</p><p class="node-x">prev: 7c2…<br>hash: 9b1…</p></div>
+<div class="node" style="left:1323px; top:40px; width:341px; height:170px;"><p class="node-t">Block 3</p><p class="node-x">prev: 9b1…<br>hash: e40…</p></div>
+<p class="lbl-b" style="left:0px; top:290px; width:900px; text-align:left; color:#8A5D00;">B · Someone edits Block 2’s transactions</p>
+<div class="node" style="left:0px; top:330px; width:341px; height:180px;"><p class="node-t">Block 1</p><p class="node-x">prev: 1a9…<br>hash: 7c2… · valid</p></div>
+<div class="node node-hot" style="left:441px; top:330px; width:341px; height:180px;"><p class="node-t">Block 2 (edited)</p><p class="node-x">prev: 7c2…<br>hash now: 4ee…</p></div>
+<div class="node" style="left:882px; top:330px; width:341px; height:180px; border:3px solid #B03A2E; background:#FBEDEB;"><p class="node-t">Block 3</p><p class="node-x">expects 9b1…, gets 4ee… → invalid</p></div>
+<div class="node" style="left:1323px; top:330px; width:341px; height:180px; border:3px solid #B03A2E; background:#FBEDEB;"><p class="node-t">Block 4</p><p class="node-x">built on Block 3 → invalid</p></div>
+<x-connector x1="341" y1="125" x2="441" y2="125" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="782" y1="125" x2="882" y2="125" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1223" y1="125" x2="1323" y2="125" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="341" y1="420" x2="441" y2="420" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="782" y1="420" x2="882" y2="420" style="color:#B03A2E; border-width:4px; border-style:dashed;"></x-connector>
+<x-connector x1="1223" y1="420" x2="1323" y2="420" style="color:#B03A2E; border-width:4px; border-style:dashed;"></x-connector>
+<p class="lbl" style="left:790px; top:364px; width:90px; text-align:center; font-weight:700; color:#B03A2E;">broken</p>
+<p class="lbl" style="left:1231px; top:364px; width:90px; text-align:center; font-weight:700; color:#B03A2E;">broken</p>
+</div>
+<p class="lead">Each block stores the last block’s hash: tampering is <b style="color:#14213D;">instantly visible</b>.</p>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Hash values are illustrative · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Key insight: each block stores the hash of the previous block. Tamper with Block 2 and its hash changes, so Block 3’s stored reference no longer matches and the chain breaks from that point on. To hide the edit, an attacker would have to redo every later block — faster than the rest of the network combined — which is practically impossible on a large network. Exam question: “Why is it called a blockchain? Explain with a diagram how tampering is detected.”</aside>
+</section>
+<section id="m5-hash" class="dark">
+<div class="head">
+<p class="eyebrow">Building block 2</p>
+<h2 class="t">A hash is a digital fingerprint</h2>
+</div>
+<div class="col" style="gap:16px;">
+<div class="card rise" style="--i:0; flex-direction:row; align-items:center; gap:24px;"><p class="pill" style="width:150px; text-align:center;">“hello”</p><p class="cx" style="color:#F4F1EA; font-family:'Courier New', monospace;">2cf24dba5fb0a30e26e83b2ac5b9e29e 1b161e5c1fa7425e73043362938b9824</p></div>
+<div class="card rise" style="--i:1; flex-direction:row; align-items:center; gap:24px;"><p class="pill" style="width:150px; text-align:center;">“Hello”</p><p class="cx" style="color:#F4F1EA; font-family:'Courier New', monospace;">185f8db32271fe25f561a6fc938b2e26 4306ec304eda518007d1764826381969</p></div>
+</div>
+<div class="grid3">
+<div class="card rise" style="--i:2;"><p class="tag">Deterministic</p><p class="cx">The same input always gives the same hash.</p></div>
+<div class="card rise" style="--i:3;"><p class="tag">One-way</p><p class="cx">You cannot work back from the hash to the data.</p></div>
+<div class="card rise" style="--i:4;"><p class="tag">Avalanche effect</p><p class="cx">Change one letter and the whole hash changes.</p></div>
+</div>
+<p class="lead rise" style="--i:5;">Bitcoin uses <b style="color:#F4F1EA;">SHA-256</b>: any input, always a 256-bit (64-character) output.</p>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Real SHA-256 outputs</p><div class="pg"></div></div>
+<aside>A hash is a fingerprint: the same input always gives the same output, you cannot reverse it, and changing one character changes everything — compare “hello” and “Hello” above (these are the real SHA-256 values). Live demo: open any online SHA-256 tool, hash a student’s name, then change one letter. This property is why editing an old block changes its hash and breaks the chain.</aside>
+</section>
+<section id="m5-consensus" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · consensus</p>
+<h2 class="t">Everyone has a copy — who decides what’s true?</h2>
+</div>
+<!-- PoW: miners 0/270/540,50,240,100 ; race 170,220,460,120 ; add 170,410,460,120 | PoS: 1034,50,460,100 ; 1034,220,460,120 ; 1034,410,460,120 -->
+<div class="fade" style="position:relative; width:1664px; height:540px;">
+<p class="lbl-b" style="left:0px; top:0px; width:800px;">Proof of Work · Bitcoin</p>
+<p class="lbl-b" style="left:864px; top:0px; width:800px; color:#8A5D00;">Proof of Stake · Ethereum</p>
+<div class="node" style="left:0px; top:50px; width:240px; height:100px; align-items:center;"><p class="node-t">Miner A</p></div>
+<div class="node" style="left:270px; top:50px; width:240px; height:100px; align-items:center;"><p class="node-t">Miner B</p></div>
+<div class="node" style="left:540px; top:50px; width:240px; height:100px; align-items:center;"><p class="node-t">Miner C</p></div>
+<div class="node" style="left:170px; top:220px; width:460px; height:120px;"><p class="node-t">Race to solve a puzzle</p><p class="node-x">hash below target (000000…)</p></div>
+<div class="node node-hot" style="left:170px; top:410px; width:460px; height:120px;"><p class="node-t">Winner adds the block</p><p class="node-x">earns new BTC + fees</p></div>
+<div class="node" style="left:1034px; top:50px; width:460px; height:120px;"><p class="node-t">1 · Stake coins</p><p class="node-x">lock your own ETH as a deposit</p></div>
+<div class="node" style="left:1034px; top:220px; width:460px; height:120px;"><p class="node-t">2 · Chosen as validator</p><p class="node-x">picked to propose blocks</p></div>
+<div class="node node-hot" style="left:1034px; top:410px; width:460px; height:120px;"><p class="node-t">3 · Validate the block</p><p class="node-x">cheat → lose your stake</p></div>
+<x-connector x1="120" y1="150" x2="120" y2="185" head="none" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="390" y1="150" x2="390" y2="185" head="none" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="660" y1="150" x2="660" y2="185" head="none" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="120" y1="185" x2="660" y2="185" head="none" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="400" y1="185" x2="400" y2="220" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="400" y1="340" x2="400" y2="410" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1264" y1="170" x2="1264" y2="220" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="1264" y1="340" x2="1264" y2="410" style="color:#8A5D00; border-width:4px;"></x-connector>
+<x-connector x1="832" y1="10" x2="832" y2="530" head="none" style="color:#B9B2A3; border-width:2px; border-style:dashed;"></x-connector>
+</div>
+<p class="lead">PoW makes cheating cost electricity; PoS makes it cost your own coins.</p>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Consensus answers “who decides the truth?” when thousands of nodes hold copies. Proof of Work (Bitcoin): miners compete by brute-forcing hashes until one finds a block hash below the difficulty target; the winner adds the block and earns newly created bitcoin plus fees. It costs a lot of electricity, which is what makes attacks expensive. Proof of Stake (Ethereum since “The Merge” in 2022): validators lock up their own coins as a stake, are chosen to propose and validate blocks, and lose part of the stake if they cheat — cutting Ethereum’s energy use by about 99.9%. Exam question: “Compare Proof of Work and Proof of Stake with diagrams.”</aside>
+</section>
+<section id="m5-keys" class="light">
+<div class="head">
+<p class="eyebrow">Building block 3</p>
+<h2 class="t">Public keys, private keys and wallets</h2>
+</div>
+<table style="font-size:28px; color:#14213D;">
+<tr><th style="width:20%;"></th><th style="width:40%;">Public key / address</th><th style="width:40%;">Private key</th></tr>
+<tr><td><b>Analogy</b></td><td>Your account number</td><td>Your password or signature</td></tr>
+<tr><td><b>Sharing</b></td><td>Share it freely</td><td>Never share it</td></tr>
+<tr><td><b>Used for</b></td><td>Receiving funds, checking signatures</td><td>Signing (authorising) transactions</td></tr>
+</table>
+<div class="grid3">
+<div class="card rise" style="--i:1;"><x-icon name="Key" style="color:#1B6B70; width:48px; height:48px;"></x-icon><h3 class="ct">A wallet holds keys</h3><p class="cx">Not coins — the coins live on the blockchain.</p></div>
+<div class="card rise" style="--i:2;"><x-icon name="Lock" style="color:#1B6B70; width:48px; height:48px;"></x-icon><h3 class="ct">Hardware or software</h3><p class="cx">Ledger, Trezor (hardware); Electrum, Bitcoin Core (software).</p></div>
+<div class="card rise" style="--i:3; border:3px solid #8A5D00; background:#FFF6DE;"><x-icon name="Warning" style="color:#8A5D00; width:48px; height:48px;"></x-icon><h3 class="ct">Lose the key, lose the money</h3><p class="cx">No bank can reset it: “not your keys, not your coins”.</p></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+<aside>Public key or address = account number; private key = signature. Signing a transaction with the private key proves you own the funds without revealing the key itself. The wallet doesn’t hold coins — the coins are recorded on the chain; the wallet manages the keys. Lose the private key and the funds are gone for good: there is no “forgot password” on Bitcoin. Common phrase: “not your keys, not your coins.”</aside>
+</section>
+<section id="m5-tx" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · a transaction, step by step</p>
+<h2 class="t">Example: Vipin sends 1 BTC to John</h2>
+</div>
+<!-- 1 0,30,384,150  2 640,30,384,150  3 1280,30,384,150  4 1280,330,384,150  5 640,330,384,150  note 0,330,520,150 -->
+<div class="fade" style="position:relative; width:1664px; height:500px;">
+<div class="node" style="left:0px; top:30px; width:384px; height:150px; background:#DCEDEB;"><p class="node-t">1 · Sign</p><p class="node-x">wallet signs the tx with Vipin’s private key</p></div>
+<div class="node" style="left:640px; top:30px; width:384px; height:150px;"><p class="node-t">2 · Broadcast</p><p class="node-x">sent to one node, then spreads to all nodes</p></div>
+<div class="node" style="left:1280px; top:30px; width:384px; height:150px;"><p class="node-t">3 · Verify</p><p class="node-x">nodes check it; it waits in the mempool</p></div>
+<div class="node" style="left:1280px; top:330px; width:384px; height:150px;"><p class="node-t">4 · Mine</p><p class="node-x">a miner puts the tx into a new block</p></div>
+<div class="node node-hot" style="left:640px; top:330px; width:384px; height:150px;"><p class="node-t">5 · Confirmed</p><p class="node-x">block joins the chain; John sees 1 BTC</p></div>
+<div class="node" style="left:0px; top:330px; width:520px; height:150px; background:#0E1A33; border:3px solid #0E1A33;"><p class="node-t" style="color:#F2C14E;">Every node holds</p><p class="node-x" style="color:#BFD0E0;">a blockchain copy, a mempool and the rules</p></div>
+<x-connector x1="384" y1="105" x2="640" y2="105" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1024" y1="105" x2="1280" y2="105" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1472" y1="180" x2="1472" y2="330" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1280" y1="405" x2="1024" y2="405" style="color:#1B6B70; border-width:4px;"></x-connector>
+</div>
+<p class="lead">More blocks on top = more confirmations = more final (about 6 for large payments).</p>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Tell it as a story. Signing proves ownership without revealing the private key. Nodes check the signature and that the coins being spent are unspent. Valid transactions wait in the transaction pool (mempool) until a miner picks them for the next block. Once the block is added, John sees the BTC; each later block adds a confirmation, and around six confirmations is the usual comfort level for large payments. Exam question: “Explain the life cycle of a Bitcoin transaction with a flowchart.”</aside>
+</section>
+<section id="m5-a-mcq" class="dark">
+<div class="head">
+<p class="eyebrow">Quick quiz · Module 5 · Topic A</p>
+<h2 class="t">Check your understanding</h2>
+</div>
+<div class="grid2">
+<div class="qcard rise" style="--i:0;"><p class="qt"><span class="qn">Q1.</span> Each block stores which value that links it to the chain?</p><p class="op">(a) The miner’s name</p><p class="op">(b) The previous block’s hash</p><p class="op">(c) The bank’s address</p><p class="op">(d) The user’s password</p></div><div class="qcard rise" style="--i:1;"><p class="qt"><span class="qn">Q2.</span> Changing one letter of the input to SHA-256 changes the hash…</p><p class="op">(a) Not at all</p><p class="op">(b) By one letter</p><p class="op">(c) Completely</p><p class="op">(d) Only on Sundays</p></div><div class="qcard rise" style="--i:2;"><p class="qt"><span class="qn">Q3.</span> Bitcoin reaches agreement on new blocks using:</p><p class="op">(a) Proof of Stake</p><p class="op">(b) Proof of Work</p><p class="op">(c) A central administrator</p><p class="op">(d) A public vote</p></div><div class="qcard rise" style="--i:3;"><p class="qt"><span class="qn">Q4.</span> Which key must never be shared?</p><p class="op">(a) Public key</p><p class="op">(b) Wallet address</p><p class="op">(c) Private key</p><p class="op">(d) Block hash</p></div>
+</div>
+<div class="foot"><p class="ft">Answers on the next slide</p><div class="pg"></div></div>
+<aside>Two minutes, notebook answers, then a show of hands per option.</aside>
+</section>
+<section id="m5-a-ans" class="light">
+<div class="head">
+<p class="eyebrow">Answers · Topic A quiz</p>
+<h2 class="t">How did you do?</h2>
+</div>
+<div class="col" style="gap:0px;">
+<div class="arow"><p class="abadge">Q1 · b</p><p class="atext"><span class="atext-b">The previous block’s hash.</span> Edit an old block and every later link breaks.</p></div><div class="arow"><p class="abadge">Q2 · c</p><p class="atext"><span class="atext-b">Completely</span> — the avalanche effect; the same input always gives the same hash.</p></div><div class="arow"><p class="abadge">Q3 · b</p><p class="atext"><span class="atext-b">Proof of Work:</span> miners race to find a hash below the target. Ethereum uses Proof of Stake.</p></div><div class="arow"><p class="abadge">Q4 · c</p><p class="atext"><span class="atext-b">The private key</span> signs transactions; share the public key/address to receive funds.</p></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+</section>
+<section data-section="Module 5 · Topic B — Bitcoin&#x27;s UTXO model, block structure and Merkle tree, Ethereum and smart contracts" id="m5-utxo" class="light">
+<div class="head">
+<p class="eyebrow">Module 5 · Topic B · Bitcoin</p>
+<h2 class="t">Bitcoin has no balances — only unspent outputs</h2>
+</div>
+<div class="row" style="gap:48px; align-items:flex-start;">
+<div class="col" style="gap:16px; width:716px;">
+<div class="card rise" style="--i:0; flex-direction:row; gap:24px; align-items:center;"><p class="year" style="width:190px;">2009</p><p class="cx">Launched by “Satoshi Nakamoto” (whitepaper 2008): money without banks.</p></div>
+<div class="card rise" style="--i:1; flex-direction:row; gap:24px; align-items:center;"><p class="year" style="width:190px;">21 M</p><p class="cx">Fixed cap of 21 million BTC: “digital gold”.</p></div>
+<div class="card rise" style="--i:2; flex-direction:row; gap:24px; align-items:center;"><p class="year" style="width:190px;">UTXO</p><p class="cx">Coins tracked like cash notes, not a balance.</p></div>
+</div>
+<!-- U 0,180,240,140  T 320,180,240,140  O1 660,60,240,120  O2 660,300,240,150 -->
+<div class="fade" style="position:relative; width:900px; height:520px;">
+<p class="lbl-b" style="left:0px; top:0px; width:900px; text-align:left;">Spend 0.4 BTC from a 1 BTC UTXO</p>
+<div class="node" style="left:0px; top:180px; width:240px; height:140px;"><p class="node-t">Your UTXO</p><p class="node-x">1 BTC received earlier</p></div>
+<div class="node node-hot" style="left:320px; top:180px; width:240px; height:140px;"><p class="node-t">Transaction</p><p class="node-x">consumes the whole UTXO</p></div>
+<div class="node" style="left:660px; top:60px; width:240px; height:120px;"><p class="node-t">0.4 BTC</p><p class="node-x">to the recipient</p></div>
+<div class="node" style="left:660px; top:300px; width:240px; height:150px;"><p class="node-t">~0.6 BTC</p><p class="node-x">change back to you, minus a small fee</p></div>
+<x-connector x1="240" y1="250" x2="320" y2="250" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="440" y1="180" x2="660" y2="120" route="vh" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="440" y1="320" x2="660" y2="375" route="vh" style="color:#1B6B70; border-width:4px;"></x-connector>
+<p class="lbl" style="left:0px; top:470px; width:640px; font-size:28px; color:#44506A;">Like paying ₹400 with a ₹1,000 note: you get ₹600 back.</p>
+</div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+<aside>Satoshi Nakamoto published the Bitcoin whitepaper in 2008; the network launched in January 2009. Goals: peer-to-peer money with no bank and a fixed supply — the 21 million cap makes it scarce, hence “digital gold”. Unlike a bank (“Vipin balance = ₹50,000”), Bitcoin stores no balance field. It tracks unspent transaction outputs. Receive 1 BTC and you hold a 1 BTC UTXO; to spend 0.4 BTC the whole UTXO is consumed and two new ones are created: 0.4 BTC to the recipient and about 0.6 BTC back to you as change, minus a small miner fee. Just like paying ₹400 with a ₹1,000 note.</aside>
+</section>
+<section id="m5-blockinside" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · inside a Bitcoin block</p>
+<h2 class="t">Block = header + transactions</h2>
+</div>
+<div class="row" style="gap:48px; align-items:flex-start;">
+<div class="rise" style="--i:0; width:616px; border:4px solid #14213D; border-radius:20px; background:#FFFDF8; display:flex; flex-direction:column;">
+<div style="background:#0E1A33; border-radius:14px 14px 0px 0px; padding:18px 24px;"><p class="ct" style="color:#F2C14E;">Block header</p></div>
+<div style="padding:14px 24px; border-top:2px solid #E2DACB; "><p class="cx" style="color:#14213D;"><b>Version</b></p></div><div style="padding:14px 24px; border-top:2px solid #E2DACB; "><p class="cx" style="color:#14213D;"><b>Previous block hash</b> · links to the chain</p></div><div style="padding:14px 24px; border-top:2px solid #E2DACB; background:#FFF6DE;"><p class="cx" style="color:#14213D;"><b>Merkle root</b> · one hash of all transactions</p></div><div style="padding:14px 24px; border-top:2px solid #E2DACB; "><p class="cx" style="color:#14213D;"><b>Timestamp</b></p></div><div style="padding:14px 24px; border-top:2px solid #E2DACB; "><p class="cx" style="color:#14213D;"><b>Difficulty target</b> · how hard the puzzle is</p></div><div style="padding:14px 24px; border-top:2px solid #E2DACB; background:#FFF6DE;"><p class="cx" style="color:#14213D;"><b>Nonce</b> · the number miners keep changing</p></div>
+</div>
+<!-- root 380,20,240,100 ; H12 130,190,220,100 ; H34 650,190,220,100 ; leaves 0/260/520/780,380,220,110 -->
+<div class="fade" style="position:relative; width:1000px; height:540px;">
+<div class="node node-hot" style="left:380px; top:20px; width:240px; height:100px; align-items:center;"><p class="node-t">Merkle root</p></div>
+<div class="node" style="left:130px; top:190px; width:220px; height:100px; align-items:center;"><p class="node-t">H(1+2)</p></div>
+<div class="node" style="left:650px; top:190px; width:220px; height:100px; align-items:center;"><p class="node-t">H(3+4)</p></div>
+<div class="node" style="left:0px; top:380px; width:220px; height:110px; padding:14px 20px;"><p class="node-t">H1</p><p class="node-x">hash of TX1</p></div><div class="node" style="left:260px; top:380px; width:220px; height:110px; padding:14px 20px;"><p class="node-t">H2</p><p class="node-x">hash of TX2</p></div><div class="node" style="left:520px; top:380px; width:220px; height:110px; padding:14px 20px;"><p class="node-t">H3</p><p class="node-x">hash of TX3</p></div><div class="node" style="left:780px; top:380px; width:220px; height:110px; padding:14px 20px;"><p class="node-t">H4</p><p class="node-x">hash of TX4</p></div>
+<x-connector x1="110" y1="380" x2="110" y2="340" head="none" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="370" y1="380" x2="370" y2="340" head="none" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="110" y1="340" x2="370" y2="340" head="none" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="240" y1="340" x2="240" y2="290" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="630" y1="380" x2="630" y2="340" head="none" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="890" y1="380" x2="890" y2="340" head="none" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="630" y1="340" x2="890" y2="340" head="none" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="760" y1="340" x2="760" y2="290" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="240" y1="190" x2="240" y2="155" head="none" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="760" y1="190" x2="760" y2="155" head="none" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="240" y1="155" x2="760" y2="155" head="none" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="500" y1="155" x2="500" y2="120" style="color:#1B6B70; border-width:4px;"></x-connector>
+<p class="lbl" style="left:0px; top:506px; width:1000px; text-align:center; font-weight:700; color:#14213D;">Change any transaction → its hash changes → the root changes</p>
+</div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Draw this in the exam</p><div class="pg"></div></div>
+<aside>A Bitcoin block is a header plus a list of transactions. The header is what miners hash: version, previous block hash, Merkle root, timestamp, difficulty target and nonce. Miners keep changing the nonce until the header’s hash falls below the target. The Merkle tree hashes transactions in pairs, level by level, until one hash remains — the Merkle root. It summarises every transaction: change one and the root changes. It also lets a phone wallet prove a transaction is in a block without downloading the whole block. Exam question: “Draw the structure of a Bitcoin block and explain the Merkle tree.”</aside>
+</section>
+<section id="m5-smart" class="light">
+<div class="head">
+<p class="eyebrow">Ethereum &amp; smart contracts</p>
+<h2 class="t">Bitcoin is a calculator; Ethereum is a computer</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0;"><p class="tag">Bitcoin · 2009</p><p class="cx" style="color:#14213D;">Mainly <b>stores and moves value</b> — digital money.</p></div>
+<div class="card rise" style="--i:1; border:3px solid #8A5D00; background:#FFF6DE;"><p class="tag" style="color:#8A5D00;">Ethereum · 2015</p><p class="cx" style="color:#14213D;">Adds <b>programmable logic</b>: smart contracts that run on the blockchain.</p></div>
+</div>
+<div class="row" style="gap:16px; align-items:center;">
+<div class="card grow rise" style="--i:2; gap:12px;"><p class="tag">Traditional agreement · manual</p><p class="cx" style="color:#14213D;">Goods delivered → someone checks → someone pays the vendor</p><p class="cx">Slow, paperwork, needs trust in the middleman</p></div>
+<x-connector style="width:64px; color:#8A5D00; border-width:4px;"></x-connector>
+<div class="card grow rise" style="--i:3; gap:12px; background:#0E1A33; border:2px solid #0E1A33;"><p class="tag" style="color:#F2C14E;">Smart contract · automatic</p><p class="cx" style="color:#6CC5C9; font-family:'Courier New', monospace;">if shipment_received:<br>&#160;&#160;&#160;&#160;release_payment()</p><p class="cx" style="color:#BFD0E0;">Runs by itself — no human step</p></div>
+</div>
+<div class="row rise" style="--i:4; gap:16px; flex-wrap:wrap;">
+<p class="pill">Loans</p><p class="pill">Insurance payouts</p><p class="pill">Voting</p><p class="pill">Supply chain</p><p class="pill">Real estate</p><p class="pill">Escrow</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+<aside>Bitcoin mainly stores value; Ethereum (launched 2015) adds programmable logic. A smart contract is a program stored on the blockchain that executes automatically when its conditions are met — “if-then” code nobody can quietly change. Examples: escrow that pays a vendor when delivery is confirmed, flight-delay insurance that pays out automatically, loans that release collateral on repayment. Smart contracts on Ethereum are usually written in Solidity. Caution for managers: code bugs are also permanent, so contracts must be audited.</aside>
+</section>
+<section id="m5-b-mcq" class="dark">
+<div class="head">
+<p class="eyebrow">Quick quiz · Module 5 · Topic B</p>
+<h2 class="t">Check your understanding</h2>
+</div>
+<div class="grid2">
+<div class="qcard rise" style="--i:0;"><p class="qt"><span class="qn">Q1.</span> What is the maximum number of bitcoins that will ever exist?</p><p class="op">(a) 1 million</p><p class="op">(b) 21 million</p><p class="op">(c) 100 million</p><p class="op">(d) Unlimited</p></div><div class="qcard rise" style="--i:1;"><p class="qt"><span class="qn">Q2.</span> Bitcoin tracks ownership using:</p><p class="op">(a) Account balances</p><p class="op">(b) UTXOs (unspent transaction outputs)</p><p class="op">(c) Bank ledgers</p><p class="op">(d) Smart contracts</p></div><div class="qcard rise" style="--i:2;"><p class="qt"><span class="qn">Q3.</span> Miners keep changing which field in the block header?</p><p class="op">(a) Timestamp</p><p class="op">(b) Merkle root</p><p class="op">(c) Nonce</p><p class="op">(d) Version</p></div><div class="qcard rise" style="--i:3;"><p class="qt"><span class="qn">Q4.</span> A program on a blockchain that runs automatically when conditions are met is a:</p><p class="op">(a) Wallet</p><p class="op">(b) Smart contract</p><p class="op">(c) Merkle tree</p><p class="op">(d) Mempool</p></div>
+</div>
+<div class="foot"><p class="ft">Answers on the next slide</p><div class="pg"></div></div>
+<aside>Two minutes, notebook answers, then a show of hands per option.</aside>
+</section>
+<section id="m5-b-ans" class="light">
+<div class="head">
+<p class="eyebrow">Answers · Topic B quiz</p>
+<h2 class="t">How did you do?</h2>
+</div>
+<div class="col" style="gap:0px;">
+<div class="arow"><p class="abadge">Q1 · b</p><p class="atext"><span class="atext-b">21 million.</span> The fixed cap makes Bitcoin scarce — “digital gold”.</p></div><div class="arow"><p class="abadge">Q2 · b</p><p class="atext"><span class="atext-b">UTXOs,</span> like cash notes: spend one and you get change back as a new UTXO.</p></div><div class="arow"><p class="abadge">Q3 · c</p><p class="atext"><span class="atext-b">The nonce,</span> until the header hash falls below the difficulty target.</p></div><div class="arow"><p class="abadge">Q4 · b</p><p class="atext"><span class="atext-b">A smart contract,</span> e.g. if shipment_received: release_payment(). Ethereum made these popular.</p></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+</section>
+<section data-section="Module 5 · Topic C — Business value: pros and cons, use cases, JPMorgan, Wells Fargo, India, case study" id="m5-proscons" class="light">
+<div class="head">
+<p class="eyebrow">Module 5 · Topic C · Business value</p>
+<h2 class="t">Advantages vs limitations</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0; gap:10px;"><p class="tag">Advantages</p>
+<table style="font-size:24px; color:#14213D;">
+<tr><th style="width:38%;">Advantage</th><th style="width:62%;">Why</th></tr>
+<tr><td>Transparency</td><td>Everyone can verify</td></tr>
+<tr><td>Security</td><td>Cryptography protects records</td></tr>
+<tr><td>Immutability</td><td>Hard to alter history</td></tr>
+<tr><td>Decentralisation</td><td>No single point of failure</td></tr>
+<tr><td>Global access</td><td>Runs 24 × 7</td></tr>
+</table></div>
+<div class="card rise" style="--i:1; gap:10px; border:3px solid #8A5D00; background:#FFF6DE;"><p class="tag" style="color:#8A5D00;">Limitations</p>
+<table style="font-size:24px; color:#14213D;">
+<tr><th style="width:38%;">Limitation</th><th style="width:62%;">Why</th></tr>
+<tr><td>Speed</td><td>Visa ~65,000 vs BTC ~7 tx/s</td></tr>
+<tr><td>Energy</td><td>PoW uses lots of power</td></tr>
+<tr><td>Regulation</td><td>Laws still evolving</td></tr>
+<tr><td>Irreversible</td><td>Mistakes are hard to undo</td></tr>
+<tr><td>Key management</td><td>Lost key = lost funds</td></tr>
+</table></div>
+</div>
+<div class="card rise" style="--i:2; flex-direction:row; align-items:center; gap:28px; background:#0E1A33; border:2px solid #0E1A33;">
+<x-icon name="Lightbulb" style="color:#F2C14E; width:56px; height:56px;"></x-icon>
+<p class="cx" style="color:#F4F1EA;"><b>Rule of thumb:</b> use blockchain when several parties who don’t fully trust each other need one shared record. If one party controls everything, a normal database is better.</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Visa figure is its stated network capacity</p><div class="pg"></div></div>
+<aside>Be balanced: blockchain is not a fit for everything. Speed: Visa’s network is rated for tens of thousands of transactions per second; Bitcoin handles about 7. Energy: Proof-of-Work chains consume a lot of electricity (Ethereum’s move to Proof of Stake shows the fix). Irreversibility cuts both ways — no fraud reversals either. Rule of thumb for managers: use it when multiple parties who don’t fully trust each other need a shared record; if one party controls everything, a normal database is faster and cheaper.</aside>
+</section>
+<section id="m5-uses" class="dark">
+<div class="head">
+<p class="eyebrow">Beyond cryptocurrency</p>
+<h2 class="t">Where blockchain creates business value</h2>
+</div>
+<div class="grid3">
+<div class="card rise" style="--i:0; border:3px solid #F2C14E;"><p class="tag">Banking</p><p class="cx" style="color:#F4F1EA;">Cross-border payments, trade finance and settlement</p></div>
+<div class="card rise" style="--i:1;"><p class="tag">Supply chain</p><p class="cx" style="color:#F4F1EA;">Track goods end to end, from farm to shelf</p></div>
+<div class="card rise" style="--i:2;"><p class="tag">Healthcare</p><p class="cx" style="color:#F4F1EA;">Tamper-evident patient and drug records</p></div>
+<div class="card rise" style="--i:3;"><p class="tag">Insurance</p><p class="cx" style="color:#F4F1EA;">Automatic claims through smart contracts</p></div>
+<div class="card rise" style="--i:4;"><p class="tag">Voting &amp; identity</p><p class="cx" style="color:#F4F1EA;">Verifiable ballots, digital certificates</p></div>
+<div class="card rise" style="--i:5;"><p class="tag">Real estate</p><p class="cx" style="color:#F4F1EA;">Tokenised land and property records</p></div>
+</div>
+<div class="row rise" style="--i:6; gap:16px; align-items:center;">
+<p class="tag" style="width:260px;">Supply-chain trace</p>
+<p class="pill">Farm</p><x-connector style="width:64px; color:#F2C14E; border-width:4px;"></x-connector>
+<p class="pill">Warehouse</p><x-connector style="width:64px; color:#F2C14E; border-width:4px;"></x-connector>
+<p class="pill">Retailer</p>
+<p class="cx" style="color:#BFD0E0;">each hand-off recorded on-chain</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+<aside>Move from crypto to business value. The clearest ROI for banks is in trade finance and cross-border payments, where many parties — exporters, importers, banks in two countries, shippers — need one trusted record. Supply chain: each hand-off from farm to warehouse to retailer is recorded, so a contaminated batch can be traced in seconds. Other uses: tamper-evident health records, automatic insurance claims, verifiable credentials and land records.</aside>
+</section>
+<section id="m5-jpm" class="light">
+<div class="head">
+<p class="eyebrow">Industry example · JPMorgan Chase</p>
+<h2 class="t">The bank that criticised Bitcoin but built blockchain</h2>
+</div>
+<div class="row" style="gap:28px;">
+<div class="tl rise" style="--i:0;"><p class="year">2016</p><h3 class="ct">Quorum</h3><p class="cx">A permissioned version of Ethereum for banks; sold to ConsenSys in 2020.</p></div>
+<div class="tl rise" style="--i:1;"><p class="year">2017</p><h3 class="ct">IIN → Liink</h3><p class="cx">Banks share payment-compliance data on blockchain.</p></div>
+<div class="tl rise" style="--i:2;"><p class="year">2019</p><h3 class="ct">JPM Coin</h3><p class="cx">1 JPM Coin = 1 USD, for instant wholesale payments between clients.</p></div>
+<div class="tl rise" style="--i:3;"><p class="year">2020</p><h3 class="ct">Onyx</h3><p class="cx">A dedicated blockchain business unit.</p></div>
+<div class="tl rise" style="--i:4; border-top:8px solid #8A5D00;"><p class="year" style="color:#8A5D00;">2024</p><h3 class="ct">Kinexys</h3><p class="cx">Onyx rebranded; ~USD 2 billion+ a day in tokenised payments, 24 × 7.</p></div>
+</div>
+<div class="card rise" style="--i:5; flex-direction:row; align-items:center; gap:28px;">
+<x-icon name="Lightbulb" style="color:#8A5D00; width:56px; height:56px;"></x-icon>
+<p class="cx" style="color:#14213D;"><b>Key lesson:</b> banks adopt <b>permissioned</b> (private) blockchains and tokenised deposits — not public Bitcoin.</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+<aside>JPMorgan is the best example of a bank embracing blockchain. CEO Jamie Dimon was famously critical of Bitcoin, yet the bank built Quorum (2016), the Interbank Information Network (2017, now Liink), JPM Coin (2019 — among the first bank-issued digital coins in the US, 1 coin = 1 USD for institutional clients), and the Onyx unit (2020), rebranded Kinexys in 2024, processing roughly USD 2 billion+ a day. The message: banks like the technology but prefer permissioned networks and tokenised deposits over public cryptocurrencies.</aside>
+</section>
+<section id="m5-wf" class="dark">
+<div class="head">
+<p class="eyebrow">Industry example · Wells Fargo</p>
+<h2 class="t">Internal-first: settlement and trade finance</h2>
+</div>
+<div class="row" style="gap:28px;">
+<div class="tl rise" style="--i:0;"><p class="year">2016</p><h3 class="ct">Cotton trade</h3><p class="cx">With Commonwealth Bank of Australia: Texas → Qingdao. A smart contract paid when GPS showed arrival.</p></div>
+<div class="tl rise" style="--i:1;"><p class="year">R3</p><h3 class="ct">Corda</h3><p class="cx">Member of the R3 consortium behind the enterprise platform Corda.</p></div>
+<div class="tl rise" style="--i:2;"><p class="year">2018</p><h3 class="ct">Card ban</h3><p class="cx">Stopped customers buying crypto with its credit cards.</p></div>
+<div class="tl rise" style="--i:3;"><p class="year">2019</p><h3 class="ct">Digital Cash</h3><p class="cx">Internal stablecoin on Corda to settle between its own global branches (pilot 2020).</p></div>
+<div class="tl rise" style="--i:4;"><p class="year">2024</p><h3 class="ct">Bitcoin ETFs</h3><p class="cx">Client exposure to Bitcoin only through regulated spot ETFs.</p></div>
+</div>
+<div class="card rise" style="--i:5; flex-direction:row; align-items:center; gap:28px;">
+<x-icon name="Lightbulb" style="color:#F2C14E; width:56px; height:56px;"></x-icon>
+<p class="cx" style="color:#F4F1EA;"><b>Key lesson:</b> use blockchain for internal settlement and trade finance; access Bitcoin only through regulated products.</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+<aside>Wells Fargo took a practical, internal-first approach. In 2016, with Commonwealth Bank of Australia, it completed one of the first inter-bank trade deals using blockchain and a smart contract — a cotton shipment from Texas to Qingdao, with payment released automatically when GPS data showed the goods had arrived. It was a member of the R3 consortium (Corda). In 2019 it announced Wells Fargo Digital Cash, a stablecoin on Corda for cross-border settlement between its own branches, piloted in 2020. On Bitcoin it stayed regulator-friendly: it banned crypto purchases on its credit cards in 2018 and later gave clients exposure via regulated spot Bitcoin ETFs in 2024.</aside>
+</section>
+<section id="m5-india" class="light">
+<div class="head">
+<p class="eyebrow">Closer to home</p>
+<h2 class="t">Blockchain in India</h2>
+</div>
+<div class="grid3">
+<div class="card rise" style="--i:0; border:3px solid #8A5D00; background:#FFF6DE;"><p class="tag" style="color:#8A5D00;">RBI · CBDC</p><h3 class="ct">Digital Rupee (e₹)</h3><p class="cx">Wholesale pilot Nov 2022, retail pilot Dec 2022.</p></div>
+<div class="card rise" style="--i:1;"><p class="tag">Banks · 2016</p><h3 class="ct">ICICI Bank</h3><p class="cx">Among India’s first blockchain trade-finance deals, with Emirates NBD.</p></div>
+<div class="card rise" style="--i:2;"><p class="tag">Bank consortium</p><h3 class="ct">IBBIC</h3><p class="cx">15+ banks (SBI, HDFC, ICICI, Axis…) share a platform for letters of credit.</p></div>
+<div class="card rise" style="--i:3;"><p class="tag">Start-up</p><h3 class="ct">Polygon</h3><p class="cx">Indian-founded Ethereum scaling network used worldwide.</p></div>
+<div class="card rise" style="--i:4;"><p class="tag">IT services</p><h3 class="ct">Finacle &amp; TCS Quartz</h3><p class="cx">Infosys and TCS blockchain platforms for banks and capital markets.</p></div>
+<div class="card rise" style="--i:5;"><p class="tag">States</p><h3 class="ct">Land &amp; certificates</h3><p class="cx">Pilots for land records and certificates, e.g. Andhra Pradesh, Telangana.</p></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+<aside>India relevance for MBA students: RBI’s Digital Rupee (e₹) is India’s central bank digital currency — wholesale pilot from November 2022, retail from December 2022. ICICI Bank did one of India’s first blockchain trade-finance transactions in 2016 with Emirates NBD. IBBIC (Indian Banks’ Blockchain Infrastructure Company) lets 15+ banks digitise letters of credit on a shared platform. Polygon is a global Indian-founded success. Regulation (rules introduced in 2022): crypto gains are taxed at 30% plus 1% TDS, and crypto is not legal tender. Discussion: “How is the e₹ different from Bitcoin?” (central bank-issued and controlled vs decentralised.)</aside>
+</section>
+<section id="m5-arch" class="light">
+<div class="head">
+<p class="eyebrow">Exam favourite · compare the architectures</p>
+<h2 class="t">Bitcoin vs banking: side by side</h2>
+</div>
+<table style="font-size:28px; color:#14213D;">
+<tr><th style="width:28%;">Feature</th><th style="width:36%;">Banking</th><th style="width:36%;">Bitcoin</th></tr>
+<tr><td><b>Record</b></td><td>Central database</td><td>Distributed ledger</td></tr>
+<tr><td><b>Who validates</b></td><td>The bank</td><td>The network</td></tr>
+<tr><td><b>Data model</b></td><td>Accounts and balances</td><td>UTXOs</td></tr>
+<tr><td><b>Who enforces rules</b></td><td>Employees and admins</td><td>Consensus rules</td></tr>
+<tr><td><b>Hours</b></td><td>Business hours</td><td>24 × 7</td></tr>
+<tr><td><b>Trust in</b></td><td>The institution</td><td>Cryptography</td></tr>
+<tr><td><b>Reversal</b></td><td>Payments can be reversed</td><td>Practically irreversible</td></tr>
+</table>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+<aside>Same comparison as the opening slide, now in architecture terms. Good for exams and interviews: accounts versus UTXOs, admins versus consensus rules, reversible versus irreversible. Ask students to add one more row of their own (e.g. privacy: bank keeps data private; Bitcoin is pseudonymous but public).</aside>
+</section>
+<section id="m5-c-mcq" class="dark">
+<div class="head">
+<p class="eyebrow">Quick quiz · Module 5 · Topic C</p>
+<h2 class="t">Check your understanding</h2>
+</div>
+<div class="grid2">
+<div class="qcard rise" style="--i:0;"><p class="qt"><span class="qn">Q1.</span> When is blockchain usually the RIGHT choice?</p><p class="op">(a) One company controls all the data</p><p class="op">(b) Many low-trust parties share one record</p><p class="op">(c) You need the fastest database</p><p class="op">(d) Data must be easy to delete</p></div><div class="qcard rise" style="--i:1;"><p class="qt"><span class="qn">Q2.</span> JPMorgan’s blockchain unit Onyx was rebranded in 2024 as:</p><p class="op">(a) Quorum</p><p class="op">(b) Liink</p><p class="op">(c) Kinexys</p><p class="op">(d) Corda</p></div><div class="qcard rise" style="--i:2;"><p class="qt"><span class="qn">Q3.</span> India’s central bank digital currency is the:</p><p class="op">(a) Digital Rupee (e₹)</p><p class="op">(b) Polygon</p><p class="op">(c) UPI</p><p class="op">(d) JPM Coin</p></div><div class="qcard rise" style="--i:3;"><p class="qt"><span class="qn">Q4.</span> Compared with Visa, a key limitation of Bitcoin is:</p><p class="op">(a) It never stops</p><p class="op">(b) Low speed (~7 tx per second)</p><p class="op">(c) It is run by one bank</p><p class="op">(d) It can reverse payments easily</p></div>
+</div>
+<div class="foot"><p class="ft">Answers on the next slide</p><div class="pg"></div></div>
+<aside>Two minutes, notebook answers, then a show of hands per option.</aside>
+</section>
+<section id="m5-c-ans" class="light">
+<div class="head">
+<p class="eyebrow">Answers · Topic C quiz</p>
+<h2 class="t">How did you do?</h2>
+</div>
+<div class="col" style="gap:0px;">
+<div class="arow"><p class="abadge">Q1 · b</p><p class="atext"><span class="atext-b">Many parties, low trust.</span> If one party controls everything, a normal database is better.</p></div><div class="arow"><p class="abadge">Q2 · c</p><p class="atext"><span class="atext-b">Kinexys,</span> handling roughly USD 2 billion+ a day in tokenised payments.</p></div><div class="arow"><p class="abadge">Q3 · a</p><p class="atext"><span class="atext-b">Digital Rupee (e₹):</span> RBI pilots began in Nov 2022 (wholesale) and Dec 2022 (retail).</p></div><div class="arow"><p class="abadge">Q4 · b</p><p class="atext"><span class="atext-b">Low speed:</span> Bitcoin ~7 tx/s versus Visa’s stated capacity of ~65,000.</p></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+</section>
+<section id="m5-5m-a" class="dark">
+<div class="head">
+<p class="eyebrow">Exam practice · Module 5 · set 1</p>
+<h2 class="t">Five-mark questions</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0; gap:20px;"><p class="marks">Q1 · 5 marks</p><h3 class="ct" style="line-height:1.3;">Explain how a blockchain makes records tamper-evident. Draw blocks linked by hashes.</h3><p class="cx">Hint: block contents · previous hash · SHA-256 · what breaks</p></div><div class="card rise" style="--i:1; gap:20px;"><p class="marks">Q2 · 5 marks</p><h3 class="ct" style="line-height:1.3;">Compare Proof of Work and Proof of Stake with diagrams. Which uses less energy, and why?</h3><p class="cx">Hint: miners · puzzle · validators · stake · The Merge 2022</p></div>
+</div>
+<p class="lead rise" style="--i:2;">Write 5 clear points for each in your notebook — 4 minutes per question.</p>
+<div class="foot"><p class="ft">Model answers on the next slide</p><div class="pg"></div></div>
+</section>
+<section id="m5-5m-a-ans" class="light">
+<div class="head">
+<p class="eyebrow">Model answers · Module 5 · set 1</p>
+<h2 class="t">What a full-marks answer covers</h2>
+</div>
+<div class="grid2">
+<div class="card"><p class="tag">Q1 · Tamper-evident chain</p>
+<ul class="blist">
+<li>A block holds transactions, a timestamp, the previous block’s hash and its own hash.</li><li>Hashes (SHA-256) are deterministic, one-way, and change completely if data changes.</li><li>Edit an old block → its hash changes → the next block’s stored hash no longer matches.</li><li>Every later block becomes invalid; the edit is visible to all nodes.</li><li>Hiding it means redoing all later blocks faster than the whole network.</li>
+</ul></div><div class="card"><p class="tag">Q2 · PoW vs PoS</p>
+<ul class="blist">
+<li>PoW (Bitcoin): miners race to find a hash below a target.</li><li>The winner adds the block and earns new BTC plus fees.</li><li>PoS (Ethereum): validators lock coins as stake and are chosen to validate.</li><li>Cheating in PoS means losing your stake; in PoW it wastes electricity.</li><li>PoS uses ~99.9% less energy — no hashing race (Ethereum’s Merge, 2022).</li>
+</ul></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+</section>
+<section id="m5-5m-b" class="dark">
+<div class="head">
+<p class="eyebrow">Exam practice · Module 5 · set 2</p>
+<h2 class="t">Five-mark questions</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0; gap:20px;"><p class="marks">Q3 · 5 marks</p><h3 class="ct" style="line-height:1.3;">Explain the life cycle of a Bitcoin transaction with a flowchart, from wallet to confirmation.</h3><p class="cx">Hint: sign · broadcast · verify · mempool · mine · confirmations</p></div><div class="card rise" style="--i:1; gap:20px;"><p class="marks">Q4 · 5 marks</p><h3 class="ct" style="line-height:1.3;">How are banks using blockchain? Discuss with JPMorgan, Wells Fargo and Indian examples.</h3><p class="cx">Hint: permissioned chains · JPM Coin · trade finance · e₹ · IBBIC</p></div>
+</div>
+<p class="lead rise" style="--i:2;">Write 5 clear points for each in your notebook — 4 minutes per question.</p>
+<div class="foot"><p class="ft">Model answers on the next slide</p><div class="pg"></div></div>
+</section>
+<section id="m5-5m-b-ans" class="light">
+<div class="head">
+<p class="eyebrow">Model answers · Module 5 · set 2</p>
+<h2 class="t">What a full-marks answer covers</h2>
+</div>
+<div class="grid2">
+<div class="card"><p class="tag">Q3 · Transaction life cycle</p>
+<ul class="blist">
+<li>Wallet creates the transaction and signs it with the private key.</li><li>It is broadcast to a node and spreads to all nodes.</li><li>Nodes verify the signature and unspent funds; it waits in the mempool.</li><li>A miner includes it in a new block (Proof of Work).</li><li>Block joins the chain; ~6 confirmations make large payments final.</li>
+</ul></div><div class="card"><p class="tag">Q4 · Banks and blockchain</p>
+<ul class="blist">
+<li>JPMorgan: Quorum, JPM Coin (2019), Onyx → Kinexys (~USD 2 bn+/day).</li><li>Wells Fargo: 2016 cotton trade with CBA; Digital Cash on Corda.</li><li>Banks prefer permissioned blockchains over public Bitcoin.</li><li>India: RBI e₹ pilots (2022); IBBIC letters of credit; ICICI trade finance.</li><li>Value: faster cross-border settlement and trade finance, fewer intermediaries.</li>
+</ul></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+</section>
+<section id="m5-diagrams" class="dark">
+<div class="head">
+<p class="eyebrow">Exam practice · Module 5 · diagrams</p>
+<h2 class="t">Diagrams you should be able to draw</h2>
+</div>
+<div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:24px;">
+<div class="card rise" style="--i:0; gap:8px;"><p class="pill">Slide 145</p><h3 class="ct">Bank vs blockchain flow</h3><p class="cx">Central database vs network of nodes</p></div><div class="card rise" style="--i:1; gap:8px;"><p class="pill">Slide 147</p><h3 class="ct">Chain of blocks</h3><p class="cx">Linked hashes; how tampering breaks it</p></div><div class="card rise" style="--i:2; gap:8px;"><p class="pill">Slide 149</p><h3 class="ct">PoW vs PoS</h3><p class="cx">Miners race vs validators stake</p></div><div class="card rise" style="--i:3; gap:8px;"><p class="pill">Slide 151</p><h3 class="ct">Bitcoin transaction</h3><p class="cx">Sign → broadcast → verify → mine → confirm</p></div><div class="card rise" style="--i:4; gap:8px;"><p class="pill">Slide 154</p><h3 class="ct">UTXO spend</h3><p class="cx">1 BTC in → payment + change out</p></div><div class="card rise" style="--i:5; gap:8px;"><p class="pill">Slide 155</p><h3 class="ct">Block & Merkle tree</h3><p class="cx">Header fields; hashes pair up to a root</p></div><div class="card rise" style="--i:6; gap:8px;"><p class="pill">Slide 156</p><h3 class="ct">Smart contract</h3><p class="cx">Manual agreement vs if-then code</p></div><div class="card rise" style="--i:7; gap:8px;"><p class="pill">Slide 164</p><h3 class="ct">Bitcoin vs banking</h3><p class="cx">Seven-row comparison table</p></div>
+</div>
+<div class="foot"><p class="ft">5 marks each: a neat labelled diagram + 3–4 lines of explanation · answers on the slide numbers shown</p><div class="pg"></div></div>
+<aside>The chain-of-blocks diagram and PoW vs PoS are the most likely long-answer diagrams. The Bitcoin-vs-banking table is a quick, high-scoring answer for “compare” questions.</aside>
+</section>
+<section id="m5-case" class="dark">
+<div class="head">
+<p class="eyebrow">Module 5 case study · 25 marks</p>
+<h2 class="t">DeccanTex: paid faster for exports?</h2>
+</div>
+<div class="row" style="gap:32px; align-items:flex-start;">
+<div class="card rise" style="--i:0; width:760px; gap:14px;">
+<p class="tag">The situation</p>
+<p class="cx">DeccanTex, a fictional Tiruppur garment exporter, ships to buyers in Dubai and Germany.</p>
+<ul class="blist" style="padding-left:32px;">
+<li>Payment by letter of credit takes 7–10 days</li>
+<li>Paper documents pass through 5 parties</li>
+<li>One forged bill of lading cost ₹40 lakh last year</li>
+</ul>
+<p class="cx">A consultant says: <i style="color:#F4F1EA;">“Put everything on Bitcoin.”</i></p>
+</div>
+<div class="col grow rise" style="--i:1; gap:14px;">
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">1.</span> Why does this problem suit a blockchain? (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">2.</span> Public Bitcoin or a permissioned bank network? Why? (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">3.</span> How could a smart contract speed up payment? (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">4.</span> How does hashing stop forged documents? (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">5.</span> Name two limitations DeccanTex must plan for. (5)</p></div>
+</div>
+</div>
+<div class="foot"><p class="ft">Answers on the next slide · all figures in this case are fictional</p><div class="pg"></div></div>
+<aside>Give 10 minutes. This mirrors the Wells Fargo–CBA cotton trade and India’s IBBIC letter-of-credit platform. Reward answers that reject the “put everything on Bitcoin” advice with reasons.</aside>
+</section>
+<section id="m5-case-ans" class="light">
+<div class="head">
+<p class="eyebrow">Case study · model answer</p>
+<h2 class="t">DeccanTex: what a strong answer says</h2>
+</div>
+<div class="grid3">
+<div class="card"><p class="tag">1 · Good fit</p><p class="cx">Many parties — exporter, buyer, two banks, shipper, customs — who don’t fully trust each other need one shared record.</p></div>
+<div class="card"><p class="tag">2 · Permissioned</p><p class="cx">A bank network such as IBBIC: known members, privacy, regulation. Public Bitcoin is slow, volatile and public.</p></div>
+<div class="card"><p class="tag">3 · Smart contract</p><p class="cx">Release payment automatically when the shipping document is confirmed — like the Wells Fargo cotton trade.</p></div>
+<div class="card"><p class="tag">4 · Hashing</p><p class="cx">Each document’s hash is recorded; any altered copy produces a different hash and is rejected.</p></div>
+<div class="card"><p class="tag">5 · Limitations</p><p class="cx">All parties must join the network; legal acceptance of e-documents; cost of setup and integration.</p></div>
+<div class="card" style="background:#0E1A33; border:2px solid #0E1A33;"><p class="tag" style="color:#F2C14E;">Big idea</p><p class="cx" style="color:#F4F1EA;">Blockchain is a trust tool for many parties — not a synonym for cryptocurrency.</p></div>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 case study</p><div class="pg"></div></div>
+<aside>Marking guide: 5 marks per question — 2 for the concept, 2 for applying it to DeccanTex, 1 for a clear recommendation.</aside>
+</section>
+<section id="m5-wrap" class="dark">
+<div class="head">
+<p class="eyebrow">Wrap-up · Module 5</p>
+<h2 class="t">Five things to remember</h2>
+</div>
+<div class="col" style="gap:18px;">
+<div class="row rise" style="--i:0; gap:28px; align-items:center;"><p class="year" style="width:80px;">1</p><p class="lead">Blockchain = a shared, append-only ledger with no single owner.</p></div>
+<div class="row rise" style="--i:1; gap:28px; align-items:center;"><p class="year" style="width:80px;">2</p><p class="lead">Hashes link blocks, so any tampering breaks the chain.</p></div>
+<div class="row rise" style="--i:2; gap:28px; align-items:center;"><p class="year" style="width:80px;">3</p><p class="lead">Consensus (PoW or PoS) decides the truth; keys prove ownership.</p></div>
+<div class="row rise" style="--i:3; gap:28px; align-items:center;"><p class="year" style="width:80px;">4</p><p class="lead">Bitcoin = digital money (UTXO); Ethereum = smart contracts.</p></div>
+<div class="row rise" style="--i:4; gap:28px; align-items:center;"><p class="year" style="width:80px;">5</p><p class="lead">Banks use permissioned chains; weigh speed, energy and regulation.</p></div>
+</div>
+<div class="card rise" style="--i:5; flex-direction:row; align-items:center; gap:24px;">
+<x-icon name="PaperPlane" style="color:#F2C14E; width:56px; height:56px;"></x-icon>
+<p class="cx" style="color:#F4F1EA;"><b>Exit ticket:</b> name one business problem near you that blockchain could solve — and one where a normal database is better.</p>
+</div>
+<div class="foot"><p class="ft">Emerging Technologies · Module 5 · Blockchain</p><div class="pg"></div></div>
+<aside>Recap: blockchain is a shared, append-only ledger secured by hashing, keys and consensus. Bitcoin is digital money (UTXO, Proof of Work); Ethereum is a programmable platform (smart contracts, Proof of Stake). Business value: trust without intermediaries — weighed against speed, energy and regulation. Be ready for questions on 51% attacks, CBDC vs crypto, stablecoins and NFTs.</aside>
+</section>
 </div></div>
 <div id="progress"></div>
 <nav id="menu" aria-label="Slides"></nav>
@@ -2589,7 +3196,7 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 </div>
 <script>
 (function(){
-const ICONS={"Chart": "<path d=\"M4 20V10M10 20V4M16 20v-7M2 20h20\"/>", "Chat": "<path d=\"M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z\"/>", "Code": "<path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6\"/>", "Database": "<ellipse cx=\"12\" cy=\"5\" rx=\"8\" ry=\"3\"/><path d=\"M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3\"/>", "Globe": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20\"/>", "Home": "<path d=\"M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z\"/>", "Key": "<circle cx=\"7.5\" cy=\"15.5\" r=\"4.5\"/><path d=\"M10.7 12.3L21 2M17 6l3 3M14 9l2 2\"/>", "Lightbulb": "<path d=\"M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z\"/>", "Lightning": "<path d=\"M13 2L4 14h7l-1 8 9-12h-7z\"/>", "Link": "<path d=\"M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7\"/>", "Lock": "<rect x=\"4\" y=\"11\" width=\"16\" height=\"11\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/>", "PaperPlane": "<path d=\"M22 2L11 13M22 2l-7 20-4-9-9-4z\"/>", "Play": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M10 8l6 4-6 4z\"/>", "Search": "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M21 21l-5-5\"/>", "Star": "<path d=\"M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z\"/>", "Trust": "<path d=\"M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>", "Users": "<circle cx=\"9\" cy=\"8\" r=\"4\"/><path d=\"M1 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1M16 4a4 4 0 0 1 0 8M23 21v-1a6 6 0 0 0-4-5.7\"/>", "Wrench": "<path d=\"M14.7 6.3a4 4 0 0 0 5.3 5.3l-9.4 9.4a2.1 2.1 0 0 1-3-3zM14.7 6.3L18 3l3 3-3.3 3.3\"/>", "Check": "<path d=\"M4 12l5 5L20 6\"/>", "Activity": "<path d=\"M22 12h-4l-3 9L9 3l-3 9H2\"/>", "Cloud": "<path d=\"M18 10h-1.3A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z\"/>"};
+const ICONS={"Chart": "<path d=\"M4 20V10M10 20V4M16 20v-7M2 20h20\"/>", "Chat": "<path d=\"M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z\"/>", "Code": "<path d=\"M8 6l-6 6 6 6M16 6l6 6-6 6\"/>", "Database": "<ellipse cx=\"12\" cy=\"5\" rx=\"8\" ry=\"3\"/><path d=\"M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3\"/>", "Globe": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20\"/>", "Home": "<path d=\"M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z\"/>", "Key": "<circle cx=\"7.5\" cy=\"15.5\" r=\"4.5\"/><path d=\"M10.7 12.3L21 2M17 6l3 3M14 9l2 2\"/>", "Lightbulb": "<path d=\"M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z\"/>", "Lightning": "<path d=\"M13 2L4 14h7l-1 8 9-12h-7z\"/>", "Link": "<path d=\"M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7\"/>", "Lock": "<rect x=\"4\" y=\"11\" width=\"16\" height=\"11\" rx=\"2\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/>", "PaperPlane": "<path d=\"M22 2L11 13M22 2l-7 20-4-9-9-4z\"/>", "Play": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M10 8l6 4-6 4z\"/>", "Search": "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M21 21l-5-5\"/>", "Star": "<path d=\"M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z\"/>", "Trust": "<path d=\"M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z\"/><path d=\"M8.5 12l2.5 2.5 4.5-5\"/>", "Users": "<circle cx=\"9\" cy=\"8\" r=\"4\"/><path d=\"M1 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1M16 4a4 4 0 0 1 0 8M23 21v-1a6 6 0 0 0-4-5.7\"/>", "Wrench": "<path d=\"M14.7 6.3a4 4 0 0 0 5.3 5.3l-9.4 9.4a2.1 2.1 0 0 1-3-3zM14.7 6.3L18 3l3 3-3.3 3.3\"/>", "Check": "<path d=\"M4 12l5 5L20 6\"/>", "Warning": "<path d=\"M12 3L2 21h20L12 3z\"/><path d=\"M12 10v5M12 18h.01\"/>", "Activity": "<path d=\"M22 12h-4l-3 9L9 3l-3 9H2\"/>", "Cloud": "<path d=\"M18 10h-1.3A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z\"/>"};
 const deck=document.getElementById('deck');
 const S=[...deck.children].filter(e=>e.tagName==='SECTION');
 const N=S.length; let cur=0;
@@ -2645,6 +3252,17 @@ S.forEach((s,i)=>{const qs=s.querySelectorAll('.qcard'); if(!qs.length||!S[i+1])
    op.addEventListener('click',e=>{e.stopPropagation(); if(done) return;
     if(L===key[n[1]]){op.classList.add('right');done=true;answered++;if(!q.dataset.miss)right++;sc.textContent=`Score ${right} / ${total}`;}
     else{op.classList.add('wrong');q.dataset.miss=1;}});});});});
+
+const NAV=[{"t": "Home", "s": 0, "c": [{"t": "Welcome", "s": 0, "x": false}]}, {"t": "M1 \u00b7 AI Foundations", "s": 3, "c": [{"t": "What is AI", "s": 3, "x": false}, {"t": "AI vs ML vs DS", "s": 14, "x": false}, {"t": "Types of ML", "s": 27, "x": false}, {"t": "Deep learning", "s": 35, "x": false}, {"t": "Neural-net deep dive", "s": 40, "x": false}, {"t": "Case & wrap-up", "s": 59, "x": false}, {"t": "Exam diagrams", "s": 58, "x": true}]}, {"t": "M2 \u00b7 AI in the Real World", "s": 62, "c": [{"t": "Robotics", "s": 62, "x": false}, {"t": "Business AI", "s": 70, "x": false}, {"t": "Case & wrap-up", "s": 78, "x": false}, {"t": "Exam diagrams", "s": 77, "x": true}]}, {"t": "M3 \u00b7 Generative AI", "s": 81, "c": [{"t": "GenAI basics", "s": 81, "x": false}, {"t": "NLP & language models", "s": 89, "x": false}, {"t": "Transformers", "s": 99, "x": false}, {"t": "Case & wrap-up", "s": 110, "x": false}, {"t": "Exam diagrams", "s": 109, "x": true}]}, {"t": "M4 \u00b7 Internet of Things", "s": 113, "c": [{"t": "Architecture", "s": 113, "x": false}, {"t": "Data collection", "s": 120, "x": false}, {"t": "Business apps", "s": 127, "x": false}, {"t": "Case & wrap-up", "s": 139, "x": false}, {"t": "Exam diagrams", "s": 138, "x": true}]}, {"t": "M5 \u00b7 Blockchain", "s": 142, "c": [{"t": "How it works", "s": 142, "x": false}, {"t": "Bitcoin & Ethereum", "s": 153, "x": false}, {"t": "Business value", "s": 158, "x": false}, {"t": "Case & wrap-up", "s": 171, "x": false}, {"t": "Exam diagrams", "s": 170, "x": true}]}];
+const tabs=document.getElementById('tabs'), chips=document.getElementById('chips');
+NAV.forEach((m,i)=>{const a=document.createElement('a');a.href='#slide-'+(m.s+1);a.textContent=m.t;a.onclick=e=>{e.preventDefault();show(m.s);};tabs.appendChild(a);});
+let navMod=-1;
+function updNav(){ let mi=0; NAV.forEach((m,i)=>{if(cur>=m.s) mi=i;});
+ [...tabs.querySelectorAll('a')].forEach((a,i)=>a.classList.toggle('on',i===mi));
+ if(mi!==navMod){navMod=mi; chips.innerHTML=''; NAV[mi].c.forEach(c=>{const a=document.createElement('a');a.href='#slide-'+(c.s+1);a.textContent=c.t;if(c.x)a.classList.add('exam');a.onclick=e=>{e.preventDefault();show(c.s);};chips.appendChild(a);});
+   const on=tabs.querySelectorAll('a')[mi]; if(on) on.scrollIntoView({block:'nearest',inline:'nearest'});}
+ const cs=NAV[mi].c; let ci=0; cs.forEach((c,i)=>{if(cur>=c.s) ci=i;});
+ [...chips.querySelectorAll('a')].forEach((a,i)=>a.classList.toggle('on',i===ci));}
 // fragments
 function frags(s){return [...s.querySelectorAll('.fragment')];}
 function show(i,fromEnd){ i=Math.max(0,Math.min(N-1,i)); S[cur].classList.remove('active'); cur=i; const s=S[cur]; s.classList.add('active');
@@ -2654,11 +3272,11 @@ function show(i,fromEnd){ i=Math.max(0,Math.min(N-1,i)); S[cur].classList.remove
  let sec=''; for(let k=cur;k>=0;k--){if(S[k].dataset.section){sec=S[k].dataset.section;break;}} document.getElementById('sect').textContent=sec;
  const a=s.querySelector('aside'); document.getElementById('notesBody').textContent=a?a.textContent.trim():'No speaker notes for this slide.';
  history.replaceState(null,'','#slide-'+(cur+1));
- document.querySelectorAll('#menu a').forEach((x,k)=>x.classList.toggle('cur',k===cur));}
+ document.querySelectorAll('#menu a').forEach((x,k)=>x.classList.toggle('cur',k===cur)); if(typeof updNav==='function') updNav();}
 function next(){const f=frags(S[cur]).filter(x=>!x.classList.contains('visible')); if(f.length){frags(S[cur]).forEach(x=>x.classList.remove('current-fragment'));f[0].classList.add('visible','current-fragment');return;} show(cur+1);}
 function prev(){const v=frags(S[cur]).filter(x=>x.classList.contains('visible')); if(v.length){v[v.length-1].classList.remove('visible','current-fragment');return;} show(cur-1,true);}
 // scale
-function fit(){const vw=window.innerWidth, vh=window.innerHeight-56; const k=Math.min(vw/1920,vh/1080); deck.style.transform=`scale(${k})`;}
+function fit(){const vw=window.innerWidth, vh=window.innerHeight-148; const k=Math.min(vw/1920,vh/1080); deck.style.transform=`scale(${k})`;}
 window.addEventListener('resize',fit); fit();
 // menu
 const menu=document.getElementById('menu');
