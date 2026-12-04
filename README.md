@@ -1,20 +1,27 @@
-# Emerging Technologies — AI, IoT & Blockchain · Interactive Lecture Deck
+# Emerging Technologies · Interactive Lecture Deck
 
-Emerging Technologies (MBA · PGDM 2025–27) — Vipin Kamalasanan
+ISBR · PGDM 2025–27 · Subject E55D — Vipin Kamalasanan
 
-An interactive, browser-based slide deck covering:
+An interactive, browser-based slide deck that follows the five ISBR syllabus modules:
 
-- **Module 1 — Foundations:** what AI is, history from Turing to Gemini 4, AI vs ML vs data science, types of machine learning, deep learning
-- **Module 2 — AI in the real world:** robotics and the business AI that creates most of the value
-- **Module 3 — Generative AI & LLMs:** diffusion, GANs, NLP, embeddings, language models, transformers and attention
-- **Module 4 — Internet of Things:** IoT architecture (4 layers), edge vs cloud, sensors and actuators, data pipeline, connectivity, MQTT, business applications in India, predictive maintenance, AIoT and risks
-- **Module 5 — Blockchain:** blocks, hashes and the chain, Proof of Work vs Proof of Stake, keys and wallets, a Bitcoin transaction, UTXO, Merkle tree, smart contracts, JPMorgan, Wells Fargo and Indian examples
+- **Module 1 — Introduction to Emerging Technologies** *(placeholder slides for now)*: digital transformation and business innovation; key emerging technologies (AI, ML, IoT, Blockchain, RPA, Cloud, AR/VR); business implications, trends and case studies
+- **Module 2 — Artificial Intelligence and Machine Learning**
+  - Part A: what AI is, history from Turing to Gemini 4, AI vs ML vs data science, types of machine learning, deep learning, and a 13-slide neural-network deep dive
+  - Part B: generative AI — diffusion, GANs, NLP, embeddings, language models, transformers and attention
+  - Part C: intelligent automation and robotics, and business AI (predictive analytics, recommendations, fraud detection)
+- **Module 3 — Blockchain and IoT**
+  - Part A: blocks, hashes and the chain, Proof of Work vs Proof of Stake, keys and wallets, UTXO, Merkle tree, smart contracts, JPMorgan, Wells Fargo and Indian examples
+  - Part B: IoT architecture (4 layers), edge vs cloud, sensors and actuators, data pipeline, connectivity, MQTT, business applications, predictive maintenance (asset management), AIoT and risks, plus a cold-chain supply-chain case study
+- **Module 4 — RPA and Cloud Computing** *(placeholder slides for now)*: RPA concepts and tools; SaaS, PaaS, IaaS; cloud analytics
+- **Module 5 — AR/VR and Emerging Trends** *(placeholder slides for now)*: AR/VR in marketing, training and customer experience; tech + analytics; future trends and innovation strategies
 
-Includes a 13-slide neural-network deep dive (neurons, weights, bias, sigmoid vs ReLU, parameters) and 11 exam-ready flowcharts and diagrams (with a "draw these" practice slide per module). Every topic ends with clickable MCQs (instant feedback + score), five-mark exam questions with model answers, and each module closes with a 25-mark case study.
+Every finished topic ends with clickable MCQs (instant feedback + score) and five-mark exam questions with model answers. Each part closes with a 25-mark case study and a "draw these" exam-diagram practice slide.
+
+Assessment: Internal 50 · External 50 · 3-hour end-term exam · 30 lecture hours · 3 credits.
 
 ## Navigation
 
-Navigation tabs at the top jump to each module; the row of topic chips underneath jumps to each topic, case study and exam-diagram slide in that module.
+Tabs at the top jump to each syllabus module. The chips underneath jump to each topic, case study and exam-diagram slide in that module. Chips marked "soon" (dotted) are placeholders for topics still to be built.
 
 ## Controls
 
