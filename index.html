@@ -3683,35 +3683,293 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 </div>
 <div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 3 · Part B · IoT</p><div class="pg"></div></div>
 </section>
-<section data-section="Module 4 · RPA and Cloud Computing (placeholders)" id="mod4-cover" class="dark" style="justify-content:center;" data-transition="fade">
+<section data-section="Module 4 · RPA and Cloud Computing — overview" id="mod4-cover" class="dark" style="justify-content:center;" data-transition="fade">
 <div class="head rise" style="gap:28px; width:1560px;">
 <p class="eyebrow">ISBR – Emerging Technologies · Module 4</p>
 <h2 class="mega">Robotic Process Automation and Cloud Computing</h2>
 <p class="lead">Topic A · RPA concepts, tools and automation of business processes<br>Topic B · Cloud computing models: SaaS, PaaS, IaaS<br>Topic C · Cloud analytics and scalable business solutions</p>
 </div>
 <div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4</p><div class="pg"></div></div>
-<aside>Module 4 topic slides are placeholders for now.</aside>
+<aside>Module 4 covers two technologies that quietly run most modern businesses. Topic A, robotic process automation, is about software robots that do repetitive office work. Topics B and C (cloud models and cloud analytics) are placeholders for now. Opening question: “What is the most boring, repetitive task you have done on a computer this month?” — that is where RPA starts.</aside>
 </section>
-<section id="ph-m4-rpa" class="light">
+<section data-section="Module 4 · Topic A — RPA: concepts, bot process flow, process fit, attended vs unattended, tools, lifecycle, ICICI case, agentic automation" id="e4a-what" class="light">
 <div class="head">
-<p class="eyebrow">Module 4 · Topic A</p>
-<h2 class="t">RPA: software robots for business processes</h2>
+<p class="eyebrow">Module 4 · Topic A · Robotic process automation</p>
+<h2 class="t">RPA: software robots that do office work</h2>
 </div>
-<div class="row" style="gap:32px; align-items:stretch;">
-<div class="card grow" style="border:3px dashed #8A5D00; background:#FFF6DE; gap:16px;">
-<p class="pill" style="background:#F2C14E;">Content coming soon</p>
-<p class="tag" style="color:#8A5D00;">Syllabus point</p>
-<p class="lead" style="color:#14213D;">RPA concepts, tools, and automation of business processes.</p>
+<div class="row" style="gap:36px; align-items:stretch;">
+<div class="card rise" style="--i:0; width:780px; gap:18px; background:#0E1A33; border:2px solid #0E1A33;">
+<p class="tag" style="color:#F2C14E;">Definition</p>
+<p class="lead" style="color:#F4F1EA;">RPA uses software “bots” that copy what a person does on a computer — clicks, keystrokes, copy-paste — to run rule-based, repetitive tasks across applications.</p>
+<p class="cx" style="color:#BFD0E0;">No physical robot. The bot works through the same screens a human uses, so existing systems don’t need to change.</p>
 </div>
-<div class="card" style="width:640px; gap:12px;">
-<p class="tag">Planned for this topic</p>
-<ul class="blist"><li>Key concepts and definitions</li><li>One exam-ready diagram</li><li>Indian business examples</li><li>Quick quiz + five-mark questions</li><li>A short case study</li></ul>
+<div class="card grow rise" style="--i:1; gap:16px;">
+<p class="tag">What a bot can do</p>
+<div class="row" style="gap:16px; align-items:center;"><x-icon name="Key" style="color:#1B6B70; width:40px; height:40px;"></x-icon><p class="cx">Log in to applications and portals</p></div><div class="row" style="gap:16px; align-items:center;"><x-icon name="Database" style="color:#1B6B70; width:40px; height:40px;"></x-icon><p class="cx">Copy data between systems</p></div><div class="row" style="gap:16px; align-items:center;"><x-icon name="Search" style="color:#1B6B70; width:40px; height:40px;"></x-icon><p class="cx">Read emails, PDFs and spreadsheets</p></div><div class="row" style="gap:16px; align-items:center;"><x-icon name="Code" style="color:#1B6B70; width:40px; height:40px;"></x-icon><p class="cx">Fill forms and click buttons</p></div><div class="row" style="gap:16px; align-items:center;"><x-icon name="Chart" style="color:#1B6B70; width:40px; height:40px;"></x-icon><p class="cx">Run reports and reconciliations</p></div><div class="row" style="gap:16px; align-items:center;"><x-icon name="Chat" style="color:#1B6B70; width:40px; height:40px;"></x-icon><p class="cx">Send emails and alerts</p></div>
 </div>
 </div>
-<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Placeholder</p><div class="pg"></div></div>
-<aside>Placeholder slide — content for this syllabus topic has not been built yet.</aside>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic A · RPA</p><div class="pg"></div></div>
+<aside>Clear up the biggest misconception first: the “robot” is software running on a PC or server, not a machine on a factory floor. RPA sits on top of existing applications and works through their user interfaces, the way a person does — which is why it can be deployed quickly without changing core systems. Think of it as a digital worker that never gets bored, works 24 × 7 and follows the rules exactly. Ask: what would happen if the rules are wrong? (The bot repeats the mistake perfectly, thousands of times.)</aside>
 </section>
-<section id="ph-m4-cloud" class="light">
+<section id="e4a-flow" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Module 4 · Topic A</p>
+<h2 class="t">How an RPA bot processes an invoice</h2>
+</div>
+<!-- Trigger 0,40,280,140 | Read 360,40,300,140 | D 740,10,300,200 (890,110) | Enter 1120,40,300,140 | Log 1120,330,300,140 ; Human 740,330,300,140 -->
+<div class="fade" style="position:relative; width:1664px; height:580px;">
+<div class="node" style="left:0px; top:40px; width:280px; height:140px;"><p class="node-t">1 · Trigger</p><p class="node-x">invoice email arrives</p></div>
+<div class="node" style="left:360px; top:40px; width:300px; height:140px;"><p class="node-t">2 · Read</p><p class="node-x">bot extracts vendor, amount, PO no.</p></div>
+<x-shape kind="diamond" style="position:absolute; left:740px; top:10px; width:300px; height:200px; background:#FFF6DE; border:3px solid #8A5D00;"></x-shape><p class="lbl" style="left:795px; top:70px; width:190px; text-align:center; font-size:27px; font-weight:700; color:#14213D; line-height:1.15;">Matches PO and rules?</p>
+<div class="node node-hot" style="left:1120px; top:40px; width:300px; height:140px;"><p class="node-t">3 · Enter</p><p class="node-x">posts invoice in ERP, updates sheet</p></div>
+<div class="node" style="left:1120px; top:330px; width:300px; height:140px;"><p class="node-t">4 · Report</p><p class="node-x">logs each step, emails confirmation</p></div>
+<div class="node" style="left:740px; top:330px; width:300px; height:140px;"><p class="node-t">Exception</p><p class="node-x">sent to a human queue to review</p></div>
+<x-connector x1="280" y1="110" x2="360" y2="110" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="660" y1="110" x2="740" y2="110" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="1040" y1="110" x2="1120" y2="110" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="1270" y1="180" x2="1270" y2="330" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="890" y1="210" x2="890" y2="330" style="color:#8A5D00; border-width:4px;"></x-connector>
+<p class="lbl" style="left:1052px; top:66px; width:80px; font-weight:700; color:#1B6B70;">Yes</p><p class="lbl" style="left:906px; top:250px; width:80px; font-weight:700; color:#8A5D00;">No</p>
+<p class="lbl" style="left:1460px; top:60px; width:204px; font-weight:700; color:#14213D;">Works across email, PDF, ERP and Excel</p>
+<p class="lbl" style="left:0px; top:520px; width:1664px; text-align:center; font-weight:700; color:#14213D;">Bots handle the rule-based majority; people handle exceptions and judgement</p>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic A · Draw this in the exam</p><div class="pg"></div></div>
+<aside>The classic RPA example: accounts-payable invoice processing. A trigger (an email, a file in a folder, or a schedule) starts the bot. It reads the invoice, checks it against the purchase order and business rules, and if everything matches it posts the invoice in the ERP and records the result. Anything that doesn’t match goes to a human exception queue. The diagram shows the RPA principle in one picture: rule-based steps across several applications, with a human in the loop for exceptions. Exam question: “Explain with a diagram how RPA automates a business process.”</aside>
+</section>
+<section id="e4a-fit" class="light">
+<div class="head">
+<p class="eyebrow">Module 4 · Topic A · Choosing what to automate</p>
+<h2 class="t">Which processes are right for RPA?</h2>
+</div>
+<div class="row" style="gap:28px; align-items:stretch;">
+<div class="card rise" style="--i:0; width:520px; gap:12px; border:3px solid #1B6B70;">
+<div class="row" style="gap:14px; align-items:center;"><x-icon name="Check" style="color:#1B6B70; width:48px; height:48px;"></x-icon><h3 class="ct">Good fit</h3></div>
+<ul class="blist"><li>Rule-based, clear steps</li><li>Repetitive and high volume</li><li>Structured, digital inputs</li><li>Stable apps and process</li><li>Spans several systems</li></ul>
+</div>
+<div class="card rise" style="--i:1; width:520px; gap:12px; border:3px solid #8A5D00;">
+<div class="row" style="gap:14px; align-items:center;"><x-icon name="Warning" style="color:#8A5D00; width:48px; height:48px;"></x-icon><h3 class="ct">Poor fit</h3></div>
+<ul class="blist"><li>Needs human judgement</li><li>Unstructured or handwritten input</li><li>Changes every few weeks</li><li>Low volume, done rarely</li><li>Broken process — fix it first</li></ul>
+</div>
+<div class="card grow rise" style="--i:2; gap:10px;">
+<p class="tag">Typical uses</p>
+<p class="cx"><b>Finance:</b> invoices, reconciliations</p>
+<p class="cx"><b>Banking:</b> KYC checks, account opening</p>
+<p class="cx"><b>HR:</b> onboarding, payroll inputs</p>
+<p class="cx"><b>Insurance:</b> claims data entry</p>
+<p class="cx"><b>Supply chain:</b> order entry, tracking updates</p>
+</div>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic A · RPA</p><div class="pg"></div></div>
+<aside>The single most important RPA skill for a manager is choosing the right process. A good candidate is rule-based, repetitive, high-volume, uses structured digital data, runs on stable applications and touches several systems. A poor candidate needs judgement, uses unstructured or handwritten input, changes often or runs rarely. Golden rule: don’t automate a broken process — simplify it first, or the bot just makes mistakes faster. Exercise: score three processes in your own organisation against the five “good fit” criteria.</aside>
+</section>
+<section id="e4a-types" class="light">
+<div class="head">
+<p class="eyebrow">Exam favourite · Module 4 · Topic A</p>
+<h2 class="t">Attended vs unattended bots</h2>
+</div>
+<table style="font-size:28px; color:#14213D;">
+<tr><th style="width:22%;">Feature</th><th style="width:39%;">Attended bot</th><th style="width:39%;">Unattended bot</th></tr>
+<tr><td><b>Runs on</b></td><td>The employee’s own desktop</td><td>A server or virtual machine</td></tr>
+<tr><td><b>Started by</b></td><td>The employee, with a click</td><td>A schedule or event trigger</td></tr>
+<tr><td><b>Human role</b></td><td>Works alongside the bot</td><td>None during the run</td></tr>
+<tr><td><b>Best for</b></td><td>Front-office tasks, customer calls</td><td>Back-office, high-volume batches</td></tr>
+<tr><td><b>Example</b></td><td>Call-centre agent pulls a customer’s full history in seconds</td><td>Overnight bank reconciliation of lakhs of entries</td></tr>
+</table>
+<p class="lead rise" style="--i:1;"><b>Hybrid:</b> attended and unattended bots hand work to each other in one process.</p>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic A · RPA</p><div class="pg"></div></div>
+<aside>Attended automation is “robotic desktop automation”: the bot lives on an employee’s PC and helps with part of a task, triggered by the person — common in call centres and branches. Unattended bots run on servers without human involvement, triggered by schedules or events, and handle back-office volumes around the clock. Hybrid designs combine both: an agent starts an attended bot that hands a case to an unattended bot for overnight processing. Exam question: “Differentiate between attended and unattended RPA with examples.”</aside>
+</section>
+<section id="e4a-tools" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Module 4 · Topic A · RPA tools</p>
+<h2 class="t">Inside an RPA platform</h2>
+</div>
+<!-- Studio 0,60,420,170 | Orch 622,60,420,170 | Robots 1244,60,420,170 ; apps band 1244,330,420,120 ; tools 0,330,1042,190 -->
+<div class="fade" style="position:relative; width:1664px; height:560px;">
+<div class="node" style="left:0px; top:60px; width:420px; height:170px;"><p class="node-t">Studio</p><p class="node-x">design the bot’s workflow — drag and drop, record steps</p></div>
+<div class="node node-hot" style="left:622px; top:60px; width:420px; height:170px;"><p class="node-t">Orchestrator</p><p class="node-x">schedule, assign, monitor, secure credentials, audit logs</p></div>
+<div class="node" style="left:1244px; top:60px; width:420px; height:170px;"><p class="node-t">Robots</p><p class="node-x">execute the work, attended or unattended</p></div>
+<x-connector x1="420" y1="145" x2="622" y2="145" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="1042" y1="145" x2="1244" y2="145" style="color:#1B6B70; border-width:4px;"></x-connector>
+<div class="node" style="left:1244px; top:330px; width:420px; height:120px;"><p class="node-t">Business apps</p><p class="node-x">ERP, CRM, email, Excel, web portals</p></div>
+<x-connector x1="1454" y1="230" x2="1454" y2="330" style="color:#1B6B70; border-width:4px;"></x-connector>
+<div class="card" style="position:absolute; left:0px; top:310px; width:1080px; height:200px; box-sizing:border-box; gap:12px; padding:24px 32px;">
+<p class="tag">Leading RPA platforms</p>
+<p class="cx"><b>UiPath</b> · <b>Automation Anywhere</b> · <b>Microsoft Power Automate</b> · <b>SS&amp;C Blue Prism</b> — each now adds AI and agents on top of bots.</p>
+</div>
+<p class="lbl-b" style="left:0px; top:0px; width:420px;">build</p>
+<p class="lbl-b" style="left:622px; top:0px; width:420px;">manage</p>
+<p class="lbl-b" style="left:1244px; top:0px; width:420px;">run</p>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic A · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Every major RPA platform has three parts. A design studio, where developers or trained business users build bot workflows by dragging activities or recording steps. An orchestrator (UiPath Orchestrator, Automation Anywhere Control Room), which schedules bots, assigns work queues, stores credentials securely, monitors runs and keeps audit logs. And the robots themselves, which execute on desktops or servers and interact with business applications. Main vendors: UiPath, Automation Anywhere, Microsoft Power Automate and SS&C Blue Prism. Gartner’s 2026 Magic Quadrant for RPA still calls RPA the most cost-effective, reliable way to automate UI-based tasks, while vendors are extending it with AI agents.</aside>
+</section>
+<section id="e4a-life" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Module 4 · Topic A</p>
+<h2 class="t">The RPA implementation lifecycle</h2>
+</div>
+<!-- row1 y40: 0,612,1224 w440 h150 | row2 y330: 1224,612,0 -->
+<div class="fade" style="position:relative; width:1664px; height:560px;">
+<div class="node" style="left:0px; top:40px; width:440px; height:150px;"><p class="node-t">1 · Discover</p><p class="node-x">find and score candidate processes</p></div>
+<div class="node" style="left:612px; top:40px; width:440px; height:150px;"><p class="node-t">2 · Design</p><p class="node-x">map steps in a process definition document</p></div>
+<div class="node" style="left:1224px; top:40px; width:440px; height:150px;"><p class="node-t">3 · Build</p><p class="node-x">develop the bot in the studio</p></div>
+<div class="node node-hot" style="left:1224px; top:330px; width:440px; height:150px;"><p class="node-t">4 · Test</p><p class="node-x">user acceptance testing with real cases</p></div>
+<div class="node" style="left:612px; top:330px; width:440px; height:150px;"><p class="node-t">5 · Deploy</p><p class="node-x">move to production, schedule runs</p></div>
+<div class="node" style="left:0px; top:330px; width:440px; height:150px;"><p class="node-t">6 · Monitor</p><p class="node-x">track performance, fix breaks, improve</p></div>
+<x-connector x1="440" y1="115" x2="612" y2="115" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="1052" y1="115" x2="1224" y2="115" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="1444" y1="190" x2="1444" y2="330" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="1224" y1="405" x2="1052" y2="405" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="612" y1="405" x2="440" y2="405" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="220" y1="330" x2="220" y2="190" style="color:#8A5D00; border-width:4px;"></x-connector>
+<p class="lbl" style="left:240px; top:236px; width:360px; font-weight:700; color:#8A5D00;">next process from the pipeline</p>
+<p class="lbl" style="left:0px; top:506px; width:1664px; text-align:center; font-weight:700; color:#14213D;">A Centre of Excellence (CoE) sets standards, security and priorities across all bots</p>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic A · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Six stages for any RPA project. Discover: identify candidate processes (interviews, or process-mining tools that read system logs) and score them on volume, rules and stability. Design: document every step and exception in a process definition document (PDD). Build: develop the bot. Test: user acceptance testing with real data and edge cases. Deploy: release to production and schedule. Monitor: track success rates and fix bots when applications change. Mature companies run this through an RPA Centre of Excellence that owns governance, security of bot credentials, reusable components and the automation pipeline.</aside>
+</section>
+<section id="e4a-pros" class="light">
+<div class="head">
+<p class="eyebrow">Module 4 · Topic A · Business value</p>
+<h2 class="t">RPA: benefits and limitations</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0; gap:12px; border:3px solid #1B6B70;">
+<div class="row" style="gap:14px; align-items:center;"><x-icon name="Lightning" style="color:#1B6B70; width:48px; height:48px;"></x-icon><h3 class="ct">Benefits</h3></div>
+<ul class="blist"><li>Speed: works 24 × 7, tasks in minutes, not days</li><li>Accuracy: no typing errors, consistent rules</li><li>Cost: quick payback, often within a year</li><li>Compliance: every step logged for audit</li><li>Non-invasive: no change to core systems</li><li>People move to higher-value work</li></ul>
+</div>
+<div class="card rise" style="--i:1; gap:12px; border:3px solid #8A5D00;">
+<div class="row" style="gap:14px; align-items:center;"><x-icon name="Warning" style="color:#8A5D00; width:48px; height:48px;"></x-icon><h3 class="ct">Limitations</h3></div>
+<ul class="blist"><li>Brittle: breaks when a screen or field changes</li><li>Rules only: no judgement on its own</li><li>Automates bad processes if not fixed first</li><li>Bot sprawl and maintenance costs</li><li>Security of bot passwords and access</li><li>Employee fears about job loss</li></ul>
+</div>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic A · RPA</p><div class="pg"></div></div>
+<aside>The business case for RPA is speed, accuracy, cost, auditability and the fact that it is non-invasive — it works with existing systems through their screens. The limitations follow from the same design: because bots rely on screens, a small change to an application can break them; because they follow rules, they cannot handle judgement; and many companies end up with hundreds of fragile bots that are costly to maintain. Change management matters: position bots as taking over tasks, not jobs, and reskill staff to handle exceptions and improvement.</aside>
+</section>
+<section id="e4a-icici" class="light">
+<div class="head">
+<p class="eyebrow">Module 4 · Topic A · Indian case</p>
+<h2 class="t">ICICI Bank: India’s first large-scale software robots</h2>
+</div>
+<div class="row" style="gap:28px; align-items:stretch;">
+<div class="card rise" style="--i:0; width:400px; gap:10px; background:#0E1A33; border:2px solid #0E1A33; justify-content:center;">
+<p class="tag" style="color:#F2C14E;">2016</p><p class="mega" style="color:#F4F1EA; font-size:88px;">200+</p><p class="cx" style="color:#BFD0E0;">processes run by software robots, doing 10 lakh transactions a day</p>
+</div>
+<div class="card rise" style="--i:1; width:400px; gap:10px; background:#0E1A33; border:2px solid #0E1A33; justify-content:center;">
+<p class="tag" style="color:#F2C14E;">2018</p><p class="mega" style="color:#F4F1EA; font-size:88px;">750+</p><p class="cx" style="color:#BFD0E0;">software robots, about 20 lakh transactions a day — 20% of volumes</p>
+</div>
+<div class="card grow rise" style="--i:2; gap:12px;">
+<p class="tag">What changed</p>
+<ul class="blist"><li>Customer response time cut by up to 60%</li><li>Used in retail operations, trade and forex, treasury, HR, remittances</li><li>Staff moved to customer-facing and value-added work</li><li>Every bot action shown on a dashboard for accountability</li></ul>
+</div>
+</div>
+<div class="foot"><p class="ft">Sources: ICICI Bank press release, 8 Sept 2016; The Hans India, Mar 2018</p><div class="pg"></div></div>
+<aside>In September 2016 ICICI Bank announced it had re-engineered over 200 business processes to run on software robots — the first Indian bank to do so at scale — handling over 10 lakh transactions every working day and cutting customer response times by up to 60%. By 2018 it had more than 750 robots processing about 2 million transactions a day, roughly 20% of its transaction volumes. Discussion: which of the “good fit” criteria do banking back-office processes meet? (High volume, rules, structured data, multiple systems.)</aside>
+</section>
+<section id="e4a-agentic" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Module 4 · Topic A · Where RPA is heading</p>
+<h2 class="t">From RPA to intelligent and agentic automation</h2>
+</div>
+<!-- 3 nodes w480 gap112: 0,592,1184 -->
+<div class="fade" style="position:relative; width:1664px; height:560px;">
+<p class="lbl-b" style="left:0px; top:0px; width:480px;">rules</p>
+<p class="lbl-b" style="left:592px; top:0px; width:480px;">rules + AI</p>
+<p class="lbl-b" style="left:1184px; top:0px; width:480px; color:#8A5D00;">goals + AI agents</p>
+<div class="node" style="left:0px; top:40px; width:480px; height:300px; justify-content:flex-start;"><p class="node-t">RPA</p><p class="node-x">Bots follow fixed rules on structured data.</p><p class="node-x"><b>e.g.</b> copy invoice fields into ERP</p></div>
+<div class="node" style="left:592px; top:40px; width:480px; height:300px; justify-content:flex-start;"><p class="node-t">Intelligent automation</p><p class="node-x">RPA plus AI: reads documents (IDP/OCR), classifies, predicts.</p><p class="node-x"><b>e.g.</b> read scanned claim forms</p></div>
+<div class="node node-hot" style="left:1184px; top:40px; width:480px; height:300px; justify-content:flex-start;"><p class="node-t">Agentic automation</p><p class="node-x">AI agents plan and decide; robots execute; people supervise.</p><p class="node-x"><b>e.g.</b> agent resolves a vendor query end to end</p></div>
+<x-connector x1="480" y1="190" x2="592" y2="190" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="1072" y1="190" x2="1184" y2="190" style="color:#1B6B70; border-width:4px;"></x-connector>
+<div class="node" style="left:0px; top:400px; width:1664px; height:120px; background:#0E1A33; border-color:#0E1A33;"><p class="node-t" style="color:#F2C14E; text-align:center;">Agents think, robots do, people lead — but Gartner expects over 40% of agentic AI projects to be cancelled by end-2027</p></div>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic A · Draw this in the exam</p><div class="pg"></div></div>
+<aside>RPA is evolving. Intelligent automation (also called intelligent process automation or, in Gartner’s term, hyperautomation) combines bots with AI — intelligent document processing, machine learning, natural-language understanding — so they can handle semi-structured inputs. Agentic automation adds AI agents that can plan steps and make decisions towards a goal, with RPA bots doing the reliable execution and humans supervising. UiPath describes it as “agents think, robots do, people lead”. Keep students grounded: Gartner predicts over 40% of agentic AI projects will be cancelled by the end of 2027 because of cost, unclear value or weak risk controls — rules-based RPA remains the dependable workhorse.</aside>
+</section>
+<section id="e4a-mcq" class="dark">
+<div class="head">
+<p class="eyebrow">Quick quiz · Module 4 · Topic A · RPA</p>
+<h2 class="t">Check your understanding</h2>
+</div>
+<div class="grid2">
+<div class="qcard rise" style="--i:0;"><p class="qt"><span class="qn">Q1.</span> In RPA, the “robot” is:</p><p class="op">(a) A physical machine on a shop floor</p><p class="op">(b) A software bot that mimics user actions</p><p class="op">(c) A humanoid service robot</p><p class="op">(d) A type of database</p></div><div class="qcard rise" style="--i:1;"><p class="qt"><span class="qn">Q2.</span> Which process is the BEST fit for RPA?</p><p class="op">(a) Negotiating a supplier contract</p><p class="op">(b) Designing a marketing campaign</p><p class="op">(c) Copying invoice data from emails into the ERP every day</p><p class="op">(d) Interviewing job candidates</p></div><div class="qcard rise" style="--i:2;"><p class="qt"><span class="qn">Q3.</span> A bot that runs on a server overnight with no human involvement is:</p><p class="op">(a) Attended</p><p class="op">(b) Unattended</p><p class="op">(c) Cognitive</p><p class="op">(d) Physical</p></div><div class="qcard rise" style="--i:3;"><p class="qt"><span class="qn">Q4.</span> Which RPA component schedules bots, stores credentials and keeps audit logs?</p><p class="op">(a) Studio</p><p class="op">(b) Orchestrator / Control Room</p><p class="op">(c) Process mining</p><p class="op">(d) OCR engine</p></div>
+</div>
+<div class="foot"><p class="ft">Answers on the next slide</p><div class="pg"></div></div>
+<aside>Two minutes, notebook answers, then a show of hands per option.</aside>
+</section>
+<section id="e4a-mcq-ans" class="light">
+<div class="head">
+<p class="eyebrow">Answers · Topic A · RPA quiz</p>
+<h2 class="t">How did you do?</h2>
+</div>
+<div class="col" style="gap:0px;">
+<div class="arow"><p class="abadge">Q1 · b</p><p class="atext"><span class="atext-b">A software bot.</span> It works through the same screens a person uses.</p></div><div class="arow"><p class="abadge">Q2 · c</p><p class="atext"><span class="atext-b">Invoice data entry.</span> Rule-based, repetitive, high-volume, structured, multi-system.</p></div><div class="arow"><p class="abadge">Q3 · b</p><p class="atext"><span class="atext-b">Unattended.</span> Server-based and triggered by a schedule or event.</p></div><div class="arow"><p class="abadge">Q4 · b</p><p class="atext"><span class="atext-b">Orchestrator.</span> Studio builds bots, robots run them, the orchestrator manages them.</p></div>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic A · RPA</p><div class="pg"></div></div>
+</section>
+<section id="e4a-5m" class="dark">
+<div class="head">
+<p class="eyebrow">Exam practice · Module 4 · Topic A · RPA</p>
+<h2 class="t">Five-mark questions</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0; gap:20px;"><p class="marks">Q1 · 5 marks</p><h3 class="ct" style="line-height:1.3;">What is RPA? Explain the characteristics of a process that is suitable for RPA, with examples.</h3><p class="cx">Hint: rules, volume, structured data, stable, multi-system</p></div><div class="card rise" style="--i:1; gap:20px;"><p class="marks">Q2 · 5 marks</p><h3 class="ct" style="line-height:1.3;">Differentiate between attended and unattended bots. Discuss two benefits and two limitations of RPA.</h3><p class="cx">Hint: desktop vs server; speed, accuracy; brittle, rules-only</p></div>
+</div>
+<p class="lead rise" style="--i:2;">Write 5 clear points for each in your notebook — 4 minutes per question.</p>
+<div class="foot"><p class="ft">Model answers on the next slide</p><div class="pg"></div></div>
+</section>
+<section id="e4a-5m-ans" class="light">
+<div class="head">
+<p class="eyebrow">Model answers · Module 4 · Topic A · RPA</p>
+<h2 class="t">What a full-marks answer covers</h2>
+</div>
+<div class="grid2">
+<div class="card"><p class="tag">Q1 · RPA and process fit</p>
+<ul class="blist">
+<li>Software bots mimic human clicks and keystrokes across apps</li><li>Rule-based with clear steps</li><li>Repetitive, high volume</li><li>Structured digital inputs; stable apps and process</li><li>Examples: invoice processing, KYC checks, payroll inputs</li>
+</ul></div><div class="card"><p class="tag">Q2 · Bots, pros and cons</p>
+<ul class="blist">
+<li><b>Attended:</b> on user’s desktop, started by employee — call centre</li><li><b>Unattended:</b> on server, scheduled — overnight reconciliation</li><li><b>Benefits:</b> 24 × 7 speed, accuracy and audit trail</li><li><b>Limitations:</b> breaks when screens change; no judgement</li><li>Conclude: fix the process first, then automate</li>
+</ul></div>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic A · RPA</p><div class="pg"></div></div>
+</section>
+<section id="e4a-case" class="dark">
+<div class="head">
+<p class="eyebrow">Module 4 · Topic A case study · 25 marks</p>
+<h2 class="t">ClaimEase Insurance: drowning in paperwork</h2>
+</div>
+<div class="row" style="gap:32px; align-items:flex-start;">
+<div class="card rise" style="--i:0; width:760px; gap:14px;">
+<p class="tag">The situation</p>
+<p class="cx">ClaimEase, a fictional health insurer in Pune, settles 3,000 cashless claims a day.</p>
+<ul class="blist" style="padding-left:32px;">
+<li>Staff re-type hospital data into 4 systems</li>
+<li>Average settlement takes 3 days</li>
+<li>Typing errors cause 8% of claims to be reworked</li>
+<li>About a fifth of forms arrive as scanned images</li>
+</ul>
+<p class="cx">The CEO asks: <i style="color:#F4F1EA;">“Can bots replace the claims team?”</i></p>
+</div>
+<div class="col grow rise" style="--i:1; gap:14px;">
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">1.</span> Which claims steps suit RPA, and which don’t? (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">2.</span> Attended, unattended or hybrid bots? Justify. (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">3.</span> How should it handle the scanned forms? (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">4.</span> Outline the implementation lifecycle. (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">5.</span> Answer the CEO: replace or redeploy staff? (5)</p></div>
+</div>
+</div>
+<div class="foot"><p class="ft">Answers on the next slide · all figures in this case are fictional</p><div class="pg"></div></div>
+<aside>Give 10 minutes in groups. Strong answers separate rule-based data entry (good for bots) from medical judgement and fraud review (people), and recognise that scanned forms need intelligent document processing before RPA can use the data.</aside>
+</section>
+<section id="e4a-case-ans" class="light">
+<div class="head">
+<p class="eyebrow">Case study · model answer</p>
+<h2 class="t">ClaimEase: what a strong answer says</h2>
+</div>
+<div class="grid3">
+<div class="card"><p class="tag">1 · Fit</p><p class="cx">Bots: data entry across 4 systems, policy checks, status emails. People: medical review, fraud, disputes.</p></div>
+<div class="card"><p class="tag">2 · Hybrid</p><p class="cx">Unattended bots for bulk entry and checks; attended bots help staff pull claim history instantly.</p></div>
+<div class="card"><p class="tag">3 · Scanned forms</p><p class="cx">Add intelligent document processing (OCR + AI) to read images, with human checks on low-confidence fields.</p></div>
+<div class="card"><p class="tag">4 · Lifecycle</p><p class="cx">Discover → design → build → test → deploy → monitor, run by a small Centre of Excellence.</p></div>
+<div class="card"><p class="tag">5 · Redeploy</p><p class="cx">Bots take tasks, not the team: move staff to exceptions, fraud checks and customer service.</p></div>
+<div class="card" style="background:#0E1A33; border:2px solid #0E1A33;"><p class="tag" style="color:#F2C14E;">Big idea</p><p class="cx" style="color:#F4F1EA;">Bots for rules, AI for reading, people for judgement.</p></div>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic A case study</p><div class="pg"></div></div>
+<aside>Marking guide: 5 marks per question — 2 for the concept, 2 for applying it to ClaimEase, 1 for a clear recommendation. Extra credit for drawing the bot process flow with an exception path.</aside>
+</section>
+<section data-section="Module 4 · Topics B–C — Cloud models and cloud analytics (placeholders)" id="ph-m4-cloud" class="light">
 <div class="head">
 <p class="eyebrow">Module 4 · Topic B</p>
 <h2 class="t">Cloud computing models: SaaS, PaaS, IaaS</h2>
@@ -3890,7 +4148,7 @@ S.forEach((s,i)=>{const qs=s.querySelectorAll('.qcard'); if(!qs.length||!S[i+1])
     if(L===key[n[1]]){op.classList.add('right');done=true;answered++;if(!q.dataset.miss)right++;sc.textContent=`Score ${right} / ${total}`;}
     else{op.classList.add('wrong');q.dataset.miss=1;}});});});});
 
-const NAV=[{"t": "Home", "s": 0, "c": [{"t": "Welcome", "s": 0, "x": false, "p": false}, {"t": "Course map", "s": 1, "x": false, "p": false}]}, {"t": "M1 \u00b7 Intro to Emerging Tech", "s": 3, "c": [{"t": "Overview", "s": 3, "x": false, "p": false}, {"t": "Digital transformation", "s": 4, "x": false, "p": false}, {"t": "Innovation & India Stack", "s": 6, "x": false, "p": false}, {"t": "Key technologies", "s": 14, "x": false, "p": false}, {"t": "Hype Cycle", "s": 17, "x": false, "p": false}, {"t": "Implications & trends", "s": 22, "x": false, "p": false}, {"t": "Indian cases", "s": 24, "x": false, "p": false}, {"t": "Case & wrap-up", "s": 31, "x": false, "p": false}, {"t": "Exam diagrams", "s": 30, "x": true, "p": false}]}, {"t": "M2 \u00b7 AI & ML", "s": 34, "c": [{"t": "Overview", "s": 34, "x": false, "p": false}, {"t": "AI & ML fundamentals", "s": 35, "x": false, "p": false}, {"t": "Deep learning", "s": 67, "x": false, "p": false}, {"t": "Neural-net deep dive", "s": 72, "x": false, "p": false}, {"t": "Generative AI & LLMs", "s": 94, "x": false, "p": false}, {"t": "Automation & robotics", "s": 126, "x": false, "p": false}, {"t": "Predictive analytics & recs", "s": 134, "x": false, "p": false}, {"t": "AI case studies", "s": 91, "x": false, "p": false}, {"t": "Exam diagrams", "s": 90, "x": true, "p": false}]}, {"t": "M3 \u00b7 Blockchain & IoT", "s": 145, "c": [{"t": "Overview", "s": 145, "x": false, "p": false}, {"t": "Blockchain fundamentals", "s": 146, "x": false, "p": false}, {"t": "Bitcoin, Ethereum & smart contracts", "s": 157, "x": false, "p": false}, {"t": "Blockchain in business", "s": 162, "x": false, "p": false}, {"t": "IoT architecture", "s": 178, "x": false, "p": false}, {"t": "IoT data collection", "s": 185, "x": false, "p": false}, {"t": "IoT business apps", "s": 192, "x": false, "p": false}, {"t": "Supply chain & logistics case", "s": 204, "x": false, "p": false}, {"t": "Blockchain diagrams", "s": 174, "x": true, "p": false}, {"t": "IoT diagrams", "s": 203, "x": true, "p": false}]}, {"t": "M4 \u00b7 RPA & Cloud", "s": 207, "c": [{"t": "Overview", "s": 207, "x": false, "p": false}, {"t": "RPA & process automation", "s": 208, "x": false, "p": true}, {"t": "SaaS \u00b7 PaaS \u00b7 IaaS", "s": 209, "x": false, "p": true}, {"t": "Cloud analytics", "s": 210, "x": false, "p": true}]}, {"t": "M5 \u00b7 AR/VR & Trends", "s": 211, "c": [{"t": "Overview", "s": 211, "x": false, "p": false}, {"t": "AR/VR in business", "s": 212, "x": false, "p": true}, {"t": "Tech + analytics", "s": 213, "x": false, "p": true}, {"t": "Future trends", "s": 214, "x": false, "p": true}]}];
+const NAV=[{"t": "Home", "s": 0, "c": [{"t": "Welcome", "s": 0, "x": false, "p": false}, {"t": "Course map", "s": 1, "x": false, "p": false}]}, {"t": "M1 \u00b7 Intro to Emerging Tech", "s": 3, "c": [{"t": "Overview", "s": 3, "x": false, "p": false}, {"t": "Digital transformation", "s": 4, "x": false, "p": false}, {"t": "Innovation & India Stack", "s": 6, "x": false, "p": false}, {"t": "Key technologies", "s": 14, "x": false, "p": false}, {"t": "Hype Cycle", "s": 17, "x": false, "p": false}, {"t": "Implications & trends", "s": 22, "x": false, "p": false}, {"t": "Indian cases", "s": 24, "x": false, "p": false}, {"t": "Case & wrap-up", "s": 31, "x": false, "p": false}, {"t": "Exam diagrams", "s": 30, "x": true, "p": false}]}, {"t": "M2 \u00b7 AI & ML", "s": 34, "c": [{"t": "Overview", "s": 34, "x": false, "p": false}, {"t": "AI & ML fundamentals", "s": 35, "x": false, "p": false}, {"t": "Deep learning", "s": 67, "x": false, "p": false}, {"t": "Neural-net deep dive", "s": 72, "x": false, "p": false}, {"t": "Generative AI & LLMs", "s": 94, "x": false, "p": false}, {"t": "Automation & robotics", "s": 126, "x": false, "p": false}, {"t": "Predictive analytics & recs", "s": 134, "x": false, "p": false}, {"t": "AI case studies", "s": 91, "x": false, "p": false}, {"t": "Exam diagrams", "s": 90, "x": true, "p": false}]}, {"t": "M3 \u00b7 Blockchain & IoT", "s": 145, "c": [{"t": "Overview", "s": 145, "x": false, "p": false}, {"t": "Blockchain fundamentals", "s": 146, "x": false, "p": false}, {"t": "Bitcoin, Ethereum & smart contracts", "s": 157, "x": false, "p": false}, {"t": "Blockchain in business", "s": 162, "x": false, "p": false}, {"t": "IoT architecture", "s": 178, "x": false, "p": false}, {"t": "IoT data collection", "s": 185, "x": false, "p": false}, {"t": "IoT business apps", "s": 192, "x": false, "p": false}, {"t": "Supply chain & logistics case", "s": 204, "x": false, "p": false}, {"t": "Blockchain diagrams", "s": 174, "x": true, "p": false}, {"t": "IoT diagrams", "s": 203, "x": true, "p": false}]}, {"t": "M4 \u00b7 RPA & Cloud", "s": 207, "c": [{"t": "Overview", "s": 207, "x": false, "p": false}, {"t": "What is RPA", "s": 208, "x": false, "p": false}, {"t": "Bot flow & process fit", "s": 209, "x": false, "p": false}, {"t": "Tools & lifecycle", "s": 212, "x": false, "p": false}, {"t": "ICICI & agentic", "s": 215, "x": false, "p": false}, {"t": "RPA case", "s": 221, "x": false, "p": false}, {"t": "SaaS \u00b7 PaaS \u00b7 IaaS", "s": 223, "x": false, "p": true}, {"t": "Cloud analytics", "s": 224, "x": false, "p": true}]}, {"t": "M5 \u00b7 AR/VR & Trends", "s": 225, "c": [{"t": "Overview", "s": 225, "x": false, "p": false}, {"t": "AR/VR in business", "s": 226, "x": false, "p": true}, {"t": "Tech + analytics", "s": 227, "x": false, "p": true}, {"t": "Future trends", "s": 228, "x": false, "p": true}]}];
 const tabs=document.getElementById('tabs'), chips=document.getElementById('chips');
 NAV.forEach((m,i)=>{const a=document.createElement('a');a.href='#slide-'+(m.s+1);a.textContent=m.t;a.onclick=e=>{e.preventDefault();show(m.s);};tabs.appendChild(a);});
 let navMod=-1;
