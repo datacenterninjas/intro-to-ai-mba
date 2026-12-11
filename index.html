@@ -3690,7 +3690,7 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 <p class="lead">Topic A · RPA concepts, tools and automation of business processes<br>Topic B · Cloud computing models: SaaS, PaaS, IaaS<br>Topic C · Cloud analytics and scalable business solutions</p>
 </div>
 <div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4</p><div class="pg"></div></div>
-<aside>Module 4 covers two technologies that quietly run most modern businesses. Topic A, robotic process automation, is about software robots that do repetitive office work. Topics B and C (cloud models and cloud analytics) are placeholders for now. Opening question: “What is the most boring, repetitive task you have done on a computer this month?” — that is where RPA starts.</aside>
+<aside>Module 4 covers two technologies that quietly run most modern businesses. Topic A, robotic process automation, is about software robots that do repetitive office work. Topic B covers cloud computing: its characteristics, service and deployment models, economics, market and risks. Topic C covers cloud analytics and scalable solutions, with JioHotstar and FinOps. Opening question: “What is the most boring, repetitive task you have done on a computer this month?” — that is where RPA starts.</aside>
 </section>
 <section data-section="Module 4 · Topic A — RPA: concepts, bot process flow, process fit, attended vs unattended, tools, lifecycle, ICICI case, agentic automation" id="e4a-what" class="light">
 <div class="head">
@@ -3969,43 +3969,393 @@ th,td{padding:.35em .6em;border-bottom:2px solid #E2DACB}
 <div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic A case study</p><div class="pg"></div></div>
 <aside>Marking guide: 5 marks per question — 2 for the concept, 2 for applying it to ClaimEase, 1 for a clear recommendation. Extra credit for drawing the bot process flow with an exception path.</aside>
 </section>
-<section data-section="Module 4 · Topics B–C — Cloud models and cloud analytics (placeholders)" id="ph-m4-cloud" class="light">
+<section data-section="Module 4 · Topic B — Cloud computing: characteristics, IaaS/PaaS/SaaS, deployment models, economics, market, risks" id="e4b-what" class="light">
 <div class="head">
-<p class="eyebrow">Module 4 · Topic B</p>
-<h2 class="t">Cloud computing models: SaaS, PaaS, IaaS</h2>
+<p class="eyebrow">Module 4 · Topic B · Cloud computing</p>
+<h2 class="t">Cloud computing: rent IT like electricity</h2>
 </div>
-<div class="row" style="gap:32px; align-items:stretch;">
-<div class="card grow" style="border:3px dashed #8A5D00; background:#FFF6DE; gap:16px;">
-<p class="pill" style="background:#F2C14E;">Content coming soon</p>
-<p class="tag" style="color:#8A5D00;">Syllabus point</p>
-<p class="lead" style="color:#14213D;">Cloud computing models: SaaS, PaaS, IaaS.</p>
+<div class="card rise" style="--i:0; background:#0E1A33; border:2px solid #0E1A33; gap:12px; padding:28px 36px;">
+<p class="tag" style="color:#F2C14E;">Definition (NIST)</p>
+<p class="lead" style="color:#F4F1EA;">On-demand network access to a shared pool of computing resources — servers, storage, applications — that can be provisioned and released quickly, with minimal management effort.</p>
 </div>
-<div class="card" style="width:640px; gap:12px;">
-<p class="tag">Planned for this topic</p>
-<ul class="blist"><li>Key concepts and definitions</li><li>One exam-ready diagram</li><li>Indian business examples</li><li>Quick quiz + five-mark questions</li><li>A short case study</li></ul>
+<div style="display:grid; grid-template-columns:repeat(5, 1fr); gap:20px;">
+<div class="card rise" style="--i:1; gap:10px; padding:22px 24px;"><x-icon name="Users" style="color:#1B6B70; width:44px; height:44px;"></x-icon><h3 class="ct" style="font-size:28px;">On-demand self-service</h3><p class="cx" style="font-size:24px;">start servers or apps yourself, in minutes</p></div><div class="card rise" style="--i:2; gap:10px; padding:22px 24px;"><x-icon name="Globe" style="color:#1B6B70; width:44px; height:44px;"></x-icon><h3 class="ct" style="font-size:28px;">Broad network access</h3><p class="cx" style="font-size:24px;">use from anywhere, on any device</p></div><div class="card rise" style="--i:3; gap:10px; padding:22px 24px;"><x-icon name="Database" style="color:#1B6B70; width:44px; height:44px;"></x-icon><h3 class="ct" style="font-size:28px;">Resource pooling</h3><p class="cx" style="font-size:24px;">many customers share one provider’s data centres</p></div><div class="card rise" style="--i:4; gap:10px; padding:22px 24px;"><x-icon name="Lightning" style="color:#1B6B70; width:44px; height:44px;"></x-icon><h3 class="ct" style="font-size:28px;">Rapid elasticity</h3><p class="cx" style="font-size:24px;">scale up or down as demand changes</p></div><div class="card rise" style="--i:5; gap:10px; padding:22px 24px;"><x-icon name="Chart" style="color:#1B6B70; width:44px; height:44px;"></x-icon><h3 class="ct" style="font-size:28px;">Measured service</h3><p class="cx" style="font-size:24px;">pay only for what you use</p></div>
 </div>
-</div>
-<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Placeholder</p><div class="pg"></div></div>
-<aside>Placeholder slide — content for this syllabus topic has not been built yet.</aside>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic B · Cloud models</p><div class="pg"></div></div>
+<aside>Analogy: a company used to run its own diesel generator; today it plugs into the grid and pays for the units it uses. Cloud computing does the same for IT. The US NIST definition names five essential characteristics — learn them by name for the exam: on-demand self-service, broad network access, resource pooling, rapid elasticity and measured service. NIST also defines three service models (SaaS, PaaS, IaaS) and four deployment models (public, private, community, hybrid), which come next.</aside>
 </section>
-<section id="ph-m4-analytics" class="light">
+<section id="e4b-stack" class="light">
 <div class="head">
-<p class="eyebrow">Module 4 · Topic C</p>
-<h2 class="t">Cloud analytics and scalable business solutions</h2>
+<p class="eyebrow">Exam diagram · Module 4 · Topic B</p>
+<h2 class="t">Who manages what: on-premises, IaaS, PaaS, SaaS</h2>
 </div>
-<div class="row" style="gap:32px; align-items:stretch;">
-<div class="card grow" style="border:3px dashed #8A5D00; background:#FFF6DE; gap:16px;">
-<p class="pill" style="background:#F2C14E;">Content coming soon</p>
-<p class="tag" style="color:#8A5D00;">Syllabus point</p>
-<p class="lead" style="color:#14213D;">Cloud analytics and scalable business solutions.</p>
+<div class="fade" style="display:grid; grid-template-columns:300px repeat(4, 1fr); column-gap:20px; row-gap:6px; width:1664px;">
+<div></div><p class="ct" style="font-size:28px; text-align:center;">On-premises</p><p class="ct" style="font-size:28px; text-align:center;">IaaS</p><p class="ct" style="font-size:28px; text-align:center;">PaaS</p><p class="ct" style="font-size:28px; text-align:center;">SaaS</p><p class="cx" style="font-size:24px; align-self:center; text-align:right; padding-right:12px; color:#14213D; font-weight:600;">Applications</p><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><p class="cx" style="font-size:24px; align-self:center; text-align:right; padding-right:12px; color:#14213D; font-weight:600;">Data</p><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><p class="cx" style="font-size:24px; align-self:center; text-align:right; padding-right:12px; color:#14213D; font-weight:600;">Runtime</p><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><p class="cx" style="font-size:24px; align-self:center; text-align:right; padding-right:12px; color:#14213D; font-weight:600;">Middleware</p><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><p class="cx" style="font-size:24px; align-self:center; text-align:right; padding-right:12px; color:#14213D; font-weight:600;">Operating system</p><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><p class="cx" style="font-size:24px; align-self:center; text-align:right; padding-right:12px; color:#14213D; font-weight:600;">Virtualisation</p><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><p class="cx" style="font-size:24px; align-self:center; text-align:right; padding-right:12px; color:#14213D; font-weight:600;">Servers</p><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><p class="cx" style="font-size:24px; align-self:center; text-align:right; padding-right:12px; color:#14213D; font-weight:600;">Storage</p><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><p class="cx" style="font-size:24px; align-self:center; text-align:right; padding-right:12px; color:#14213D; font-weight:600;">Networking</p><div style="background:#1B6B70; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#F4F1EA; font-weight:600;">You</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div><div style="background:#E9E3D6; border-radius:8px; height:50px; display:flex; align-items:center; justify-content:center;"><p style="font-size:24px; color:#44506A; font-weight:600;">Provider</p></div>
 </div>
-<div class="card" style="width:640px; gap:12px;">
-<p class="tag">Planned for this topic</p>
-<ul class="blist"><li>Key concepts and definitions</li><li>One exam-ready diagram</li><li>Indian business examples</li><li>Quick quiz + five-mark questions</li><li>A short case study</li></ul>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic B · Draw this in the exam</p><div class="pg"></div></div>
+<aside>The single most important cloud diagram. Each column is a way of running IT; each row is a layer of the technology stack. On-premises, the company manages all nine layers. With IaaS the provider runs the physical data centre, servers, storage, network and virtualisation; you manage the operating system upwards. With PaaS you only bring your application and data. With SaaS you simply use the finished application — though you still own your users’ access and the data you put in it. Memory trick: the further right, the less you manage and the less you control. Exam question: “Compare IaaS, PaaS and SaaS with a neat diagram.”</aside>
+</section>
+<section id="e4b-models" class="light">
+<div class="head">
+<p class="eyebrow">Exam favourite · Module 4 · Topic B</p>
+<h2 class="t">SaaS, PaaS and IaaS side by side</h2>
+</div>
+<table style="font-size:26px; color:#14213D;">
+<tr><th style="width:16%;">Feature</th><th style="width:28%;">IaaS</th><th style="width:28%;">PaaS</th><th style="width:28%;">SaaS</th></tr>
+<tr><td><b>You get</b></td><td>Virtual servers, storage, network</td><td>A ready platform to build and run apps</td><td>A finished application</td></tr>
+<tr><td><b>Main users</b></td><td>IT and infrastructure teams</td><td>Software developers</td><td>Business users, everyone</td></tr>
+<tr><td><b>Control</b></td><td>High</td><td>Medium</td><td>Low</td></tr>
+<tr><td><b>Examples</b></td><td>AWS EC2, Azure Virtual Machines, Google Compute Engine</td><td>Azure App Service, Google App Engine, Heroku</td><td>Microsoft 365, Gmail, Salesforce, Zoho Books</td></tr>
+<tr><td><b>Food analogy</b></td><td>Rent a kitchen; cook yourself</td><td>Meal kit; you just cook</td><td>Eat at a restaurant</td></tr>
+</table>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic B · Cloud models</p><div class="pg"></div></div>
+<aside>IaaS gives raw building blocks and the most control — used by IT teams that want to run their own operating systems and software. PaaS removes server management so developers can focus on code and data; databases, runtimes and scaling are handled by the platform. SaaS delivers complete applications over a browser, usually on a monthly subscription. Indian example for SaaS: Zoho, a Chennai-headquartered SaaS company used by businesses worldwide. Ask students to classify: Google Drive (SaaS), a database service like Amazon RDS (PaaS), renting a GPU server (IaaS).</aside>
+</section>
+<section id="e4b-deploy" class="light">
+<div class="head">
+<p class="eyebrow">Module 4 · Topic B · Deployment models</p>
+<h2 class="t">Where the cloud lives: four deployment models</h2>
+</div>
+<div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:20px;">
+<div class="card rise" style="--i:0; gap:10px; padding:24px 28px;"><x-icon name="Globe" style="color:#1B6B70; width:48px; height:48px;"></x-icon><h3 class="ct">Public cloud</h3><p class="cx">Shared infrastructure run by a provider, open to anyone</p><p class="tag">Startups, websites, most new apps</p></div><div class="card rise" style="--i:1; gap:10px; padding:24px 28px;"><x-icon name="Lock" style="color:#1B6B70; width:48px; height:48px;"></x-icon><h3 class="ct">Private cloud</h3><p class="cx">Cloud set-up used by one organisation only</p><p class="tag">Banks, defence, strict regulation</p></div><div class="card rise" style="--i:2; gap:10px; padding:24px 28px;"><x-icon name="Link" style="color:#1B6B70; width:48px; height:48px;"></x-icon><h3 class="ct">Hybrid cloud</h3><p class="cx">Private and public clouds connected and used together</p><p class="tag">Sensitive data at home, bursts to public</p></div><div class="card rise" style="--i:3; gap:10px; padding:24px 28px;"><x-icon name="Users" style="color:#1B6B70; width:48px; height:48px;"></x-icon><h3 class="ct">Multi-cloud</h3><p class="cx">Two or more public cloud providers at once</p><p class="tag">Avoid lock-in, use the best of each</p></div>
+</div>
+<div class="card rise" style="--i:4; flex-direction:row; align-items:center; gap:24px; background:#0E1A33; border:2px solid #0E1A33; padding:20px 32px;">
+<p class="ct" style="color:#F2C14E; white-space:nowrap;">73%</p>
+<p class="cx" style="color:#F4F1EA;">of organisations run a hybrid cloud (Flexera State of the Cloud, 2026) — most large firms use more than one model.</p>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic B · Cloud models</p><div class="pg"></div></div>
+<aside>Service models (SaaS, PaaS, IaaS) describe WHAT you rent; deployment models describe WHERE it runs and who shares it. Public cloud: AWS, Azure, Google Cloud, shared by many customers. Private cloud: dedicated to one organisation, on its premises or hosted. Hybrid: the two connected, for example a bank keeping core banking private while running its mobile-app front end in the public cloud. Multi-cloud: using several public providers. NIST also lists community cloud, shared by organisations with common needs, such as government departments — India’s MeghRaj (GI Cloud) is an example.</aside>
+</section>
+<section id="e4b-capex" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Module 4 · Topic B · Cloud economics</p>
+<h2 class="t">From buying servers to paying per use</h2>
+</div>
+<div class="row" style="gap:36px; align-items:flex-start;">
+<div class="fade"><svg aria-label="Chart: demand rises with a festival spike; fixed on-premises capacity steps up in big blocks leaving waste or shortfall; cloud capacity follows demand closely" width="1000" height="560" viewBox="0 0 1000 560" style="flex-shrink:0;">
+<line x1="80" y1="490" x2="980" y2="490" stroke="#14213D" stroke-width="3"/><line x1="80" y1="490" x2="80" y2="30" stroke="#14213D" stroke-width="3"/>
+<text x="530" y="540" font-size="24" fill="#44506A" text-anchor="middle" font-family="Inter, Arial">Time</text>
+<text x="34" y="260" font-size="24" fill="#44506A" text-anchor="middle" font-family="Inter, Arial" transform="rotate(-90 34 260)">Computing capacity</text>
+<polyline points="80,330 380,330 380,190 980,190" fill="none" stroke="#8A5D00" stroke-width="6"/>
+<polyline points="80,440 160,420 240,405 320,385 360,300 380,330 440,360 520,340 600,320 680,300 740,120 770,110 800,280 880,260 980,240" fill="none" stroke="#14213D" stroke-width="5"/>
+<polyline points="80,425 160,405 240,390 320,370 360,285 380,315 440,345 520,325 600,305 680,285 740,105 770,95 800,265 880,245 980,225" fill="none" stroke="#1B6B70" stroke-width="5" stroke-dasharray="14 9"/>
+<text x="92" y="316" font-size="23" fill="#8A5D00" font-weight="700" font-family="Inter, Arial">On-prem capacity</text>
+<text x="100" y="470" font-size="22" fill="#14213D" font-weight="700" font-family="Inter, Arial">Demand</text>
+<text x="560" y="400" font-size="24" fill="#1B6B70" font-weight="700" font-family="Inter, Arial">Cloud: capacity follows demand</text>
+<text x="770" y="80" font-size="22" fill="#14213D" font-weight="700" font-family="Inter, Arial" text-anchor="middle">festival sale spike</text>
+<text x="420" y="232" font-size="22" fill="#44506A" font-family="Inter, Arial">idle, paid-for servers</text>
+</svg></div>
+<div class="col grow" style="gap:18px;">
+<div class="card rise" style="--i:0; gap:8px; padding:22px 28px;"><p class="tag" style="color:#8A5D00;">CapEx · on-premises</p><p class="cx">Big upfront purchase, sized for the peak. Idle most of the year; still too small for a surprise spike.</p></div>
+<div class="card rise" style="--i:1; gap:8px; padding:22px 28px;"><p class="tag">OpEx · cloud</p><p class="cx">Monthly bill for what you use. Scale up for the spike, down afterwards.</p></div>
+<div class="card rise" style="--i:2; gap:8px; padding:22px 28px; background:#0E1A33; border:2px solid #0E1A33;"><p class="tag" style="color:#F2C14E;">But…</p><p class="cx" style="color:#F4F1EA;">Pay-per-use only saves money if someone switches things off.</p></div>
 </div>
 </div>
-<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Placeholder</p><div class="pg"></div></div>
-<aside>Placeholder slide — content for this syllabus topic has not been built yet.</aside>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic B · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Capital expenditure (CapEx) means buying servers upfront and depreciating them; companies size them for the busiest day, so the hardware sits idle most of the year — and a surprise spike (a viral sale, a cricket final) can still overwhelm it. Operating expenditure (OpEx) means renting capacity monthly; elasticity lets capacity follow demand closely. Draw the three lines: demand, the on-premises step line, and the cloud line just above demand. The gaps between the step line and demand are either waste (above) or lost customers (below). Caveat: steady, predictable workloads can be cheaper on-premises over many years — the cloud wins on flexibility and speed.</aside>
+</section>
+<section id="e4b-market" class="light">
+<div class="head">
+<p class="eyebrow">Module 4 · Topic B · The cloud market in 2026</p>
+<h2 class="t">Three giants, and India is the next big build-out</h2>
+</div>
+<div class="row" style="gap:36px; align-items:stretch;">
+<div class="card rise" style="--i:0; width:1100px; gap:12px; padding:24px 32px;">
+<p class="tag">Cloud infrastructure market share · Q3 2026</p>
+<div class="fade"><svg aria-label="Bar chart of cloud infrastructure market share Q3 2026: Amazon 26%, Microsoft 19%, Google 16%, others 39%" width="1000" height="440" viewBox="0 0 1000 440"><text x="0" y="78" font-size="26" fill="#14213D" font-weight="600" font-family="Inter, Arial">Amazon (AWS)</text><rect x="260" y="40" width="416" height="56" rx="8" fill="#1B6B70"/><text x="686" y="78" font-size="28" fill="#14213D" font-weight="700" font-family="Inter, Arial">26%</text><text x="0" y="173" font-size="26" fill="#14213D" font-weight="600" font-family="Inter, Arial">Microsoft (Azure)</text><rect x="260" y="135" width="304" height="56" rx="8" fill="#1B6B70"/><text x="574" y="173" font-size="28" fill="#14213D" font-weight="700" font-family="Inter, Arial">19%</text><text x="0" y="268" font-size="26" fill="#14213D" font-weight="600" font-family="Inter, Arial">Google Cloud</text><rect x="260" y="230" width="256" height="56" rx="8" fill="#1B6B70"/><text x="526" y="268" font-size="28" fill="#14213D" font-weight="700" font-family="Inter, Arial">16%</text><text x="0" y="363" font-size="26" fill="#14213D" font-weight="600" font-family="Inter, Arial">Others</text><rect x="260" y="325" width="624" height="56" rx="8" fill="#C9C2B2"/><text x="894" y="363" font-size="28" fill="#14213D" font-weight="700" font-family="Inter, Arial">39%</text></svg></div>
+<p class="cx">Quarterly market: <b>$167.7 billion</b>, up 55% in a year; AI services are about a third of it.</p>
+</div>
+<div class="col grow rise" style="--i:1; gap:16px;">
+<div class="card" style="gap:8px; padding:22px 26px; background:#0E1A33; border:2px solid #0E1A33;"><p class="tag" style="color:#F2C14E;">India · 2026</p><p class="mega" style="color:#F4F1EA; font-size:72px;">$17.5 bn</p><p class="cx" style="color:#BFD0E0;">public cloud spending, up 28%</p></div>
+<div class="card" style="gap:8px; padding:22px 26px;"><p class="tag">Hyperscalers in India</p><p class="cx" style="font-size:24px;">Microsoft $17.5 bn · Google $15 bn (Visakhapatnam) · Amazon $35 bn + $13 bn more by 2030</p></div>
+</div>
+</div>
+<div class="foot"><p class="ft">Sources: Synergy Research Group, Oct 2026; Gartner India forecast, Jun 2026; company announcements 2025–26</p><div class="pg"></div></div>
+<aside>Synergy Research: enterprise cloud infrastructure spending reached $167.7 billion in Q3 2026, up 55% year on year, with AI-specific services about a third of the market. Shares: Amazon 26%, Microsoft 19%, Google 16%; Oracle and “neoclouds” such as CoreWeave are the fastest growers. India: Gartner forecasts public cloud spending of $17.5 billion in 2026 (+28%), with IaaS growing about 40%. Hyperscaler commitments: Microsoft $17.5 billion (Dec 2025), Google $15 billion AI hub in Visakhapatnam (announced Oct 2025, construction from April 2026), Amazon $35 billion across its India businesses by 2030 plus a further $13 billion for AWS cloud and AI (June 2026). Discussion: why do data centres need cheap power, water and land — and what does that mean for states like Andhra Pradesh, Telangana and Maharashtra?</aside>
+</section>
+<section id="e4b-risks" class="light">
+<div class="head">
+<p class="eyebrow">Module 4 · Topic B · Risks</p>
+<h2 class="t">Cloud risks every manager must plan for</h2>
+</div>
+<div class="grid3">
+<div class="card rise" style="--i:0; gap:10px;"><div class="row" style="gap:14px; align-items:center;"><x-icon name="Trust" style="color:#1B6B70; width:44px; height:44px;"></x-icon><h3 class="ct">Shared security</h3></div><p class="cx">Provider secures the cloud; you secure what you put in it — users, settings, data.</p></div>
+<div class="card rise" style="--i:1; gap:10px; border:3px solid #8A5D00;"><div class="row" style="gap:14px; align-items:center;"><x-icon name="Warning" style="color:#8A5D00; width:44px; height:44px;"></x-icon><h3 class="ct">Outages</h3></div><p class="cx">Oct 2025: a DNS fault in AWS’s US-East region took Snapchat, Slack, Alexa and others down for about 15 hours.</p></div>
+<div class="card rise" style="--i:2; gap:10px;"><div class="row" style="gap:14px; align-items:center;"><x-icon name="Lock" style="color:#1B6B70; width:44px; height:44px;"></x-icon><h3 class="ct">Vendor lock-in</h3></div><p class="cx">Hard and costly to move once built on one provider’s services.</p></div>
+<div class="card rise" style="--i:3; gap:10px;"><div class="row" style="gap:14px; align-items:center;"><x-icon name="Chart" style="color:#1B6B70; width:44px; height:44px;"></x-icon><h3 class="ct">Cost overruns</h3></div><p class="cx">About 29% of IaaS and PaaS spend is wasted (Flexera, 2026).</p></div>
+<div class="card rise" style="--i:4; gap:10px;"><div class="row" style="gap:14px; align-items:center;"><x-icon name="Globe" style="color:#1B6B70; width:44px; height:44px;"></x-icon><h3 class="ct">Data location</h3></div><p class="cx">Privacy and sector rules (DPDP, RBI) decide where data may be stored.</p></div>
+<div class="card rise" style="--i:5; gap:10px; background:#0E1A33; border:2px solid #0E1A33;"><p class="tag" style="color:#F2C14E;">Manager’s answer</p><p class="cx" style="color:#F4F1EA;">Design for failure: multiple zones or regions, backups, exit plans and a FinOps owner.</p></div>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic B · Cloud models</p><div class="pg"></div></div>
+<aside>Shared responsibility model: the provider is responsible for security OF the cloud (data centres, hardware, network, virtualisation); the customer is responsible for security IN the cloud (identity and access, configuration, encryption, their data). Most cloud breaches come from customer misconfiguration, not provider failure. The October 19–20, 2025 AWS outage started with a race condition in the automation managing DNS records for DynamoDB in US-EAST-1 and lasted roughly 15 hours, showing why critical apps should run across zones or regions. Flexera’s 2026 State of the Cloud survey estimates 29% of IaaS/PaaS spend is wasted — the first rise in five years. In India, data-location decisions are shaped by the DPDP Act and sector regulators such as the RBI.</aside>
+</section>
+<section id="e4b-mcq" class="dark">
+<div class="head">
+<p class="eyebrow">Quick quiz · Module 4 · Topic B · Cloud models</p>
+<h2 class="t">Check your understanding</h2>
+</div>
+<div class="grid2">
+<div class="qcard rise" style="--i:0;"><p class="qt"><span class="qn">Q1.</span> Microsoft 365 and Salesforce are examples of:</p><p class="op">(a) IaaS</p><p class="op">(b) PaaS</p><p class="op">(c) SaaS</p><p class="op">(d) Private cloud</p></div><div class="qcard rise" style="--i:1;"><p class="qt"><span class="qn">Q2.</span> With IaaS, who manages the operating system?</p><p class="op">(a) The cloud provider</p><p class="op">(b) The customer</p><p class="op">(c) Nobody</p><p class="op">(d) The government</p></div><div class="qcard rise" style="--i:2;"><p class="qt"><span class="qn">Q3.</span> “Scale up or down quickly as demand changes” describes:</p><p class="op">(a) Resource pooling</p><p class="op">(b) Measured service</p><p class="op">(c) Rapid elasticity</p><p class="op">(d) Broad network access</p></div><div class="qcard rise" style="--i:3;"><p class="qt"><span class="qn">Q4.</span> A bank keeps core banking on its own private cloud and runs its mobile app on a public cloud. This is:</p><p class="op">(a) Hybrid cloud</p><p class="op">(b) Community cloud</p><p class="op">(c) SaaS</p><p class="op">(d) Edge computing</p></div>
+</div>
+<div class="foot"><p class="ft">Answers on the next slide</p><div class="pg"></div></div>
+<aside>Two minutes, notebook answers, then a show of hands per option.</aside>
+</section>
+<section id="e4b-mcq-ans" class="light">
+<div class="head">
+<p class="eyebrow">Answers · Topic B · Cloud models quiz</p>
+<h2 class="t">How did you do?</h2>
+</div>
+<div class="col" style="gap:0px;">
+<div class="arow"><p class="abadge">Q1 · c</p><p class="atext"><span class="atext-b">SaaS.</span> Finished applications used through a browser on subscription.</p></div><div class="arow"><p class="abadge">Q2 · b</p><p class="atext"><span class="atext-b">The customer.</span> IaaS provider manages hardware and virtualisation; you manage OS upwards.</p></div><div class="arow"><p class="abadge">Q3 · c</p><p class="atext"><span class="atext-b">Rapid elasticity.</span> One of NIST’s five essential characteristics.</p></div><div class="arow"><p class="abadge">Q4 · a</p><p class="atext"><span class="atext-b">Hybrid cloud.</span> Private and public clouds connected and used together.</p></div>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic B · Cloud models</p><div class="pg"></div></div>
+</section>
+<section id="e4b-5m" class="dark">
+<div class="head">
+<p class="eyebrow">Exam practice · Module 4 · Topic B · Cloud models</p>
+<h2 class="t">Five-mark questions</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0; gap:20px;"><p class="marks">Q1 · 5 marks</p><h3 class="ct" style="line-height:1.3;">Define cloud computing and explain its five essential characteristics with examples.</h3><p class="cx">Hint: NIST; self-service, network, pooling, elasticity, measured</p></div><div class="card rise" style="--i:1; gap:20px;"><p class="marks">Q2 · 5 marks</p><h3 class="ct" style="line-height:1.3;">Compare IaaS, PaaS and SaaS with a neat diagram and one example of each.</h3><p class="cx">Hint: who manages which layers</p></div>
+</div>
+<p class="lead rise" style="--i:2;">Write 5 clear points for each in your notebook — 4 minutes per question.</p>
+<div class="foot"><p class="ft">Model answers on the next slide</p><div class="pg"></div></div>
+</section>
+<section id="e4b-5m-ans" class="light">
+<div class="head">
+<p class="eyebrow">Model answers · Module 4 · Topic B · Cloud models</p>
+<h2 class="t">What a full-marks answer covers</h2>
+</div>
+<div class="grid2">
+<div class="card"><p class="tag">Q1 · Definition and characteristics</p>
+<ul class="blist">
+<li>On-demand network access to shared, configurable resources</li><li><b>Self-service:</b> start resources yourself</li><li><b>Broad access</b> and <b>resource pooling</b></li><li><b>Rapid elasticity:</b> scale with demand</li><li><b>Measured service:</b> pay per use</li>
+</ul></div><div class="card"><p class="tag">Q2 · IaaS vs PaaS vs SaaS</p>
+<ul class="blist">
+<li>Draw the stack: 9 layers × 4 columns</li><li><b>IaaS:</b> you manage OS upwards — AWS EC2</li><li><b>PaaS:</b> you manage app and data — Google App Engine</li><li><b>SaaS:</b> provider manages all — Microsoft 365</li><li>Control falls and convenience rises left to right</li>
+</ul></div>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic B · Cloud models</p><div class="pg"></div></div>
+</section>
+<section data-section="Module 4 · Topic C — Cloud analytics pipeline, warehouse vs lake vs lakehouse, scaling, JioHotstar, FinOps" id="e4c-pipeline" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Module 4 · Topic C</p>
+<h2 class="t">A cloud analytics pipeline</h2>
+</div>
+<!-- 5 nodes w288 gap56 y40 h170; band 0,380 -->
+<div class="fade" style="position:relative; width:1664px; height:560px;">
+<div class="node" style="left:0px; top:40px; width:288px; height:170px;"><p class="node-t">Sources</p><p class="node-x">apps, UPI and POS, web, IoT</p></div><div class="node" style="left:344px; top:40px; width:288px; height:170px;"><p class="node-t">Ingest</p><p class="node-x">batch loads and live streams</p></div><div class="node" style="left:688px; top:40px; width:288px; height:170px;"><p class="node-t">Store</p><p class="node-x">data lake or lakehouse</p></div><div class="node" style="left:1032px; top:40px; width:288px; height:170px;"><p class="node-t">Process</p><p class="node-x">warehouse, SQL, Spark, ML</p></div><div class="node node-hot" style="left:1376px; top:40px; width:288px; height:170px;"><p class="node-t">Serve</p><p class="node-x">dashboards, APIs, AI</p></div><x-connector x1="288" y1="125" x2="344" y2="125" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="632" y1="125" x2="688" y2="125" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="976" y1="125" x2="1032" y2="125" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="1320" y1="125" x2="1376" y2="125" style="color:#1B6B70; border-width:4px;"></x-connector><p class="lbl" style="left:0px; top:226px; width:288px; text-align:center;">ERP, CRM, mobile app logs</p><p class="lbl" style="left:344px; top:226px; width:288px; text-align:center;">Kafka, Kinesis, Data Factory</p><p class="lbl" style="left:688px; top:226px; width:288px; text-align:center;">S3, ADLS, Google Cloud Storage</p><p class="lbl" style="left:1032px; top:226px; width:288px; text-align:center;">BigQuery, Snowflake, Databricks</p><p class="lbl" style="left:1376px; top:226px; width:288px; text-align:center;">Power BI, Looker, Tableau</p>
+<p class="lbl-b" style="left:0px; top:330px; width:1664px;">across every step</p>
+<div class="node" style="left:0px; top:380px; width:1664px; height:120px;"><p class="node-t">Governance · security · data quality · privacy</p><p class="node-x">who can see what, is the data correct, does it follow DPDP rules</p></div>
+<p class="lbl" style="left:0px; top:516px; width:1664px; text-align:center; font-weight:700; color:#14213D;">Data → insight → decision, paid for by the hour and scaled on demand</p>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic C · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Cloud analytics moves data from where it is created to where decisions are made. Sources: transaction systems, apps, payments, websites, sensors. Ingest: batch loads (nightly) or real-time streams. Store: a cheap, scalable data lake or lakehouse. Process: SQL warehouses, Spark and machine-learning models. Serve: dashboards, APIs and AI assistants for managers. Governance — access control, data quality, privacy compliance — runs across every step. The cloud advantage: no upfront hardware, storage that grows without limit, and compute you can switch on for a big query and off again. Tool names are examples, not something to memorise.</aside>
+</section>
+<section id="e4c-lake" class="light">
+<div class="head">
+<p class="eyebrow">Exam favourite · Module 4 · Topic C</p>
+<h2 class="t">Data warehouse vs data lake vs lakehouse</h2>
+</div>
+<table style="font-size:26px; color:#14213D;">
+<tr><th style="width:16%;">Feature</th><th style="width:28%;">Data warehouse</th><th style="width:28%;">Data lake</th><th style="width:28%;">Lakehouse</th></tr>
+<tr><td><b>Data</b></td><td>Structured, cleaned tables</td><td>Everything: tables, logs, images, video</td><td>Everything, with table structure on top</td></tr>
+<tr><td><b>Schema</b></td><td>Defined before loading</td><td>Applied when reading</td><td>Both</td></tr>
+<tr><td><b>Best for</b></td><td>Reports and BI dashboards</td><td>Data science and ML on raw data</td><td>BI and AI on one copy of data</td></tr>
+<tr><td><b>Cost</b></td><td>Higher per TB</td><td>Lowest</td><td>Low storage, pay for compute</td></tr>
+<tr><td><b>Examples</b></td><td>Snowflake, BigQuery, Redshift</td><td>Amazon S3, Azure Data Lake</td><td>Databricks, Microsoft Fabric</td></tr>
+</table>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic C · Cloud analytics</p><div class="pg"></div></div>
+<aside>A data warehouse stores cleaned, structured data in a fixed schema — ideal for finance and sales reporting. A data lake stores raw data of every kind cheaply and applies structure only when someone reads it — ideal for data science, but it can become a “data swamp” without governance. A lakehouse adds warehouse features (tables, transactions, governance) on top of lake storage so BI and AI can use one copy of data. Many Indian banks and retailers are moving from on-premises warehouses to cloud lakehouses to support AI.</aside>
+</section>
+<section id="e4c-scale" class="light">
+<div class="head">
+<p class="eyebrow">Exam diagram · Module 4 · Topic C · Scalable solutions</p>
+<h2 class="t">Scale up vs scale out</h2>
+</div>
+<!-- left: small 0,200 ; big 300,120 | right: users 820,200 ; LB 1080,200 ; servers 1400 x4 -->
+<div class="fade" style="position:relative; width:1664px; height:560px;">
+<p class="lbl-b" style="left:0px; top:0px; width:640px;">Vertical · scale up</p>
+<p class="lbl-b" style="left:820px; top:0px; width:844px; color:#8A5D00;">Horizontal · scale out</p>
+<div class="node" style="left:0px; top:200px; width:200px; height:130px;"><p class="node-t">Server</p><p class="node-x">4 CPUs</p></div>
+<div class="node" style="left:320px; top:110px; width:320px; height:310px;"><p class="node-t">Bigger server</p><p class="node-x">64 CPUs, more memory</p></div>
+<x-connector x1="200" y1="265" x2="320" y2="265" style="color:#1B6B70; border-width:4px;"></x-connector>
+<p class="lbl" style="left:0px; top:446px; width:640px; text-align:center;">Simple, but has a ceiling and one point of failure</p>
+<div class="node" style="left:820px; top:200px; width:200px; height:130px;"><p class="node-t">Users</p><p class="node-x">millions of requests</p></div>
+<div class="node node-hot" style="left:1100px; top:190px; width:240px; height:150px;"><p class="node-t">Load balancer</p><p class="node-x">spreads traffic</p></div>
+<div class="node" style="left:1424px; top:40px; width:240px; height:90px;"><p class="node-t">Server 1</p></div>
+<div class="node" style="left:1424px; top:150px; width:240px; height:90px;"><p class="node-t">Server 2</p></div>
+<div class="node" style="left:1424px; top:260px; width:240px; height:90px;"><p class="node-t">Server 3</p></div>
+<div class="node" style="left:1424px; top:370px; width:240px; height:90px;"><p class="node-t">+ more servers</p></div>
+<x-connector x1="1020" y1="265" x2="1100" y2="265" style="color:#1B6B70; border-width:4px;"></x-connector>
+<x-connector x1="1340" y1="265" x2="1424" y2="85" route="hv" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="1340" y1="265" x2="1424" y2="195" route="hv" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="1340" y1="265" x2="1424" y2="305" route="hv" style="color:#1B6B70; border-width:4px;"></x-connector><x-connector x1="1340" y1="265" x2="1424" y2="415" route="hv" style="color:#1B6B70; border-width:4px;"></x-connector>
+<p class="lbl" style="left:820px; top:486px; width:844px; text-align:center;">Autoscaling adds servers as load rises and removes them after</p>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic C · Draw this in the exam</p><div class="pg"></div></div>
+<aside>Two ways to handle more load. Vertical scaling (scale up) replaces a server with a bigger one — easy, but there is a size limit and a single point of failure. Horizontal scaling (scale out) adds more servers behind a load balancer that spreads requests; with autoscaling, the cloud adds servers automatically when load rises and removes them when it falls, so you pay only for what the peak needs. Related ideas: serverless computing (the provider runs your code on demand with no servers to manage) and content delivery networks (CDNs), which cache content close to users. Exam question: “Explain vertical and horizontal scaling with a diagram.”</aside>
+</section>
+<section id="e4c-hotstar" class="light">
+<div class="head">
+<p class="eyebrow">Module 4 · Topic C · Indian case</p>
+<h2 class="t">JioHotstar: scaling for a cricket final</h2>
+</div>
+<div class="row" style="gap:28px; align-items:stretch;">
+<div class="card rise" style="--i:0; width:520px; gap:10px; background:#0E1A33; border:2px solid #0E1A33; justify-content:center;">
+<p class="tag" style="color:#F2C14E;">T20 World Cup final · March 2026</p><p class="mega" style="color:#F4F1EA; font-size:104px;">72.5 mn</p><p class="cx" style="color:#BFD0E0;">people streaming at the same moment — a global record for a live event</p>
+</div>
+<div class="card grow rise" style="--i:1; gap:12px;">
+<p class="tag">Why it is a cloud problem</p>
+<ul class="blist"><li>Demand jumps from a few lakh to crores within minutes of the toss</li><li>Capacity must be ready before the spike, then released after</li><li>Traffic is spread across many servers, regions and CDNs</li><li>Live data on viewers drives ad slots and stream quality</li></ul>
+<p class="cx" style="color:#8A5D00; font-weight:700;">Lesson: elasticity is a business capability — every minute down loses viewers and ad revenue.</p>
+</div>
+</div>
+<div class="foot"><p class="ft">Sources: JioStar and ICC announcements, 2026 (semi-final record 65.2 mn; final 72.5 mn)</p><div class="pg"></div></div>
+<aside>JioHotstar set a world record of 65.2 million peak concurrent viewers during the India–England semi-final of the ICC Men’s T20 World Cup in March 2026, then 72.5 million during the final, according to JioStar. Some media reported higher “crore views” figures; use the company’s 72.5 million concurrency figure. The business point: a live-sports platform must scale out massively for a few hours, in a very predictable pattern (toss, innings break, final overs), and scale back afterwards — exactly what cloud elasticity, load balancing and CDNs enable. Discussion: what would happen to an on-premises design sized for an average day?</aside>
+</section>
+<section id="e4c-finops" class="light">
+<div class="head">
+<p class="eyebrow">Module 4 · Topic C · Cloud cost management</p>
+<h2 class="t">FinOps: making cloud spend pay off</h2>
+</div>
+<div class="row" style="gap:28px; align-items:stretch;">
+<div class="card rise" style="--i:0; width:480px; gap:12px; background:#0E1A33; border:2px solid #0E1A33; justify-content:center;">
+<p class="mega" style="color:#F2C14E; font-size:120px;">29%</p>
+<p class="cx" style="color:#F4F1EA;">of IaaS and PaaS spend is estimated to be wasted — up for the first time in five years, as AI adds cost</p>
+<p class="cx" style="color:#BFD0E0;">Source: Flexera State of the Cloud 2026</p>
+</div>
+<div class="grow" style="display:grid; grid-template-columns:1fr 1fr; gap:18px;">
+<div class="card rise" style="--i:1; gap:6px; padding:20px 26px;"><h3 class="ct" style="font-size:30px;">Rightsize</h3><p class="cx">match server size to real use</p></div>
+<div class="card rise" style="--i:2; gap:6px; padding:20px 26px;"><h3 class="ct" style="font-size:30px;">Switch off</h3><p class="cx">stop test systems at night and weekends</p></div>
+<div class="card rise" style="--i:3; gap:6px; padding:20px 26px;"><h3 class="ct" style="font-size:30px;">Commit or bid</h3><p class="cx">reserved plans for steady loads; spot capacity for flexible jobs</p></div>
+<div class="card rise" style="--i:4; gap:6px; padding:20px 26px;"><h3 class="ct" style="font-size:30px;">Tag and charge back</h3><p class="cx">every rupee linked to a team and product</p></div>
+<div class="card rise" style="--i:5; gap:6px; padding:20px 26px;"><h3 class="ct" style="font-size:30px;">Unit cost</h3><p class="cx">track cost per order, per user, per stream</p></div>
+<div class="card rise" style="--i:6; gap:6px; padding:20px 26px;"><h3 class="ct" style="font-size:30px;">Own it</h3><p class="cx">63% of firms now have a FinOps team</p></div>
+</div>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic C · Cloud analytics</p><div class="pg"></div></div>
+<aside>FinOps (cloud financial operations) brings finance, technology and business teams together to manage cloud spend for value. Flexera’s 2026 survey of 753 cloud decision-makers estimates 29% of IaaS/PaaS spend is wasted, up from 27% in 2025, mainly because AI workloads add cost complexity; 63% of organisations have a dedicated FinOps team and 71% a cloud centre of excellence. Practical levers: rightsizing, scheduling non-production systems off, reserved or committed-use discounts for steady loads, spot instances for flexible jobs, tagging resources to owners, and tracking unit costs such as cost per order. Managers should ask “what does each customer transaction cost us in cloud?”</aside>
+</section>
+<section id="e4c-mcq" class="dark">
+<div class="head">
+<p class="eyebrow">Quick quiz · Module 4 · Topic C · Cloud analytics</p>
+<h2 class="t">Check your understanding</h2>
+</div>
+<div class="grid2">
+<div class="qcard rise" style="--i:0;"><p class="qt"><span class="qn">Q1.</span> Which store keeps raw data of every type cheaply and applies structure only when read?</p><p class="op">(a) Data warehouse</p><p class="op">(b) Data lake</p><p class="op">(c) Spreadsheet</p><p class="op">(d) Data mart</p></div><div class="qcard rise" style="--i:1;"><p class="qt"><span class="qn">Q2.</span> Adding more servers behind a load balancer is:</p><p class="op">(a) Vertical scaling</p><p class="op">(b) Horizontal scaling</p><p class="op">(c) Virtualisation</p><p class="op">(d) Caching</p></div><div class="qcard rise" style="--i:2;"><p class="qt"><span class="qn">Q3.</span> According to Flexera (2026), about how much IaaS/PaaS spend is wasted?</p><p class="op">(a) 5%</p><p class="op">(b) 12%</p><p class="op">(c) 29%</p><p class="op">(d) 60%</p></div><div class="qcard rise" style="--i:3;"><p class="qt"><span class="qn">Q4.</span> In a cloud analytics pipeline, dashboards like Power BI belong to which stage?</p><p class="op">(a) Ingest</p><p class="op">(b) Store</p><p class="op">(c) Process</p><p class="op">(d) Serve</p></div>
+</div>
+<div class="foot"><p class="ft">Answers on the next slide</p><div class="pg"></div></div>
+<aside>Two minutes, notebook answers, then a show of hands per option.</aside>
+</section>
+<section id="e4c-mcq-ans" class="light">
+<div class="head">
+<p class="eyebrow">Answers · Topic C · Cloud analytics quiz</p>
+<h2 class="t">How did you do?</h2>
+</div>
+<div class="col" style="gap:0px;">
+<div class="arow"><p class="abadge">Q1 · b</p><p class="atext"><span class="atext-b">Data lake.</span> Schema on read; a warehouse defines schema before loading.</p></div><div class="arow"><p class="abadge">Q2 · b</p><p class="atext"><span class="atext-b">Horizontal scaling.</span> Scale out; autoscaling adds and removes servers automatically.</p></div><div class="arow"><p class="abadge">Q3 · c</p><p class="atext"><span class="atext-b">About 29%.</span> First rise in five years, driven by AI cost complexity.</p></div><div class="arow"><p class="abadge">Q4 · d</p><p class="atext"><span class="atext-b">Serve.</span> Sources → ingest → store → process → serve.</p></div>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic C · Cloud analytics</p><div class="pg"></div></div>
+</section>
+<section id="e4c-5m" class="dark">
+<div class="head">
+<p class="eyebrow">Exam practice · Module 4 · Topic C · Cloud analytics</p>
+<h2 class="t">Five-mark questions</h2>
+</div>
+<div class="grid2">
+<div class="card rise" style="--i:0; gap:20px;"><p class="marks">Q1 · 5 marks</p><h3 class="ct" style="line-height:1.3;">Explain a cloud analytics pipeline with a neat diagram. How does it support business decisions?</h3><p class="cx">Hint: sources, ingest, store, process, serve, governance</p></div><div class="card rise" style="--i:1; gap:20px;"><p class="marks">Q2 · 5 marks</p><h3 class="ct" style="line-height:1.3;">Differentiate vertical and horizontal scaling. How does cloud elasticity help a business during peak demand?</h3><p class="cx">Hint: scale up vs out, autoscaling, JioHotstar</p></div>
+</div>
+<p class="lead rise" style="--i:2;">Write 5 clear points for each in your notebook — 4 minutes per question.</p>
+<div class="foot"><p class="ft">Model answers on the next slide</p><div class="pg"></div></div>
+</section>
+<section id="e4c-5m-ans" class="light">
+<div class="head">
+<p class="eyebrow">Model answers · Module 4 · Topic C · Cloud analytics</p>
+<h2 class="t">What a full-marks answer covers</h2>
+</div>
+<div class="grid2">
+<div class="card"><p class="tag">Q1 · Analytics pipeline</p>
+<ul class="blist">
+<li>Sources: apps, payments, web, sensors</li><li>Ingest (batch or stream) → store in lake or lakehouse</li><li>Process with SQL, Spark, ML → serve in dashboards and APIs</li><li>Governance: access, quality, privacy across all steps</li><li>Supports faster, data-driven decisions at lower upfront cost</li>
+</ul></div><div class="card"><p class="tag">Q2 · Scaling</p>
+<ul class="blist">
+<li><b>Vertical:</b> bigger server — simple, has a ceiling</li><li><b>Horizontal:</b> more servers + load balancer</li><li>Autoscaling adds and removes capacity automatically</li><li>Example: JioHotstar, 72.5 mn concurrent viewers (2026)</li><li>Pay for the peak only while it lasts</li>
+</ul></div>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · Topic C · Cloud analytics</p><div class="pg"></div></div>
+</section>
+<section data-section="Module 4 · Exam diagrams, cloud case study and wrap-up" id="e4-diagrams" class="dark">
+<div class="head">
+<p class="eyebrow">Exam practice · Module 4 · diagrams</p>
+<h2 class="t">Diagrams you should be able to draw</h2>
+</div>
+<div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:24px;">
+<div class="card rise" style="--i:0; gap:8px;"><p class="pill">Slide 210</p><h3 class="ct">RPA bot process flow</h3><p class="cx">trigger → read → rules? → enter → report; exceptions</p></div><div class="card rise" style="--i:1; gap:8px;"><p class="pill">Slide 213</p><h3 class="ct">RPA platform</h3><p class="cx">Studio → Orchestrator → Robots → apps</p></div><div class="card rise" style="--i:2; gap:8px;"><p class="pill">Slide 214</p><h3 class="ct">RPA lifecycle</h3><p class="cx">discover → design → build → test → deploy → monitor</p></div><div class="card rise" style="--i:3; gap:8px;"><p class="pill">Slide 217</p><h3 class="ct">RPA to agentic</h3><p class="cx">rules → rules + AI → goals + agents</p></div><div class="card rise" style="--i:4; gap:8px;"><p class="pill">Slide 225</p><h3 class="ct">Responsibility stack</h3><p class="cx">9 layers × on-prem, IaaS, PaaS, SaaS</p></div><div class="card rise" style="--i:5; gap:8px;"><p class="pill">Slide 228</p><h3 class="ct">CapEx vs OpEx</h3><p class="cx">demand, step capacity, cloud capacity</p></div><div class="card rise" style="--i:6; gap:8px;"><p class="pill">Slide 235</p><h3 class="ct">Cloud analytics pipeline</h3><p class="cx">sources → ingest → store → process → serve</p></div><div class="card rise" style="--i:7; gap:8px;"><p class="pill">Slide 237</p><h3 class="ct">Scale up vs scale out</h3><p class="cx">bigger server vs load balancer + servers</p></div>
+</div>
+<div class="foot"><p class="ft">5 marks each: a neat labelled diagram + 3–4 lines of explanation · answers on the slide numbers shown</p><div class="pg"></div></div>
+<aside>The responsibility stack (IaaS vs PaaS vs SaaS) and the RPA bot process flow are the most likely exam diagrams in this module. Scale up vs scale out and the analytics pipeline work well inside case-study answers.</aside>
+</section>
+<section id="e4-case" class="dark">
+<div class="head">
+<p class="eyebrow">Module 4 cloud case study · 25 marks</p>
+<h2 class="t">KovaiKart: crashing every Diwali</h2>
+</div>
+<div class="row" style="gap:32px; align-items:flex-start;">
+<div class="card rise" style="--i:0; width:760px; gap:14px;">
+<p class="tag">The situation</p>
+<p class="cx">KovaiKart, a fictional Coimbatore e-commerce firm, sells textiles and home goods online.</p>
+<ul class="blist" style="padding-left:32px;">
+<li>Runs on 12 servers in its own office</li>
+<li>Site crashed for 6 hours on Diwali sale day</li>
+<li>Servers sit at 15% use the rest of the year</li>
+<li>Managers wait 2 days for sales reports</li>
+</ul>
+<p class="cx">The CFO asks: <i style="color:#F4F1EA;">“Will the cloud really be cheaper?”</i></p>
+</div>
+<div class="col grow rise" style="--i:1; gap:14px;">
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">1.</span> Which service models (IaaS, PaaS, SaaS) should it use, and for what? (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">2.</span> Which deployment model would you choose? Why? (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">3.</span> How will it survive the next Diwali sale? (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">4.</span> Design a cloud analytics set-up for daily sales reports. (5)</p></div>
+<div class="qcard" style="padding:16px 28px;"><p class="qt"><span class="qn">5.</span> Answer the CFO: costs, savings and risks. (5)</p></div>
+</div>
+</div>
+<div class="foot"><p class="ft">Answers on the next slide · all figures in this case are fictional</p><div class="pg"></div></div>
+<aside>Give 10 minutes in groups. Strong answers link each technology choice to a stated problem: the Diwali crash (elasticity, horizontal scaling), idle servers (pay-per-use), slow reports (cloud analytics pipeline), and give the CFO a balanced answer including FinOps and outage risk.</aside>
+</section>
+<section id="e4-case-ans" class="light">
+<div class="head">
+<p class="eyebrow">Case study · model answer</p>
+<h2 class="t">KovaiKart: what a strong answer says</h2>
+</div>
+<div class="grid3">
+<div class="card"><p class="tag">1 · Models</p><p class="cx">PaaS or IaaS for the store and database; SaaS for email, accounting and CRM (e.g. Microsoft 365, Zoho).</p></div>
+<div class="card"><p class="tag">2 · Public cloud</p><p class="cx">Public cloud in an Indian region: no hardware, pay per use, data stays in India for customer trust.</p></div>
+<div class="card"><p class="tag">3 · Diwali</p><p class="cx">Scale out behind a load balancer with autoscaling; add a CDN; load-test and pre-scale before the sale.</p></div>
+<div class="card"><p class="tag">4 · Analytics</p><p class="cx">Orders → stream → lakehouse → SQL → Power BI dashboard refreshed hourly instead of in 2 days.</p></div>
+<div class="card"><p class="tag">5 · CFO</p><p class="cx">Cheaper only with FinOps: rightsizing, switch-offs, tags. Risks: outages, lock-in, waste — plan backups.</p></div>
+<div class="card" style="background:#0E1A33; border:2px solid #0E1A33;"><p class="tag" style="color:#F2C14E;">Big idea</p><p class="cx" style="color:#F4F1EA;">The cloud buys flexibility and speed; savings come only with discipline.</p></div>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 cloud case study</p><div class="pg"></div></div>
+<aside>Marking guide: 5 marks per question — 2 for the concept, 2 for applying it to KovaiKart, 1 for a clear recommendation. Extra credit for drawing the responsibility stack, the scale-out diagram or the analytics pipeline.</aside>
+</section>
+<section id="e4-wrap" class="dark">
+<div class="head">
+<p class="eyebrow">Wrap-up · Module 4</p>
+<h2 class="t">Five things to remember</h2>
+</div>
+<div class="col" style="gap:18px;">
+<div class="row rise" style="--i:0; gap:28px; align-items:center;"><p class="year" style="width:80px;">1</p><p class="lead">RPA bots copy human clicks to run rule-based, repetitive office tasks.</p></div>
+<div class="row rise" style="--i:1; gap:28px; align-items:center;"><p class="year" style="width:80px;">2</p><p class="lead">Pick the right process first; bots for rules, AI for reading, people for judgement.</p></div>
+<div class="row rise" style="--i:2; gap:28px; align-items:center;"><p class="year" style="width:80px;">3</p><p class="lead">IaaS, PaaS, SaaS: the further right, the less you manage and control.</p></div>
+<div class="row rise" style="--i:3; gap:28px; align-items:center;"><p class="year" style="width:80px;">4</p><p class="lead">Elasticity and scale-out let capacity follow demand — from Diwali sales to cricket finals.</p></div>
+<div class="row rise" style="--i:4; gap:28px; align-items:center;"><p class="year" style="width:80px;">5</p><p class="lead">Cloud analytics turns data into decisions; FinOps keeps the bill honest.</p></div>
+</div>
+<div class="card rise" style="--i:5; flex-direction:row; align-items:center; gap:24px;">
+<x-icon name="PaperPlane" style="color:#F2C14E; width:56px; height:56px;"></x-icon>
+<p class="cx" style="color:#F4F1EA;"><b>Next · Module 5:</b> AR/VR and emerging trends — immersive experiences, technology plus analytics, and what comes next.</p>
+</div>
+<div class="foot"><p class="ft">ISBR – Emerging Technologies · Module 4 · RPA and Cloud Computing</p><div class="pg"></div></div>
+<aside>Exit ticket: name one task at your last job or internship a bot could do, and one app you use that is SaaS. Recap: RPA concepts, bot flow, process fit, attended vs unattended, platform and lifecycle, agentic automation; cloud characteristics, service and deployment models, economics, market, risks; analytics pipeline, warehouse vs lake vs lakehouse, scaling, JioHotstar, FinOps.</aside>
 </section>
 <section data-section="Module 5 · AR/VR and Emerging Trends (placeholders)" id="mod5-cover" class="dark" style="justify-content:center;" data-transition="fade">
 <div class="head rise" style="gap:28px; width:1560px;">
@@ -4148,7 +4498,7 @@ S.forEach((s,i)=>{const qs=s.querySelectorAll('.qcard'); if(!qs.length||!S[i+1])
     if(L===key[n[1]]){op.classList.add('right');done=true;answered++;if(!q.dataset.miss)right++;sc.textContent=`Score ${right} / ${total}`;}
     else{op.classList.add('wrong');q.dataset.miss=1;}});});});});
 
-const NAV=[{"t": "Home", "s": 0, "c": [{"t": "Welcome", "s": 0, "x": false, "p": false}, {"t": "Course map", "s": 1, "x": false, "p": false}]}, {"t": "M1 \u00b7 Intro to Emerging Tech", "s": 3, "c": [{"t": "Overview", "s": 3, "x": false, "p": false}, {"t": "Digital transformation", "s": 4, "x": false, "p": false}, {"t": "Innovation & India Stack", "s": 6, "x": false, "p": false}, {"t": "Key technologies", "s": 14, "x": false, "p": false}, {"t": "Hype Cycle", "s": 17, "x": false, "p": false}, {"t": "Implications & trends", "s": 22, "x": false, "p": false}, {"t": "Indian cases", "s": 24, "x": false, "p": false}, {"t": "Case & wrap-up", "s": 31, "x": false, "p": false}, {"t": "Exam diagrams", "s": 30, "x": true, "p": false}]}, {"t": "M2 \u00b7 AI & ML", "s": 34, "c": [{"t": "Overview", "s": 34, "x": false, "p": false}, {"t": "AI & ML fundamentals", "s": 35, "x": false, "p": false}, {"t": "Deep learning", "s": 67, "x": false, "p": false}, {"t": "Neural-net deep dive", "s": 72, "x": false, "p": false}, {"t": "Generative AI & LLMs", "s": 94, "x": false, "p": false}, {"t": "Automation & robotics", "s": 126, "x": false, "p": false}, {"t": "Predictive analytics & recs", "s": 134, "x": false, "p": false}, {"t": "AI case studies", "s": 91, "x": false, "p": false}, {"t": "Exam diagrams", "s": 90, "x": true, "p": false}]}, {"t": "M3 \u00b7 Blockchain & IoT", "s": 145, "c": [{"t": "Overview", "s": 145, "x": false, "p": false}, {"t": "Blockchain fundamentals", "s": 146, "x": false, "p": false}, {"t": "Bitcoin, Ethereum & smart contracts", "s": 157, "x": false, "p": false}, {"t": "Blockchain in business", "s": 162, "x": false, "p": false}, {"t": "IoT architecture", "s": 178, "x": false, "p": false}, {"t": "IoT data collection", "s": 185, "x": false, "p": false}, {"t": "IoT business apps", "s": 192, "x": false, "p": false}, {"t": "Supply chain & logistics case", "s": 204, "x": false, "p": false}, {"t": "Blockchain diagrams", "s": 174, "x": true, "p": false}, {"t": "IoT diagrams", "s": 203, "x": true, "p": false}]}, {"t": "M4 \u00b7 RPA & Cloud", "s": 207, "c": [{"t": "Overview", "s": 207, "x": false, "p": false}, {"t": "What is RPA", "s": 208, "x": false, "p": false}, {"t": "Bot flow & process fit", "s": 209, "x": false, "p": false}, {"t": "Tools & lifecycle", "s": 212, "x": false, "p": false}, {"t": "ICICI & agentic", "s": 215, "x": false, "p": false}, {"t": "RPA case", "s": 221, "x": false, "p": false}, {"t": "SaaS \u00b7 PaaS \u00b7 IaaS", "s": 223, "x": false, "p": true}, {"t": "Cloud analytics", "s": 224, "x": false, "p": true}]}, {"t": "M5 \u00b7 AR/VR & Trends", "s": 225, "c": [{"t": "Overview", "s": 225, "x": false, "p": false}, {"t": "AR/VR in business", "s": 226, "x": false, "p": true}, {"t": "Tech + analytics", "s": 227, "x": false, "p": true}, {"t": "Future trends", "s": 228, "x": false, "p": true}]}];
+const NAV=[{"t": "Home", "s": 0, "c": [{"t": "Welcome", "s": 0, "x": false, "p": false}, {"t": "Course map", "s": 1, "x": false, "p": false}]}, {"t": "M1 \u00b7 Intro to Emerging Tech", "s": 3, "c": [{"t": "Overview", "s": 3, "x": false, "p": false}, {"t": "Digital transformation", "s": 4, "x": false, "p": false}, {"t": "Innovation & India Stack", "s": 6, "x": false, "p": false}, {"t": "Key technologies", "s": 14, "x": false, "p": false}, {"t": "Hype Cycle", "s": 17, "x": false, "p": false}, {"t": "Implications & trends", "s": 22, "x": false, "p": false}, {"t": "Indian cases", "s": 24, "x": false, "p": false}, {"t": "Case & wrap-up", "s": 31, "x": false, "p": false}, {"t": "Exam diagrams", "s": 30, "x": true, "p": false}]}, {"t": "M2 \u00b7 AI & ML", "s": 34, "c": [{"t": "Overview", "s": 34, "x": false, "p": false}, {"t": "AI & ML fundamentals", "s": 35, "x": false, "p": false}, {"t": "Deep learning", "s": 67, "x": false, "p": false}, {"t": "Neural-net deep dive", "s": 72, "x": false, "p": false}, {"t": "Generative AI & LLMs", "s": 94, "x": false, "p": false}, {"t": "Automation & robotics", "s": 126, "x": false, "p": false}, {"t": "Predictive analytics & recs", "s": 134, "x": false, "p": false}, {"t": "AI case studies", "s": 91, "x": false, "p": false}, {"t": "Exam diagrams", "s": 90, "x": true, "p": false}]}, {"t": "M3 \u00b7 Blockchain & IoT", "s": 145, "c": [{"t": "Overview", "s": 145, "x": false, "p": false}, {"t": "Blockchain fundamentals", "s": 146, "x": false, "p": false}, {"t": "Bitcoin, Ethereum & smart contracts", "s": 157, "x": false, "p": false}, {"t": "Blockchain in business", "s": 162, "x": false, "p": false}, {"t": "IoT architecture", "s": 178, "x": false, "p": false}, {"t": "IoT data collection", "s": 185, "x": false, "p": false}, {"t": "IoT business apps", "s": 192, "x": false, "p": false}, {"t": "Supply chain & logistics case", "s": 204, "x": false, "p": false}, {"t": "Blockchain diagrams", "s": 174, "x": true, "p": false}, {"t": "IoT diagrams", "s": 203, "x": true, "p": false}]}, {"t": "M4 \u00b7 RPA & Cloud", "s": 207, "c": [{"t": "Overview", "s": 207, "x": false, "p": false}, {"t": "What is RPA", "s": 208, "x": false, "p": false}, {"t": "Bot flow & process fit", "s": 209, "x": false, "p": false}, {"t": "Tools & lifecycle", "s": 212, "x": false, "p": false}, {"t": "ICICI & agentic", "s": 215, "x": false, "p": false}, {"t": "RPA case", "s": 221, "x": false, "p": false}, {"t": "Cloud basics", "s": 223, "x": false, "p": false}, {"t": "IaaS \u00b7 PaaS \u00b7 SaaS", "s": 224, "x": false, "p": false}, {"t": "Deployment & economics", "s": 226, "x": false, "p": false}, {"t": "Market & risks", "s": 228, "x": false, "p": false}, {"t": "Cloud analytics", "s": 234, "x": false, "p": false}, {"t": "Scaling & JioHotstar", "s": 236, "x": false, "p": false}, {"t": "FinOps", "s": 238, "x": false, "p": false}, {"t": "Exam diagrams", "s": 243, "x": true, "p": false}, {"t": "Cloud case & wrap-up", "s": 244, "x": false, "p": false}]}, {"t": "M5 \u00b7 AR/VR & Trends", "s": 247, "c": [{"t": "Overview", "s": 247, "x": false, "p": false}, {"t": "AR/VR in business", "s": 248, "x": false, "p": true}, {"t": "Tech + analytics", "s": 249, "x": false, "p": true}, {"t": "Future trends", "s": 250, "x": false, "p": true}]}];
 const tabs=document.getElementById('tabs'), chips=document.getElementById('chips');
 NAV.forEach((m,i)=>{const a=document.createElement('a');a.href='#slide-'+(m.s+1);a.textContent=m.t;a.onclick=e=>{e.preventDefault();show(m.s);};tabs.appendChild(a);});
 let navMod=-1;
