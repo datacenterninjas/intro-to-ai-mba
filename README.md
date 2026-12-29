@@ -19,15 +19,18 @@ An interactive, browser-based slide deck that follows the five ISBR syllabus mod
   - Topic A (RPA): what RPA is, how a bot processes an invoice, which processes suit RPA, attended vs unattended bots, platform architecture and tools (UiPath, Automation Anywhere, Power Automate, Blue Prism), implementation lifecycle, benefits and limitations, ICICI Bank case, RPA → intelligent → agentic automation, ClaimEase case study
   - Topic B (Cloud models): NIST definition and five characteristics, who-manages-what stack for on-premises/IaaS/PaaS/SaaS, service and deployment models, CapEx vs OpEx, 2026 market and India investments, risks (shared responsibility, outages, lock-in, waste)
   - Topic C (Cloud analytics and scalability): analytics pipeline, warehouse vs lake vs lakehouse, scale up vs scale out, JioHotstar case, FinOps, KovaiKart case study, Module 4 diagrams and wrap-up
-- **Module 5 — AR/VR and Emerging Trends** *(placeholder slides for now)*: AR/VR in marketing, training and customer experience; tech + analytics; future trends and innovation strategies
+- **Module 5 — AR/VR and Emerging Trends**
+  - Topic A (AR/VR): AR, VR and MR, the reality–virtuality continuum, how virtual try-on works, the 2026 device market, AR in marketing, Lenskart, VR in training (SAIL Rourkela, Tata Steel), the customer journey, an "AR, VR or neither?" flowchart, ManeCraft case study
+  - Topic B (Technology + analytics): four levels of analytics, the closed loop, data-to-decision table, digital twin at Hyderabad Airport, MuleHunter.ai, analytics from virtual shelves, dashboards to AI agents, why integration fails
+  - Topic C (Trends and innovation strategy): now/next/later, agentic commerce on UPI, quantum computing, sovereign AI, VRIO, the data flywheel, 70–20–10 portfolio, five innovation strategies, build/buy/partner, Kodak vs Fujifilm, responsible innovation, ZipVolt case study, module wrap-up and one-page course summary
 
-Every finished topic ends with clickable MCQs (instant feedback + score) and five-mark exam questions with model answers. Each part closes with a 25-mark case study and a "draw these" exam-diagram practice slide.
+Every topic ends with clickable MCQs (instant feedback + score) and five-mark exam questions with model answers. Each part closes with a 25-mark case study and a "draw these" exam-diagram practice slide.
 
 Assessment: Internal 50 · External 50 · 3-hour end-term exam · 30 lecture hours · 3 credits.
 
 ## Navigation
 
-Tabs at the top jump to each syllabus module. The chips underneath jump to each topic, case study and exam-diagram slide in that module. Chips marked "soon" (dotted) are placeholders for topics still to be built.
+Tabs at the top jump to each syllabus module. The chips underneath jump to each topic, case study and exam-diagram slide in that module.
 
 ## Controls
 
