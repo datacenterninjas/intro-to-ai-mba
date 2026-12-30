@@ -28,6 +28,10 @@ Every topic ends with clickable MCQs (instant feedback + score) and five-mark ex
 
 Assessment: Internal 50 · External 50 · 3-hour end-term exam · 30 lecture hours · 3 credits.
 
+## Interactive 3D page: Inside an LLM
+
+[inside-an-llm.html](https://datacenterninjas.github.io/intro-to-ai-mba/inside-an-llm.html) follows the word "orange" through a language model in 8 scenes: the prompt, tokens and IDs, the row of numbers, attention, layers, scores and the pick, add it and go again, and where the numbers came from. It ends with a four-question quick check. Open it from slides 108 and 116, or from the "Inside an LLM (3D)" chip in Module 2. If 3D cannot load, it shows flat pictures of the same scenes.
+
 ## Navigation
 
 Tabs at the top jump to each syllabus module. The chips underneath jump to each topic, case study and exam-diagram slide in that module.
